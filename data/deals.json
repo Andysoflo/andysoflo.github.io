@@ -1,6 +1,192 @@
 {
-  "updatedAt": "2026-11-30T03:24:12.291Z",
+  "updatedAt": "2026-11-30T05:36:09.861Z",
   "deals": [
+    {
+      "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
+      "address": "1844 NE 46th St",
+      "city": "Fort Lauderdale",
+      "zip": "33308",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 4,
+      "sqft": 2323,
+      "lot": 7500,
+      "year": null,
+      "pool": false,
+      "parking": "8 parking spaces",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RMM-25"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "2 smaller units need kitchen and bathroom remodel."
+        }
+      ],
+      "notes": "4 legal units (1/1 each). New roof (1 year old, permitted). Two larger units are rent-ready; two smaller units need kitchen and bathroom remodels. Coin-op laundry. Sprinkler system, gas meter, 3 FPL meters + 2 submeters, 3 newer water heaters. Public water and municipal sewer. Townhouse development potential: plans for 3 two-story townhomes (~1,760 SF each) with attached garages, available and negotiable.",
+      "photos": "https://drive.google.com/drive/folders/1L1HSRgHKIpeL_IZdblNTBOgTR4bE7At3",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007964/1844-ne-46th-st-fort-lauderdale.jpg",
+          "alt": "1844 NE 46th St, Fort Lauderdale, FL 33308"
+        }
+      ],
+      "price": 664300
+    },
+    {
+      "slug": "5534-ne-1st-ave-miami-fl-33137",
+      "address": "5534 NE 1st Ave",
+      "city": "Miami",
+      "zip": "33137",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1270,
+      "lot": 3650,
+      "year": 1949,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Value-add opportunity. 750 SF per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007413/5534-ne-1st-ave-miami.jpg",
+          "alt": "5534 NE 1st Ave, Miami, FL 33137"
+        }
+      ],
+      "price": 411000
+    },
+    {
+      "slug": "1112-sw-11th-ave-miami-fl-33129",
+      "address": "1112 SW 11th Ave",
+      "city": "Miami",
+      "zip": "33129",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 5,
+      "baths": 3,
+      "sqft": 1980,
+      "lot": 5000,
+      "year": 1978,
+      "pool": false,
+      "parking": "New concrete driveway with EV charger",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "T3-O"
+        }
+      ],
+      "notes": "Legal duplex (3/2 + 2/1), CBS, one story, 2,178 SF total. Fully renovated: new kitchens with quartz, new baths, new floors, impact windows and doors, new A/C, tankless water heaters. Room for a pool. No HOA. Flood Zone X.",
+      "photos": "https://drive.google.com/drive/folders/1iGJLgqz_fGadALC5acjPHr_i4Tm3NqGh?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007047/1112-sw-11th-ave-miami.jpg",
+          "alt": "1112 SW 11th Ave, Miami, FL 33129"
+        }
+      ],
+      "price": 1011800
+    },
+    {
+      "slug": "7160-nw-4th-ave-boca-raton-fl-33487",
+      "address": "7160 NW 4th Ave",
+      "city": "Boca Raton",
+      "zip": "33487",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1659,
+      "lot": 10193,
+      "year": 1982,
+      "pool": true,
+      "parking": "Finished garage (480 SF)",
+      "extras": [],
+      "notes": "Pool home with a finished 480 SF garage (2,200 SF total). Bright, open floor plan and a private backyard.",
+      "photos": "https://photos.app.goo.gl/5GFZh5Rx7msxcHJq8",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796006798/7160-nw-4th-ave-boca-raton.jpg",
+          "alt": "7160 NW 4th Ave, Boca Raton, FL 33487"
+        }
+      ],
+      "price": 694000
+    },
+    {
+      "slug": "674-e-50th-st-hialeah-fl-33013",
+      "address": "674 E 50th St",
+      "city": "Hialeah",
+      "zip": "33013",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 5,
+      "baths": 3,
+      "sqft": 1783,
+      "lot": 9472,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$2,700"
+        },
+        {
+          "label": "CLOSING",
+          "value": "Dec 23, 2026"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Front home rented at $2,700/mo"
+        },
+        {
+          "label": "VIOLATIONS",
+          "value": "Rear conversion has open permit issues (kitchen, bathroom, entry)."
+        }
+      ],
+      "notes": "Two CBS structures on one 9,472 SF lot. Front home rented at $2,700/mo. Rear conversion has open permit issues (kitchen, bathroom, entry).",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796005782/674-e-50th-st-hialeah.jpg",
+          "alt": "674 E 50th St, Hialeah, FL 33013"
+        }
+      ],
+      "price": 525300
+    },
+    {
+      "slug": "2322-se-23rd-ave-2322-homestead-fl-33035",
+      "address": "2322 SE 23rd Ave #2322",
+      "city": "Homestead",
+      "zip": "33035",
+      "county": "Miami-Dade",
+      "type": "Townhouse",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1065,
+      "lot": null,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Dec 28, 2026"
+        }
+      ],
+      "notes": "Lakefront townhome in a gated community.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796005721/2322-se-23rd-ave-2322-homestead.png",
+          "alt": "2322 SE 23rd Ave #2322, Homestead, FL 33035"
+        }
+      ],
+      "price": 187500
+    },
     {
       "slug": "12450-nw-13th-ave-north-miami-fl-33167",
       "address": "12450 NW 13th Ave",
