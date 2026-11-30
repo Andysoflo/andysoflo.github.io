@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T15:27:49.145Z",
+  "updatedAt": "2026-11-30T17:23:50.619Z",
   "deals": [
     {
       "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
@@ -240,7 +240,7 @@
           "alt": "2931 SW 19th Ter, Miami, FL 33145"
         }
       ],
-      "price": 715300
+      "price": 704200
     },
     {
       "slug": "11010-sw-165th-ter-miami-fl-33157",
@@ -321,6 +321,31 @@
         }
       ],
       "price": 592200
+    },
+    {
+      "slug": "6601-sw-6th-st-pembroke-pines-fl-33023",
+      "address": "6601 SW 6th St",
+      "city": "Pembroke Pines",
+      "zip": "33023",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1148,
+      "lot": 7923,
+      "year": 1961,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "CBS construction. Pool. 1,562 SF per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795634637/6601-sw-6th-st-pembroke-pines.jpg",
+          "alt": "6601 SW 6th St, Pembroke Pines, FL 33023"
+        }
+      ],
+      "price": 494300
     }
   ]
 }
