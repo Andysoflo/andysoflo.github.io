@@ -1,6 +1,172 @@
 {
-  "updatedAt": "2026-11-30T22:24:05.769Z",
+  "updatedAt": "2026-12-01T00:08:29.227Z",
   "deals": [
+    {
+      "slug": "2420-nw-14th-ct-fort-lauderdale-fl-33311",
+      "address": "2420 NW 14th Ct",
+      "city": "Fort Lauderdale",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 899,
+      "lot": 5100,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "TENANT STATUS",
+          "value": "Month-to-month tenants in place and paying. Buyer may give tenants 30-day notice to vacate after closing. Drive-by only; do not disturb tenants."
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs full updating"
+        }
+      ],
+      "notes": "CBS home in unincorporated Broward. Needs full updating. Month-to-month tenants in place and paying; buyer may give 30-day notice to vacate after closing. Drive-by only. 864 SF per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796082023/2420-nw-14th-ct-fort-lauderdale.jpg",
+          "alt": "2420 NW 14th Ct, Fort Lauderdale, FL 33311"
+        }
+      ],
+      "price": 247200
+    },
+    {
+      "slug": "3091-nw-58th-st-miami-fl-33142",
+      "address": "3091 NW 58th St",
+      "city": "Miami",
+      "zip": "33142",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1454,
+      "lot": 5400,
+      "year": 1958,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full interior and exterior renovation: kitchen, baths, flooring, fixtures; roof, A/C and windows as needed; paint and landscaping."
+        }
+      ],
+      "notes": "CBS home, vacant at closing. Full interior and exterior renovation needed. Flip or rental opportunity.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796081073/3091-nw-58th-st-miami.jpg",
+          "alt": "3091 NW 58th St, Miami, FL 33142"
+        }
+      ],
+      "price": 339800
+    },
+    {
+      "slug": "2239-sheridan-st-hollywood-fl-33020",
+      "address": "2239 Sheridan St",
+      "city": "Hollywood",
+      "zip": "33020",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 542,
+      "lot": 3340,
+      "year": 1961,
+      "pool": false,
+      "parking": "6 parking spaces",
+      "extras": [
+        {
+          "label": "TENANT STATUS",
+          "value": "Squatter currently in the property; must be legally evicted. Buyer to do due diligence on occupancy and eviction. Option for vacant delivery or tenant occupancy."
+        },
+        {
+          "label": "ZONING",
+          "value": "C-2 (Commercial)"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Minimal work needed; approximately 70% remodeled."
+        }
+      ],
+      "notes": "C-2 commercial zoning with commercial/mixed-use development potential. Approximately 70% remodeled, minimal work needed. 6 parking spaces, new laundry facilities. Squatter in place who must be legally evicted; buyer to do due diligence on occupancy and eviction.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796079063/2239-sheridan-st-hollywood.jpg",
+          "alt": "2239 Sheridan St, Hollywood, FL 33020"
+        }
+      ],
+      "price": 273000
+    },
+    {
+      "slug": "2041-nw-81st-ave-pembroke-pines-fl-33024",
+      "address": "2041 NW 81st Ave",
+      "city": "Pembroke Pines",
+      "zip": "33024",
+      "county": "Broward",
+      "type": "Condo",
+      "beds": 1,
+      "baths": 1,
+      "sqft": 675,
+      "lot": null,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,500"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Rented at $1,500/mo, month-to-month."
+        }
+      ],
+      "notes": "2nd-floor 1/1 condo in University Manors. All ages; can rent right away. HOA $349/mo. Tenant in place at $1,500/mo, month-to-month.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796078207/2041-nw-81st-ave-pembroke-pines.jpg",
+          "alt": "2041 NW 81st Ave, Pembroke Pines, FL 33024"
+        }
+      ],
+      "price": 124700
+    },
+    {
+      "slug": "945-e-29th-st-hialeah-fl-33013",
+      "address": "945 E 29th St",
+      "city": "Hialeah",
+      "zip": "33013",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 957,
+      "lot": 8280,
+      "year": 1955,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs work"
+        }
+      ],
+      "notes": "CBS home on an 8,280 SF lot. Possible development: a townhome and condo project is going up one block away, with a second phase planned for this block. Needs work. Flood zone.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796077924/945-e-29th-st-hialeah.jpg",
+          "alt": "945 E 29th St, Hialeah, FL 33013"
+        }
+      ],
+      "price": 612900
+    },
     {
       "slug": "3295-sw-1st-ct-deerfield-beach-fl-33442",
       "address": "3295 SW 1st Ct",
@@ -27,6 +193,108 @@
       "price": 411900
     },
     {
+      "slug": "2932-port-royale-ln-s-fort-lauderdale-fl-33308",
+      "address": "2932 Port Royale Ln S",
+      "city": "Fort Lauderdale",
+      "zip": "33308",
+      "county": "Broward",
+      "type": "Townhouse",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1683,
+      "lot": 2666,
+      "year": 1994,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Moderate rehab"
+        }
+      ],
+      "notes": "CBS townhouse. Moderate rehab. A/C 0-5 years. HOA $781/mo. Cash or hard money only.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796074588/2932-port-royale-ln-s-fort-lauderdale.jpg",
+          "alt": "2932 Port Royale Ln S, Fort Lauderdale, FL 33308"
+        }
+      ],
+      "price": 453100
+    },
+    {
+      "slug": "6013-pierce-st-hollywood-fl-33024",
+      "address": "6013 Pierce St",
+      "city": "Hollywood",
+      "zip": "33024",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2002,
+      "lot": 13995,
+      "year": 1952,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,600"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Unit 1 owner-occupied. Unit 2 tenant month-to-month at $1,600/mo."
+        },
+        {
+          "label": "ZONING",
+          "value": "C-MU (Commercial Mixed-Use)"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Moderate rehab"
+        }
+      ],
+      "notes": "2-unit CBS property (2/2 + 2/1) on a 13,995 SF lot. C-MU (Commercial Mixed-Use) zoning with possible development. Moderate rehab. No HOA. Cash or hard money only.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796074567/6013-pierce-st-hollywood.jpg",
+          "alt": "6013 Pierce St, Hollywood, FL 33024"
+        }
+      ],
+      "price": 617900
+    },
+    {
+      "slug": "698-nw-7th-ave-boca-raton-fl-33486",
+      "address": "698 NW 7th Ave",
+      "city": "Boca Raton",
+      "zip": "33486",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1627,
+      "lot": 7815,
+      "year": 1961,
+      "pool": true,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Heavy rehab"
+        }
+      ],
+      "notes": "CBS pool home. Heavy rehab. Roof 20+ years, A/C 11-15 years. No HOA. Cash or hard money only.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796074543/698-nw-7th-ave-boca-raton.jpg",
+          "alt": "698 NW 7th Ave, Boca Raton, FL 33486"
+        }
+      ],
+      "price": 1195700
+    },
+    {
       "slug": "8065-sw-205th-ter-cutler-bay-fl-33189",
       "address": "8065 SW 205th Ter",
       "city": "Cutler Bay",
@@ -50,6 +318,36 @@
         }
       ],
       "price": 617900
+    },
+    {
+      "slug": "18812-nw-32nd-ct-miami-gardens-fl-33056",
+      "address": "18812 NW 32nd Ct",
+      "city": "Miami Gardens",
+      "zip": "33056",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1107,
+      "lot": 8500,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs rehab"
+        }
+      ],
+      "notes": "3 bed / 1 bath single-family home in Miami Gardens on an 8,500 SF lot.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795545686/18812-nw-32nd-ct-miami-gardens.jpg",
+          "alt": "18812 NW 32nd Ct, Miami Gardens, FL 33056"
+        }
+      ],
+      "price": 432500
     },
     {
       "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
@@ -84,158 +382,6 @@
         }
       ],
       "price": 664300
-    },
-    {
-      "slug": "5534-ne-1st-ave-miami-fl-33137",
-      "address": "5534 NE 1st Ave",
-      "city": "Miami",
-      "zip": "33137",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1270,
-      "lot": 3650,
-      "year": 1949,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Value-add opportunity. 750 SF per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007413/5534-ne-1st-ave-miami.jpg",
-          "alt": "5534 NE 1st Ave, Miami, FL 33137"
-        }
-      ],
-      "price": 411000
-    },
-    {
-      "slug": "1112-sw-11th-ave-miami-fl-33129",
-      "address": "1112 SW 11th Ave",
-      "city": "Miami",
-      "zip": "33129",
-      "county": "Miami-Dade",
-      "type": "Multi-Family",
-      "beds": 5,
-      "baths": 3,
-      "sqft": 1980,
-      "lot": 5000,
-      "year": 1978,
-      "pool": false,
-      "parking": "New concrete driveway with EV charger",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "T3-O"
-        }
-      ],
-      "notes": "Legal duplex (3/2 + 2/1), CBS, one story, 2,178 SF total. Fully renovated: new kitchens with quartz, new baths, new floors, impact windows and doors, new A/C, tankless water heaters. Room for a pool. No HOA. Flood Zone X.",
-      "photos": "https://drive.google.com/drive/folders/1iGJLgqz_fGadALC5acjPHr_i4Tm3NqGh?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007047/1112-sw-11th-ave-miami.jpg",
-          "alt": "1112 SW 11th Ave, Miami, FL 33129"
-        }
-      ],
-      "price": 1011800
-    },
-    {
-      "slug": "7160-nw-4th-ave-boca-raton-fl-33487",
-      "address": "7160 NW 4th Ave",
-      "city": "Boca Raton",
-      "zip": "33487",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1659,
-      "lot": 10193,
-      "year": 1982,
-      "pool": true,
-      "parking": "Finished garage (480 SF)",
-      "extras": [],
-      "notes": "Pool home with a finished 480 SF garage (2,200 SF total). Bright, open floor plan and a private backyard.",
-      "photos": "https://photos.app.goo.gl/5GFZh5Rx7msxcHJq8",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796006798/7160-nw-4th-ave-boca-raton.jpg",
-          "alt": "7160 NW 4th Ave, Boca Raton, FL 33487"
-        }
-      ],
-      "price": 694000
-    },
-    {
-      "slug": "674-e-50th-st-hialeah-fl-33013",
-      "address": "674 E 50th St",
-      "city": "Hialeah",
-      "zip": "33013",
-      "county": "Miami-Dade",
-      "type": "Multi-Family",
-      "beds": 5,
-      "baths": 3,
-      "sqft": 1783,
-      "lot": 9472,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$2,700"
-        },
-        {
-          "label": "CLOSING",
-          "value": "Dec 23, 2026"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Front home rented at $2,700/mo"
-        },
-        {
-          "label": "VIOLATIONS",
-          "value": "Rear conversion has open permit issues (kitchen, bathroom, entry)."
-        }
-      ],
-      "notes": "Two CBS structures on one 9,472 SF lot. Front home rented at $2,700/mo. Rear conversion has open permit issues (kitchen, bathroom, entry).",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796005782/674-e-50th-st-hialeah.jpg",
-          "alt": "674 E 50th St, Hialeah, FL 33013"
-        }
-      ],
-      "price": 525300
-    },
-    {
-      "slug": "2322-se-23rd-ave-2322-homestead-fl-33035",
-      "address": "2322 SE 23rd Ave #2322",
-      "city": "Homestead",
-      "zip": "33035",
-      "county": "Miami-Dade",
-      "type": "Townhouse",
-      "beds": 2,
-      "baths": 2.5,
-      "sqft": 1065,
-      "lot": null,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Dec 28, 2026"
-        }
-      ],
-      "notes": "Lakefront townhome in a gated community.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796005721/2322-se-23rd-ave-2322-homestead.png",
-          "alt": "2322 SE 23rd Ave #2322, Homestead, FL 33035"
-        }
-      ],
-      "price": 187500
     }
   ]
 }
