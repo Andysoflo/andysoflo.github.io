@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-02T17:18:53.777Z",
+  "updatedAt": "2026-12-02T20:21:44.051Z",
   "deals": [
+    {
+      "slug": "13601-nw-2nd-ave-miami-fl-33168",
+      "address": "13601 NW 2nd Ave",
+      "city": "Miami",
+      "zip": "33168",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 7,
+      "baths": 5,
+      "sqft": 2614,
+      "lot": 25277,
+      "year": 1951,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "Single-family home with a separate 2-unit guest house. Main house 4/3; guest units 1/1 and 2/1. Adjusted living area 3,634 SF. Pool. Tile roof approx. 8 years old. Septic tank. Chain-link fence. 3/2 per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796227357/13601-nw-2nd-ave-miami.jpg",
+          "alt": "13601 NW 2nd Ave, Miami, FL 33168"
+        }
+      ],
+      "price": 817500
+    },
+    {
+      "slug": "2509-grant-st-hollywood-fl-33020",
+      "address": "2509 Grant St",
+      "city": "Hollywood",
+      "zip": "33020",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 864,
+      "lot": 5500,
+      "year": 1950,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Post-closing occupancy agreement through January 4, 2027"
+        }
+      ],
+      "notes": "CBS single-family home in Hollywood Terrace. No HOA, public sewer. Post-closing occupancy agreement through January 4, 2027. Cosmetic value-add flip or rental hold near I-95 and Downtown Hollywood.",
+      "photos": "https://photos.app.goo.gl/FHeUNAtbJz4mzGnF8",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796226912/2509-grant-st-hollywood.jpg",
+          "alt": "2509 Grant St, Hollywood, FL 33020"
+        }
+      ],
+      "price": 313100
+    },
     {
       "slug": "1628-lauderdale-manor-dr-fort-lauderdale-fl-33311",
       "address": "1628 Lauderdale Manor Dr",
@@ -55,6 +110,40 @@
         }
       ],
       "price": 533600
+    },
+    {
+      "slug": "212-se-5th-st-dania-beach-fl-33004",
+      "address": "212 SE 5th St",
+      "city": "Dania Beach",
+      "zip": "33004",
+      "county": "Broward",
+      "type": "Land",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "lot": 8142,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RS-6000"
+        },
+        {
+          "label": "FOLIO",
+          "value": "514203120061"
+        }
+      ],
+      "notes": "Cleared residential lot east of US-1 in South Dania Heights. Street access from SE 5th St and alley access on the south side. City water/sewer and electric reported available by the seller. The lot sits behind an existing home. A variance may be needed because the lot is slightly short of the City's standard. 2026 taxes: $2,673.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222218/212-se-5th-st-dania-beach.jpg",
+          "alt": "212 SE 5th St, Dania Beach, FL 33004"
+        }
+      ],
+      "price": 145500
     },
     {
       "slug": "7028-golf-pointe-cir-tamarac-fl-33321",
