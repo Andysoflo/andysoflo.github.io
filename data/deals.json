@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-01T23:58:17.219Z",
+  "updatedAt": "2026-12-02T17:18:53.777Z",
   "deals": [
+    {
+      "slug": "1628-lauderdale-manor-dr-fort-lauderdale-fl-33311",
+      "address": "1628 Lauderdale Manor Dr",
+      "city": "Fort Lauderdale",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 572,
+      "lot": 4831,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs full cosmetic rehab"
+        }
+      ],
+      "notes": "CBS home in Fort Lauderdale. Needs full cosmetic rehab. Vacant at closing. Drive-by only. 2/1 per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222928/1628-lauderdale-manor-dr-fort-lauderdale.jpg",
+          "alt": "1628 Lauderdale Manor Dr, Fort Lauderdale, FL 33311"
+        }
+      ],
+      "price": 226500
+    },
+    {
+      "slug": "nw-68th-ln-margate-fl-33063",
+      "address": "NW 68th Ln",
+      "city": "Margate",
+      "zip": "33063",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2036,
+      "lot": 6284,
+      "year": 1992,
+      "pool": true,
+      "parking": "2-car garage",
+      "extras": [],
+      "notes": "CBS waterfront pool home built in 1992, in good condition. Large layout with 2-car garage and vaulted ceilings. Roof 17 years old, A/C 7 years old, water heater 1 year old. HOA $250/month with no rental restrictions. Great for a fix and flip or long-term rental. Currently owner-occupied; vacant at closing.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222507/nw-68th-ln-margate.jpg",
+          "alt": "NW 68th Ln, Margate, FL 33063"
+        }
+      ],
+      "price": 533600
+    },
     {
       "slug": "7028-golf-pointe-cir-tamarac-fl-33321",
       "address": "7028 Golf Pointe Cir",
@@ -199,159 +254,6 @@
         }
       ],
       "price": 355400
-    },
-    {
-      "slug": "13471-sw-266th-st-homestead-fl-33032",
-      "address": "13471 SW 266th St",
-      "city": "Homestead",
-      "zip": "33032",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1242,
-      "lot": 7500,
-      "year": 1959,
-      "pool": false,
-      "parking": "Carport",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "RU-1"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Fire damage in the laundry area, ceiling/floor damage, possible mold"
-        }
-      ],
-      "notes": "CBS home with a carport, central A/C, attached patio, concrete patio slab (2013) and perimeter fencing. Flood zone X. Fixer-upper: fire damage in the laundry area, ceiling/floor damage and possible mold. Sold as-is with no disclosures or inspection reports. 3/1 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796156001/13471-sw-266th-st-homestead.jpg",
-          "alt": "13471 SW 266th St, Homestead, FL 33032"
-        }
-      ],
-      "price": 277100
-    },
-    {
-      "slug": "2921-nw-8th-pl-fort-lauderdale-fl-33311",
-      "address": "2921 NW 8th Pl",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1480,
-      "lot": 7076,
-      "year": 1993,
-      "pool": false,
-      "parking": "2-car garage + brick-paved driveway (up to 6 vehicles)",
-      "extras": [],
-      "notes": "CBS split-floor-plan home in Washington Park with a 20x20 family room/den, walk-in closet, patio and storm shutters. Shingle roof, central A/C, public water and sewer. 2-car garage plus a brick-paved driveway for up to 6 vehicles.",
-      "photos": "https://photos.app.goo.gl/J6uFETYPdzeqy3RPA",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796155709/2921-nw-8th-pl-fort-lauderdale.jpg",
-          "alt": "2921 NW 8th Pl, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 329500
-    },
-    {
-      "slug": "740-nw-187th-dr-miami-gardens-fl-33169",
-      "address": "740 NW 187th Dr",
-      "city": "Miami Gardens",
-      "zip": "33169",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 3,
-      "sqft": 2088,
-      "lot": 8437,
-      "year": null,
-      "pool": true,
-      "parking": "Garage",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "New roof"
-        }
-      ],
-      "notes": "Pool home with a garage and a new roof. 3/2 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796155198/740-nw-187th-dr-miami-gardens.jpg",
-          "alt": "740 NW 187th Dr, Miami Gardens, FL 33169"
-        }
-      ],
-      "price": 479000
-    },
-    {
-      "slug": "5010-nw-1st-ave-miami-fl-33127",
-      "address": "5010 NW 1st Ave",
-      "city": "Miami",
-      "zip": "33127",
-      "county": "Miami-Dade",
-      "type": "Multi-Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1576,
-      "lot": 6820,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$3,800"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Month-to-month · Section 8"
-        }
-      ],
-      "notes": "Duplex with 2 units (4 Bed / 2 Bath total). Both units are rented below market at $2,000 and $1,800/mo, month-to-month with Section 8 in place. Rent increases are subject to applicable tenancy and Section 8 requirements.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796155081/5010-nw-1st-ave-miami.jpg",
-          "alt": "5010 NW 1st Ave, Miami, FL 33127"
-        }
-      ],
-      "price": 848200
-    },
-    {
-      "slug": "near-2940-nw-12th-st-miami-fl-33125",
-      "address": "Near 2940 NW 12th St",
-      "city": "Miami",
-      "zip": "33125",
-      "county": "Miami-Dade",
-      "type": "Land",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "lot": 5510,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "T3-O"
-        }
-      ],
-      "notes": "Vacant residential lot in Waldin Acres. T3-O zoning allows a duplex. Cash or hard money.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796152770/near-2940-nw-12th-st-miami.jpg",
-          "alt": "Near 2940 NW 12th St, Miami, FL 33125"
-        }
-      ],
-      "price": 93500
     }
   ]
 }
