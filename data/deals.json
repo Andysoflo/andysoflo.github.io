@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T20:21:44.051Z",
+  "updatedAt": "2026-12-02T23:05:55.384Z",
   "deals": [
     {
       "slug": "13601-nw-2nd-ave-miami-fl-33168",
@@ -258,91 +258,6 @@
         }
       ],
       "price": 411900
-    },
-    {
-      "slug": "xxx1-ne-6th-ave-pompano-beach-fl-33064",
-      "address": "xxx1 NE 6th Ave",
-      "city": "Pompano Beach",
-      "zip": "33064",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1300,
-      "lot": 11594,
-      "year": 1964,
-      "pool": true,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Full cosmetic renovation"
-        }
-      ],
-      "notes": "CBS pool home on a corner lot with a bonus room. Roof permit 2024; AC about 10 years old per the seller. Public water and sewer. Needs a full cosmetic renovation: flooring, interior and exterior paint, kitchen and bathroom updates, new appliances, minor pool deck repairs and landscaping. Cash or hard money only.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796154690/2391-ne-6th-ave-pompano-beach.jpg",
-          "alt": "xxx1 NE 6th Ave, Pompano Beach, FL 33064"
-        }
-      ],
-      "price": 334800
-    },
-    {
-      "slug": "18210-nw-5th-ave-miami-gardens-fl-33169",
-      "address": "18210 NW 5th Ave",
-      "city": "Miami Gardens",
-      "zip": "33169",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1866,
-      "lot": 7575,
-      "year": 1955,
-      "pool": false,
-      "parking": "Garage converted to master bedroom",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Roof needs replacement"
-        }
-      ],
-      "notes": "Garage converted to master bedroom. Family room, eat-in kitchen and separate dining room. Florida room in front. Fenced backyard with workshop. Recently inspected for termites. Roof needs replacement; AC 2023; water heater 2022. Near major highways and Hard Rock Stadium.",
-      "photos": "https://photos.app.goo.gl/EG4R4GeSsNKddvb39",
-      "images": [
-        {
-          "src": "https://i.imgur.com/sdFYHQA.jpeg",
-          "alt": "18210 NW 5th Ave, Miami Gardens, FL 33169"
-        }
-      ],
-      "price": 442800
-    },
-    {
-      "slug": "1420-ne-138th-st-north-miami-fl-33161",
-      "address": "1420 NE 138th St",
-      "city": "North Miami",
-      "zip": "33161",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1.5,
-      "sqft": 999,
-      "lot": 10425,
-      "year": null,
-      "pool": false,
-      "parking": "Garage",
-      "extras": [],
-      "notes": "Home with a garage, in great condition. 2/1 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796156295/1420-ne-138th-st-north-miami.jpg",
-          "alt": "1420 NE 138th St, North Miami, FL 33161"
-        }
-      ],
-      "price": 355400
     }
   ]
 }
