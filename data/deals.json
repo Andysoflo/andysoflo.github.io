@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-03T15:49:16.572Z",
+  "updatedAt": "2026-12-03T18:17:37.669Z",
   "deals": [
+    {
+      "slug": "3244-nw-114th-ter-coral-springs-fl-33065",
+      "address": "3244 NW 114th Ter",
+      "city": "Coral Springs",
+      "zip": "33065",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3.5,
+      "sqft": 2481,
+      "lot": 11875,
+      "year": 1973,
+      "pool": true,
+      "parking": "Garage",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Dec 28, 2026"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Post-occupancy agreement until 01/16/2027 with a $10,000 escrow holdback"
+        },
+        {
+          "label": "ZONING",
+          "value": "RS-3"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Fix & flip: old doors and windows, laundry area, stained carpets and water stains on ceilings, HVAC past life expectancy, minor roof/fascia and plumbing items, cosmetic updates"
+        }
+      ],
+      "notes": "Fix & flip pool home in the Coral Springs Country Club area. CBS construction, screened pool with a working pump, no HOA, flood zone X, city water and sewer. Permitted concrete tile roof (tiles 2001, flat section 2023), 200-amp breaker panel with copper wiring, water heater 2019. Buyer assumes a post-occupancy agreement expiring 01/16/2027 with a $10,000 escrow holdback. Cash or hard money; $10,000 non-refundable EMD; buyer pays closing costs; sold as-is.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796317564/3244-nw-114th-ter-coral-springs.jpg",
+          "alt": "3244 NW 114th Ter, Coral Springs, FL 33065"
+        }
+      ],
+      "price": 556100
+    },
     {
       "slug": "xx00-nw-92nd-ave-tamarac-fl-33321",
       "address": "XX00 NW 92nd Ave",
@@ -302,65 +344,6 @@
         }
       ],
       "price": 411000
-    },
-    {
-      "slug": "2115-nw-89th-st-miami-fl-33147",
-      "address": "2115 NW 89th St",
-      "city": "Miami",
-      "zip": "33147",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 790,
-      "lot": 2975,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Recently remodeled frame home. Vacant, clean title. 2/1 per county.",
-      "photos": "https://drive.google.com/drive/folders/1rfBd9s99bbYC9JEvCsSBSeK0Mo9aygOy?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796160883/2115-nw-89th-st-miami.jpg",
-          "alt": "2115 NW 89th St, Miami, FL 33147"
-        }
-      ],
-      "price": 278100
-    },
-    {
-      "slug": "xx55-sandlewood-ln-plantation-fl-33317",
-      "address": "XX55 Sandlewood Ln",
-      "city": "Plantation",
-      "zip": "33317",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1370,
-      "lot": 11000,
-      "year": null,
-      "pool": true,
-      "parking": "",
-      "extras": [
-        {
-          "label": "TENANT STATUS",
-          "value": "Vacant at closing"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs updates"
-        }
-      ],
-      "notes": "CBS pool home with a Florida room on an 11,000 SF lot. Clean, needs updates. Vacant at closing.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796160416/xx55-sandlewood-ln-plantation.jpg",
-          "alt": "XX55 Sandlewood Ln, Plantation, FL 33317"
-        }
-      ],
-      "price": 463500
     }
   ]
 }
