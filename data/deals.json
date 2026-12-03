@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-03T01:14:34.204Z",
+  "updatedAt": "2026-12-03T15:49:16.572Z",
   "deals": [
+    {
+      "slug": "xx00-nw-92nd-ave-tamarac-fl-33321",
+      "address": "XX00 NW 92nd Ave",
+      "city": "Tamarac",
+      "zip": "33321",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1517,
+      "lot": 8366,
+      "year": 1974,
+      "pool": false,
+      "parking": "1-car garage · Paver driveway",
+      "extras": [
+        {
+          "label": "TENANT STATUS",
+          "value": "Vacant at closing"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Bathrooms need updating; cosmetic improvements"
+        }
+      ],
+      "notes": "CBS single-family home with an oversized den (French doors, recessed lighting) that can be converted into a third bedroom, subject to permitting. Updated kitchen with granite countertops, wood cabinetry and subway tile backsplash. Barrel tile roof (2004) with no reported active leaks, tile flooring throughout, large screened patio and spacious backyard with mature fruit trees. Bathrooms need updating plus cosmetic improvements. Delivered vacant at closing. Not a 55+ community and no HOA.",
+      "photos": "https://www.dropbox.com/scl/fo/iw1cydauymu1cjhrpq32p/AGO9Erj_PZeGY5l6tyv4yUo?rlkey=mjo1xmtq9k5ygd0h8lyy20eem&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796302347/tamarac-fl-33321-sfh.jpg",
+          "alt": "XX00 NW 92nd Ave, Tamarac, FL 33321"
+        }
+      ],
+      "price": 360400
+    },
     {
       "slug": "10-nw-60th-st-5938-n-miami-ave-miami-fl-33127",
       "address": "10 NW 60th St & 5938 N Miami Ave",
@@ -327,31 +361,6 @@
         }
       ],
       "price": 463500
-    },
-    {
-      "slug": "9834-sw-222nd-st-cutler-bay-fl-33190",
-      "address": "9834 SW 222nd St",
-      "city": "Cutler Bay",
-      "zip": "33190",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1423,
-      "lot": 4577,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Clean property with a wholetail opportunity: resell in its current condition or do a full renovation.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796160295/9834-sw-222nd-st-cutler-bay.jpg",
-          "alt": "9834 SW 222nd St, Cutler Bay, FL 33190"
-        }
-      ],
-      "price": 411900
     }
   ]
 }
