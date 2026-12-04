@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T18:16:24.549Z",
+  "updatedAt": "2026-12-04T23:15:12.760Z",
   "deals": [
     {
       "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
@@ -267,44 +267,6 @@
         }
       ],
       "price": 556100
-    },
-    {
-      "slug": "north-lauderdale-fl-33068",
-      "address": "North Lauderdale, FL 33068",
-      "city": "",
-      "zip": "",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1445,
-      "lot": 7000,
-      "year": 1983,
-      "pool": true,
-      "parking": "1-car garage",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Close by Dec 27, 2026"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Delivered vacant at closing"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Kitchen and bath #2 stripped and ready for new finishes; refresh bath #1; drywall, ceilings, paint and finishes; pool resurface and start-up"
-        }
-      ],
-      "notes": "CBS pool home on a canal lot with no HOA. In-ground pool with pavered deck and a large covered, screened patio across the back. Kitchen and bath #2 are already stripped and ready for new finishes; cosmetic work throughout. 1-car garage with laundry hookups. Delivered vacant. EMD $10,000; 0-day inspection (walkthrough available before contract); cash or hard money only; proof of funds required.",
-      "photos": "https://drive.google.com/drive/folders/1yqmDdY30urHHv0EhUm5L_GgR47v3THbW?usp=drive_link",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796314566/north-lauderdale-fl-33068.jpg",
-          "alt": "North Lauderdale, FL 33068"
-        }
-      ],
-      "price": 329500
     },
     {
       "slug": "xx00-nw-92nd-ave-tamarac-fl-33321",
