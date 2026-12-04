@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-04T00:03:08.171Z",
+  "updatedAt": "2026-12-04T16:23:03.545Z",
   "deals": [
+    {
+      "slug": "xxxxx-30th-ct-west-palm-beach-fl-33407",
+      "address": "XXXXX 30th Ct",
+      "city": "West Palm Beach",
+      "zip": "33407",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 5,
+      "baths": 2,
+      "sqft": 2228,
+      "lot": 7666,
+      "year": 1954,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full renovation; roof and AC replacement recommended"
+        }
+      ],
+      "notes": "CBS home with an oversized family room featuring vaulted ceilings, exposed beams and a loft-style layout, plus a spacious kitchen and dining area. Roof and AC permits from 2009 (window units also present). Public water and sewer. Not in a flood zone. Needs extensive updating throughout: flooring, interior walls and ceilings, kitchen cabinets, countertops and fixtures, and a bathroom renovation. Roof and AC replacement recommended. Great candidate for a full remodel and resale or a long-term rental.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796398014/xxxxx-30th-ct-west-palm-beach.jpg",
+          "alt": "XXXXX 30th Ct, West Palm Beach, FL 33407"
+        }
+      ],
+      "price": 360500
+    },
     {
       "slug": "4709-nw-48th-ter-tamarac-fl-33319",
       "address": "4709 NW 48th Ter",
@@ -250,146 +280,6 @@
         }
       ],
       "price": 414600
-    },
-    {
-      "slug": "892-nw-66th-ave-plantation-fl-33317",
-      "address": "892 NW 66th Ave",
-      "city": "Plantation",
-      "zip": "33317",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1704,
-      "lot": 13100,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab"
-        }
-      ],
-      "notes": "3 bed / 2 bath single-family home in Plantation on a 13,100 SF lot. Needs rehab.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796244914/892-nw-66th-ave-plantation.jpg",
-          "alt": "892 NW 66th Ave, Plantation, FL 33317"
-        }
-      ],
-      "price": 623400
-    },
-    {
-      "slug": "13601-nw-2nd-ave-miami-fl-33168",
-      "address": "13601 NW 2nd Ave",
-      "city": "Miami",
-      "zip": "33168",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 7,
-      "baths": 5,
-      "sqft": 2614,
-      "lot": 25277,
-      "year": 1951,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "Single-family home with a separate 2-unit guest house. Main house 4/3; guest units 1/1 and 2/1. Adjusted living area 3,634 SF. Pool. Tile roof approx. 8 years old. Septic tank. Chain-link fence. 3/2 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796227357/13601-nw-2nd-ave-miami.jpg",
-          "alt": "13601 NW 2nd Ave, Miami, FL 33168"
-        }
-      ],
-      "price": 817500
-    },
-    {
-      "slug": "2509-grant-st-hollywood-fl-33020",
-      "address": "2509 Grant St",
-      "city": "Hollywood",
-      "zip": "33020",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 864,
-      "lot": 5500,
-      "year": 1950,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Post-closing occupancy agreement through January 4, 2027"
-        }
-      ],
-      "notes": "CBS single-family home in Hollywood Terrace. No HOA, public sewer. Post-closing occupancy agreement through January 4, 2027. Cosmetic value-add flip or rental hold near I-95 and Downtown Hollywood.",
-      "photos": "https://photos.app.goo.gl/FHeUNAtbJz4mzGnF8",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796226912/2509-grant-st-hollywood.jpg",
-          "alt": "2509 Grant St, Hollywood, FL 33020"
-        }
-      ],
-      "price": 313100
-    },
-    {
-      "slug": "1628-lauderdale-manor-dr-fort-lauderdale-fl-33311",
-      "address": "1628 Lauderdale Manor Dr",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 572,
-      "lot": 4831,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs full cosmetic rehab"
-        }
-      ],
-      "notes": "CBS home in Fort Lauderdale. Needs full cosmetic rehab. Vacant at closing. Drive-by only. 2/1 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222928/1628-lauderdale-manor-dr-fort-lauderdale.jpg",
-          "alt": "1628 Lauderdale Manor Dr, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 226500
-    },
-    {
-      "slug": "nw-68th-ln-margate-fl-33063",
-      "address": "NW 68th Ln",
-      "city": "Margate",
-      "zip": "33063",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 2036,
-      "lot": 6284,
-      "year": 1992,
-      "pool": true,
-      "parking": "2-car garage",
-      "extras": [],
-      "notes": "CBS waterfront pool home built in 1992, in good condition. Large layout with 2-car garage and vaulted ceilings. Roof 17 years old, A/C 7 years old, water heater 1 year old. HOA $250/month with no rental restrictions. Great for a fix and flip or long-term rental. Currently owner-occupied; vacant at closing.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222507/nw-68th-ln-margate.jpg",
-          "alt": "NW 68th Ln, Margate, FL 33063"
-        }
-      ],
-      "price": 533600
     }
   ]
 }
