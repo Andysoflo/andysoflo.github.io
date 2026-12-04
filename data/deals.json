@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-03T21:18:03.782Z",
+  "updatedAt": "2026-12-04T00:03:08.171Z",
   "deals": [
+    {
+      "slug": "4709-nw-48th-ter-tamarac-fl-33319",
+      "address": "4709 NW 48th Ter",
+      "city": "Tamarac",
+      "zip": "33319",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1642,
+      "lot": 2848,
+      "year": 2018,
+      "pool": false,
+      "parking": "1-car garage",
+      "extras": [
+        {
+          "label": "TENANT STATUS",
+          "value": "Vacant"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light cosmetic: deep cleaning, interior paint and new carpet"
+        }
+      ],
+      "notes": "Approved short sale. Newer construction (2018) two-story home with a 1-car garage in a community with a pool and playground. Great overall condition; needs only light cosmetic work (deep cleaning, interior paint, new carpet) before relisting. HOA $34/month. Vacant and easy to show.",
+      "photos": "https://drive.google.com/drive/folders/1C01VfDMTFB9-5NgqKX00bBUM8-9ior8r?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796336964/4709-nw-48th-ter-tamarac.jpg",
+          "alt": "4709 NW 48th Ter, Tamarac, FL 33319"
+        }
+      ],
+      "price": 419300
+    },
+    {
+      "slug": "1016-wyoming-ave-fort-lauderdale-fl-33312",
+      "address": "1016 Wyoming Ave",
+      "city": "Fort Lauderdale",
+      "zip": "33312",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1778,
+      "lot": 7999,
+      "year": 1963,
+      "pool": true,
+      "parking": "2-car carport",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Jan 28, 2027"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Vacant at closing"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated rehab $65K"
+        }
+      ],
+      "notes": "3 Bed / 2 Bath single-family pool home in Melrose Park, Fort Lauderdale. Private pool (surface and pump in good condition per seller), 2-car carport, tile roof about 15 years old in good condition per seller, no HOA. Estimated rehab $65K. Vacant at closing; buyer assumes any contents left behind. Contingent on probate approval. EMD $10,000.",
+      "photos": "https://drive.google.com/drive/folders/1X_ctbC6b4GUmEIWf0Hi3qNBP-McVtJsC?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796333956/1016-wyoming-ave-fort-lauderdale.jpg",
+          "alt": "1016 Wyoming Ave, Fort Lauderdale, FL 33312"
+        }
+      ],
+      "price": 422200
+    },
     {
       "slug": "3244-nw-114th-ter-coral-springs-fl-33065",
       "address": "3244 NW 114th Ter",
@@ -318,70 +390,6 @@
         }
       ],
       "price": 533600
-    },
-    {
-      "slug": "212-se-5th-st-dania-beach-fl-33004",
-      "address": "212 SE 5th St",
-      "city": "Dania Beach",
-      "zip": "33004",
-      "county": "Broward",
-      "type": "Land",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "lot": 8142,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "RS-6000"
-        },
-        {
-          "label": "FOLIO",
-          "value": "514203120061"
-        }
-      ],
-      "notes": "Cleared residential lot east of US-1 in South Dania Heights. Street access from SE 5th St and alley access on the south side. City water/sewer and electric reported available by the seller. The lot sits behind an existing home. A variance may be needed because the lot is slightly short of the City's standard. 2026 taxes: $2,673.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796222218/212-se-5th-st-dania-beach.jpg",
-          "alt": "212 SE 5th St, Dania Beach, FL 33004"
-        }
-      ],
-      "price": 145500
-    },
-    {
-      "slug": "7028-golf-pointe-cir-tamarac-fl-33321",
-      "address": "7028 Golf Pointe Cir",
-      "city": "Tamarac",
-      "zip": "33321",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 3,
-      "sqft": 2279,
-      "lot": 6870,
-      "year": null,
-      "pool": false,
-      "parking": "2-car garage",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs updating and a new roof"
-        }
-      ],
-      "notes": "Lakefront CBS home with a 2-car garage, vaulted ceilings, skylights and central A/C. Low HOA of $115/month. Needs updating and a new roof. 2,015 SF per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796161438/7028-golf-pointe-cir-tamarac.jpg",
-          "alt": "7028 Golf Pointe Cir, Tamarac, FL 33321"
-        }
-      ],
-      "price": 411000
     }
   ]
 }
