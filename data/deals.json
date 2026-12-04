@@ -1,6 +1,129 @@
 {
-  "updatedAt": "2026-12-04T16:23:03.545Z",
+  "updatedAt": "2026-12-04T18:16:24.549Z",
   "deals": [
+    {
+      "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
+      "address": "1844 NE 46th St",
+      "city": "Fort Lauderdale",
+      "zip": "33308",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 4,
+      "sqft": 2323,
+      "lot": 7500,
+      "year": null,
+      "pool": false,
+      "parking": "8 parking spaces",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RMM-25"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "2 smaller units need kitchen and bathroom remodel."
+        }
+      ],
+      "notes": "4 legal units (1/1 each). New roof (1 year old, permitted). Two larger units are rent-ready; two smaller units need kitchen and bathroom remodels. Coin-op laundry. Sprinkler system, gas meter, 3 FPL meters + 2 submeters, 3 newer water heaters. Public water and municipal sewer. Townhouse development potential: plans for 3 two-story townhomes (~1,760 SF each) with attached garages, available and negotiable.",
+      "photos": "https://drive.google.com/drive/folders/1L1HSRgHKIpeL_IZdblNTBOgTR4bE7At3",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007964/1844-ne-46th-st-fort-lauderdale.jpg",
+          "alt": "1844 NE 46th St, Fort Lauderdale, FL 33308"
+        }
+      ],
+      "price": 664300
+    },
+    {
+      "slug": "5534-ne-1st-ave-miami-fl-33137",
+      "address": "5534 NE 1st Ave",
+      "city": "Miami",
+      "zip": "33137",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1270,
+      "lot": 3650,
+      "year": 1949,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Value-add opportunity. 750 SF per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007413/5534-ne-1st-ave-miami.jpg",
+          "alt": "5534 NE 1st Ave, Miami, FL 33137"
+        }
+      ],
+      "price": 411000
+    },
+    {
+      "slug": "1112-sw-11th-ave-miami-fl-33129",
+      "address": "1112 SW 11th Ave",
+      "city": "Miami",
+      "zip": "33129",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 5,
+      "baths": 3,
+      "sqft": 1980,
+      "lot": 5000,
+      "year": 1978,
+      "pool": false,
+      "parking": "New concrete driveway with EV charger",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "T3-O"
+        }
+      ],
+      "notes": "Legal duplex (3/2 + 2/1), CBS, one story, 2,178 SF total. Fully renovated: new kitchens with quartz, new baths, new floors, impact windows and doors, new A/C, tankless water heaters. Room for a pool. No HOA. Flood Zone X.",
+      "photos": "https://drive.google.com/drive/folders/1iGJLgqz_fGadALC5acjPHr_i4Tm3NqGh?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796007047/1112-sw-11th-ave-miami.jpg",
+          "alt": "1112 SW 11th Ave, Miami, FL 33129"
+        }
+      ],
+      "price": 1011800
+    },
+    {
+      "slug": "561-sw-75th-ter-plantation-fl-33317",
+      "address": "561 SW 75th Ter",
+      "city": "Plantation",
+      "zip": "33317",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 3094,
+      "lot": 13000,
+      "year": 1970,
+      "pool": true,
+      "parking": "2-car garage",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Seller stays 30 days after closing"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs rehab"
+        }
+      ],
+      "notes": "One-story waterfront pool home in Eldorado Estates, Plantation, on a 13,000 SF lot. Screened pool and 2-car garage. Next to Broward Mall. Needs rehab. Seller stays 30 days after closing. Buyer to verify all information.",
+      "photos": "https://drive.google.com/drive/folders/1vi7V1YdJCJ1piw0w5TGo52DmONDw-OPk?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796398972/561-sw-75th-ter-plantation.jpg",
+          "alt": "561 SW 75th Ter, Plantation, FL 33317"
+        }
+      ],
+      "price": 766500
+    },
     {
       "slug": "xxxxx-30th-ct-west-palm-beach-fl-33407",
       "address": "XXXXX 30th Ct",
