@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:15:58.704Z",
+  "updatedAt": "2026-12-07T13:44:58.309Z",
   "deals": [
     {
       "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
@@ -365,36 +365,6 @@
         }
       ],
       "price": 414600
-    },
-    {
-      "slug": "892-nw-66th-ave-plantation-fl-33317",
-      "address": "892 NW 66th Ave",
-      "city": "Plantation",
-      "zip": "33317",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1704,
-      "lot": 13100,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab"
-        }
-      ],
-      "notes": "3 bed / 2 bath single-family home in Plantation on a 13,100 SF lot. Needs rehab.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796244914/892-nw-66th-ave-plantation.jpg",
-          "alt": "892 NW 66th Ave, Plantation, FL 33317"
-        }
-      ],
-      "price": 623400
     }
   ]
 }
