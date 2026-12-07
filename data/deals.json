@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T17:22:46.183Z",
+  "updatedAt": "2026-12-07T19:48:42.625Z",
   "deals": [
     {
       "slug": "1844-ne-46th-st-fort-lauderdale-fl-33308",
@@ -89,70 +89,6 @@
         }
       ],
       "price": 1011800
-    },
-    {
-      "slug": "561-sw-75th-ter-plantation-fl-33317",
-      "address": "561 SW 75th Ter",
-      "city": "Plantation",
-      "zip": "33317",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 3,
-      "sqft": 3094,
-      "lot": 13000,
-      "year": 1970,
-      "pool": true,
-      "parking": "2-car garage",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Seller stays 30 days after closing"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab"
-        }
-      ],
-      "notes": "One-story waterfront pool home in Eldorado Estates, Plantation, on a 13,000 SF lot. Screened pool and 2-car garage. Next to Broward Mall. Needs rehab. Seller stays 30 days after closing. Buyer to verify all information.",
-      "photos": "https://drive.google.com/drive/folders/1vi7V1YdJCJ1piw0w5TGo52DmONDw-OPk?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796398972/561-sw-75th-ter-plantation.jpg",
-          "alt": "561 SW 75th Ter, Plantation, FL 33317"
-        }
-      ],
-      "price": 766500
-    },
-    {
-      "slug": "xxxxx-30th-ct-west-palm-beach-fl-33407",
-      "address": "XXXXX 30th Ct",
-      "city": "West Palm Beach",
-      "zip": "33407",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 5,
-      "baths": 2,
-      "sqft": 2228,
-      "lot": 7666,
-      "year": 1954,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Full renovation; roof and AC replacement recommended"
-        }
-      ],
-      "notes": "CBS home with an oversized family room featuring vaulted ceilings, exposed beams and a loft-style layout, plus a spacious kitchen and dining area. Roof and AC permits from 2009 (window units also present). Public water and sewer. Not in a flood zone. Needs extensive updating throughout: flooring, interior walls and ceilings, kitchen cabinets, countertops and fixtures, and a bathroom renovation. Roof and AC replacement recommended. Great candidate for a full remodel and resale or a long-term rental.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796398014/xxxxx-30th-ct-west-palm-beach.jpg",
-          "alt": "XXXXX 30th Ct, West Palm Beach, FL 33407"
-        }
-      ],
-      "price": 360500
     }
   ]
 }
