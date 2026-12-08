@@ -1,6 +1,145 @@
 {
-  "updatedAt": "2026-12-08T22:15:29.956Z",
+  "updatedAt": "2026-12-08T23:22:55.048Z",
   "deals": [
+    {
+      "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
+      "address": "18020 NW 7th Ave",
+      "city": "Miami Gardens",
+      "zip": "33169",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1549,
+      "lot": 7725,
+      "year": 1959,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "FOLIO",
+          "value": "34-2111-003-0040"
+        }
+      ],
+      "notes": "3 Bed / 2 Bath single-family home in Miami Gardens with 1,549 SF of living area (1,915 SF total) on a 7,725 SF lot. Built in 1959. Value-add potential as a rental or fix and flip. Cash or hard money only.",
+      "photos": "https://www.dropbox.com/scl/fo/9rknfezwzkirtozsjl6v2/ALcGZxmPx7nkXaWLrRDseHM?rlkey=scnznp1q09k3snphnmoh2rqnw&st=wn96ez0d&e=1&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796766842/18020-nw-7th-ave-miami-gardens.jpg",
+          "alt": "18020 NW 7th Ave, Miami Gardens, FL 33169"
+        }
+      ],
+      "price": 417200
+    },
+    {
+      "slug": "21332-sw-87th-pl-cutler-bay-fl-33189",
+      "address": "21332 SW 87th Pl",
+      "city": "Cutler Bay",
+      "zip": "33189",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2.5,
+      "sqft": 1824,
+      "lot": 4099,
+      "year": 1998,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Jan 11, 2027"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Vacant at closing"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic rehab"
+        },
+        {
+          "label": "FOLIO",
+          "value": "36-6009-026-0220"
+        }
+      ],
+      "notes": "Two-story lakefront home in a gated community with pool and amenities, no rental restrictions. HOA $130/mo plus $160/quarter. Garage converted to living space (garage door still in place). Original roof with no known issues; A/C and water heater 2014; upstairs flooring updated; back deck in good condition. Clean but dated, needs cosmetic rehab. Vacant at closing. EMD $10K. 4/2 per county.",
+      "photos": "https://drive.google.com/drive/folders/1vVUN-bVBnri-j-jIi47X7OguyX4BHnF1?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796764715/21332-sw-87th-pl-cutler-bay.jpg",
+          "alt": "21332 SW 87th Pl, Cutler Bay, FL 33189"
+        }
+      ],
+      "price": 406800
+    },
+    {
+      "slug": "3330-nw-98th-st-miami-fl-33147",
+      "address": "3330 NW 98th St",
+      "city": "Miami",
+      "zip": "33147",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1626,
+      "lot": 8400,
+      "year": 1953,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Jan 4, 2027"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Seller 30-day post-occupancy with $10K escrow holdback"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab"
+        },
+        {
+          "label": "FOLIO",
+          "value": "30-3104-005-3720"
+        }
+      ],
+      "notes": "4 Bed / 2 Bath single-family home in unincorporated Miami-Dade (West Little River). Concrete block construction, 8,400 SF lot, no HOA. Needs a full rehab. Seller has a 30-day post-occupancy with a $10K escrow holdback. EMD $10K.",
+      "photos": "https://drive.google.com/drive/folders/1NrMIb6YNOmpb4XqN2uCvicdaTZJybo01?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796764713/3330-nw-98th-st-miami.jpg",
+          "alt": "3330 NW 98th St, Miami, FL 33147"
+        }
+      ],
+      "price": 422200
+    },
+    {
+      "slug": "xxxxx-sw-184th-ter-cutler-bay-fl-33157",
+      "address": "XXXXX SW 184th Ter",
+      "city": "Cutler Bay",
+      "zip": "33157",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1953,
+      "lot": 9416,
+      "year": 1971,
+      "pool": false,
+      "parking": "Garage",
+      "extras": [],
+      "notes": "Spacious Cutler Bay home with multiple living areas: living room, separate family room and a flexible-use bonus room. Open kitchen with granite countertops, ample cabinetry and breakfast bar. Tile flooring throughout. Primary suite with en-suite bath and walk-in closet. Laundry area and garage. Concrete block construction. 3/2 per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796763963/xxxxx-sw-184th-ter-cutler-bay.jpg",
+          "alt": "XXXXX SW 184th Ter, Cutler Bay, FL 33157"
+        }
+      ],
+      "price": 540800
+    },
     {
       "slug": "15182-steffen-ln-loxahatchee-fl-33470",
       "address": "15182 Steffen Ln",
