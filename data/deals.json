@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T21:11:34.541Z",
+  "updatedAt": "2026-12-08T22:15:29.956Z",
   "deals": [
     {
       "slug": "15182-steffen-ln-loxahatchee-fl-33470",
@@ -234,91 +234,6 @@
         }
       ],
       "price": 755300
-    },
-    {
-      "slug": "4381-sw-16th-st-miami-fl-33134",
-      "address": "4381 SW 16th St",
-      "city": "Miami",
-      "zip": "33134",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 5,
-      "baths": 2,
-      "sqft": 1637,
-      "lot": 6120,
-      "year": 1941,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Estimated repairs $100K"
-        }
-      ],
-      "notes": "5 Bed / 2 Bath single-family home on a 6,120 SF lot, built in 1941. Estimated repairs $100K.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796662959/4381-sw-16th-st-miami.jpg",
-          "alt": "4381 SW 16th St, Miami, FL 33134"
-        }
-      ],
-      "price": 950400
-    },
-    {
-      "slug": "892-nw-66th-ave-plantation-fl-33317",
-      "address": "892 NW 66th Ave",
-      "city": "Plantation",
-      "zip": "33317",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1704,
-      "lot": 13100,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Estimated repairs $70K"
-        }
-      ],
-      "notes": "3 bed / 2 bath single-family home in Plantation on a 13,100 SF lot. Needs rehab.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796244914/892-nw-66th-ave-plantation.jpg",
-          "alt": "892 NW 66th Ave, Plantation, FL 33317"
-        }
-      ],
-      "price": 617900
-    },
-    {
-      "slug": "6660-arthur-st-hollywood-fl-33024",
-      "address": "6660 Arthur St",
-      "city": "Hollywood",
-      "zip": "33024",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1432,
-      "lot": 6414,
-      "year": null,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "4 Bed / 2 Bath CBS single-family pool home in Hollywood, on a 6,414 SF lot.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796661371/6660-arthur-st-hollywood.jpg",
-          "alt": "6660 Arthur St, Hollywood, FL 33024"
-        }
-      ],
-      "price": 401600
     }
   ]
 }
