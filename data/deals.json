@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T01:41:48.775Z",
+  "updatedAt": "2026-12-08T21:11:34.541Z",
   "deals": [
     {
       "slug": "15182-steffen-ln-loxahatchee-fl-33470",
@@ -319,31 +319,6 @@
         }
       ],
       "price": 401600
-    },
-    {
-      "slug": "801-nw-199th-st-miami-gardens-fl-33169",
-      "address": "801 NW 199th St",
-      "city": "Miami Gardens",
-      "zip": "33169",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1107,
-      "lot": 7500,
-      "year": 1959,
-      "pool": false,
-      "parking": "Carport",
-      "extras": [],
-      "notes": "3 Bed / 2 Bath CBS single-family home on a large 7,500 SF lot in Miami Gardens. Carport, utility room and a spacious backyard. Near Hard Rock Stadium, shopping and major roads.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796660890/801-nw-199th-st-miami-gardens.jpg",
-          "alt": "801 NW 199th St, Miami Gardens, FL 33169"
-        }
-      ],
-      "price": 400700
     }
   ]
 }
