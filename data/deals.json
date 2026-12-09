@@ -1,6 +1,226 @@
 {
-  "updatedAt": "2026-12-09T21:27:43.078Z",
+  "updatedAt": "2026-12-09T23:28:57.117Z",
   "deals": [
+    {
+      "slug": "55xx-sw-7th-st-margate-fl-33068",
+      "address": "55XX SW 7th St",
+      "city": "Margate",
+      "zip": "33068",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1176,
+      "lot": 6506,
+      "year": null,
+      "pool": true,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated rehab $50K-$80K"
+        }
+      ],
+      "notes": "Margate fix and flip opportunity. 4/2 CBS pool home, originally a 3/2 with the enclosed carport converted into a 4th bedroom. Estimated rehab $50K-$80K. Access by appointment only.",
+      "photos": "https://www.dropbox.com/scl/fo/1vdxvxu813xwq4ooxlkct/AIZO5BXAp6-GF_iQ9fYfmgc?rlkey=c2v17tfof7d8xk4nbw0p4x920&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796851034/55xx-sw-7th-st-margate.jpg",
+          "alt": "55XX SW 7th St, Margate, FL 33068"
+        }
+      ],
+      "price": 338900
+    },
+    {
+      "slug": "21710-sw-111th-ave-miami-fl-33170",
+      "address": "21710 SW 111th Ave",
+      "city": "Miami",
+      "zip": "33170",
+      "county": "Miami-Dade",
+      "type": "Development Project",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "lot": 21392,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "0.49-acre lot (21,392 SF) with approved plans for a custom 4 bed / 4 bath home. Septic tank. County records still show a 4/2, 2,046 SF single family home built in 1954.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796850906/21710-sw-111th-ave-miami.jpg",
+          "alt": "21710 SW 111th Ave, Miami, FL 33170"
+        }
+      ],
+      "price": 298700
+    },
+    {
+      "slug": "2223-coolidge-st-hollywood-fl-33020",
+      "address": "2223 Coolidge St",
+      "city": "Hollywood",
+      "zip": "33020",
+      "county": "Broward",
+      "type": "Development Project",
+      "beds": null,
+      "baths": null,
+      "sqft": 880,
+      "lot": 6719,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$600"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Currently collecting approx. $600/month"
+        },
+        {
+          "label": "ZONING",
+          "value": "DH-1 (Dixie Highway Low Intensity Multi-Family District)"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Existing 880 SF wood-frame house is a teardown"
+        }
+      ],
+      "notes": "Teardown: existing 880 SF wood-frame house on a 6,719 SF lot zoned DH-1 (Dixie Highway Low Intensity Multi-Family District). Potential for a duplex or 4 units via administrative variance; similar 4-unit projects nearby under the same zoning. Currently collecting approx. $600/month while plans are submitted and approved.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://i.imgur.com/HWV0eFP.jpeg",
+          "alt": "2223 Coolidge St, Hollywood, FL 33020"
+        }
+      ],
+      "price": 244200
+    },
+    {
+      "slug": "713-nw-9th-ct-hallandale-beach-fl-33009",
+      "address": "713 NW 9th Ct",
+      "city": "Hallandale Beach",
+      "zip": "33009",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 885,
+      "lot": 5560,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RS-7"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated repairs $45,000"
+        }
+      ],
+      "notes": "2/1 single family home in Hallandale Beach on a 5,560 SF RS-7 lot. Estimated repairs of $45,000.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796847183/713-nw-9th-ct-hallandale-beach.jpg",
+          "alt": "713 NW 9th Ct, Hallandale Beach, FL 33009"
+        }
+      ],
+      "price": 278000
+    },
+    {
+      "slug": "951-nw-34th-way-lauderhill-fl-33311",
+      "address": "951 NW 34th Way",
+      "city": "Lauderhill",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 836,
+      "lot": 5998,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs full updating. Can be converted to a 3/2."
+        }
+      ],
+      "notes": "3/1 concrete block home in Lauderhill with room to convert to a 3/2. Needs full updating. Tenant occupied: drive-by only, please do not disturb the tenants.",
+      "photos": "https://photos.google.com/share/AF1QipNNJBZr9G71ai2iBv6-bCEYxK4reAJ1JOPYn1OZ0C3frh_jtlXT4NVemA-qajZ0sg?key=SGxWMklXSFhSeTltNVZZR1R3Z2lGZHB5X3FOM25B",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796844439/951-nw-34th-way-lauderhill.jpg",
+          "alt": "951 NW 34th Way, Lauderhill, FL 33311"
+        }
+      ],
+      "price": 267800
+    },
+    {
+      "slug": "4xx-n-62nd-ave-hollywood-fl-33024",
+      "address": "4xx N 62nd Ave",
+      "city": "Hollywood",
+      "zip": "33024",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 964,
+      "lot": 6451,
+      "year": null,
+      "pool": false,
+      "parking": "Plenty of parking",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,385"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "1/1 rented at $1,385/mo, month-to-month. 2/1 vacant."
+        }
+      ],
+      "notes": "Duplex with 2 detached units, remodeled in 2022 and rent ready. 2/1 vacant, 1/1 rented month-to-month. 2 electric meters, 2 septic tanks.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796844143/4xx-n-62nd-ave-hollywood.jpg",
+          "alt": "4xx N 62nd Ave, Hollywood, FL 33024"
+        }
+      ],
+      "price": 411000
+    },
+    {
+      "slug": "2933-ne-1st-ave-wilton-manors-fl-33334",
+      "address": "2933 NE 1st Ave",
+      "city": "Wilton Manors",
+      "zip": "33334",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1642,
+      "lot": 6498,
+      "year": 1956,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "Waterfront pool home in Wilton Manors with no HOA. Single-story 3/2 with a spacious kitchen, terrazzo floors and a bright living area that opens to a screened patio overlooking the pool and waterway.",
+      "photos": "https://photos.app.goo.gl/xUzLbx4xyEdzXFGR9",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796833234/2933-ne-1st-ave-wilton-manors.jpg",
+          "alt": "2933 NE 1st Ave, Wilton Manors, FL 33334"
+        }
+      ],
+      "price": 689900
+    },
     {
       "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
       "address": "18020 NW 7th Ave",
@@ -72,31 +292,6 @@
         }
       ],
       "price": 422200
-    },
-    {
-      "slug": "xxxxx-sw-184th-ter-cutler-bay-fl-33157",
-      "address": "XXXXX SW 184th Ter",
-      "city": "Cutler Bay",
-      "zip": "33157",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1953,
-      "lot": 9416,
-      "year": 1971,
-      "pool": false,
-      "parking": "Garage",
-      "extras": [],
-      "notes": "Spacious Cutler Bay home with multiple living areas: living room, separate family room and a flexible-use bonus room. Open kitchen with granite countertops, ample cabinetry and breakfast bar. Tile flooring throughout. Primary suite with en-suite bath and walk-in closet. Laundry area and garage. Concrete block construction. 3/2 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796763963/xxxxx-sw-184th-ter-cutler-bay.jpg",
-          "alt": "XXXXX SW 184th Ter, Cutler Bay, FL 33157"
-        }
-      ],
-      "price": 540800
     }
   ]
 }
