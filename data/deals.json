@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T17:50:40.519Z",
+  "updatedAt": "2026-12-09T19:28:54.733Z",
   "deals": [
     {
       "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
@@ -249,36 +249,6 @@
         }
       ],
       "price": 581900
-    },
-    {
-      "slug": "xxxx-nw-11th-ct-fort-lauderdale-fl-33311",
-      "address": "xxxx NW 11th Ct",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1006,
-      "lot": 6700,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab: older kitchen and bath"
-        }
-      ],
-      "notes": "2 Bed / 1 Bath single-family home in Fort Lauderdale on a 6,700 SF lot with a large yard. Tile floors throughout. Needs rehab: older kitchen and bath.",
-      "photos": "https://drive.google.com/drive/folders/1gS8PyCGigigSZKQCbs3v5ARM-yZnwO0v",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796682987/xxxx-nw-11th-ct-fort-lauderdale.jpg",
-          "alt": "xxxx NW 11th Ct, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 267800
     }
   ]
 }
