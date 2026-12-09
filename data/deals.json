@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T19:28:54.733Z",
+  "updatedAt": "2026-12-09T21:27:43.078Z",
   "deals": [
     {
       "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
@@ -30,48 +30,6 @@
         }
       ],
       "price": 417200
-    },
-    {
-      "slug": "21332-sw-87th-pl-cutler-bay-fl-33189",
-      "address": "21332 SW 87th Pl",
-      "city": "Cutler Bay",
-      "zip": "33189",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2.5,
-      "sqft": 1824,
-      "lot": 4099,
-      "year": 1998,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Jan 11, 2027"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Vacant at closing"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic rehab"
-        },
-        {
-          "label": "FOLIO",
-          "value": "36-6009-026-0220"
-        }
-      ],
-      "notes": "Two-story lakefront home in a gated community with pool and amenities, no rental restrictions. HOA $130/mo plus $160/quarter. Garage converted to living space (garage door still in place). Original roof with no known issues; A/C and water heater 2014; upstairs flooring updated; back deck in good condition. Clean but dated, needs cosmetic rehab. Vacant at closing. EMD $10K. 4/2 per county.",
-      "photos": "https://drive.google.com/drive/folders/1vVUN-bVBnri-j-jIi47X7OguyX4BHnF1?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796764715/21332-sw-87th-pl-cutler-bay.jpg",
-          "alt": "21332 SW 87th Pl, Cutler Bay, FL 33189"
-        }
-      ],
-      "price": 406800
     },
     {
       "slug": "3330-nw-98th-st-miami-fl-33147",
@@ -139,116 +97,6 @@
         }
       ],
       "price": 540800
-    },
-    {
-      "slug": "15182-steffen-ln-loxahatchee-fl-33470",
-      "address": "15182 Steffen Ln",
-      "city": "Loxahatchee",
-      "zip": "33470",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1996,
-      "lot": 2178005,
-      "year": 1996,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "4 Bed / 2 Bath + den home on a 5-acre equestrian and agricultural property in Loxahatchee Groves. Frame and stucco, built 1996. Eat-in kitchen, stone fireplace, mud and laundry room, screened pool and patio, pastures and chicken coop. Close to the Polo Grounds.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796684882/15182-steffen-ln-loxahatchee.jpg",
-          "alt": "15182 Steffen Ln, Loxahatchee, FL 33470"
-        }
-      ],
-      "price": 798900
-    },
-    {
-      "slug": "2757-nw-116th-ter-coral-springs-fl-33065",
-      "address": "2757 NW 116th Ter",
-      "city": "Coral Springs",
-      "zip": "33065",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 2706,
-      "lot": 12500,
-      "year": 1974,
-      "pool": true,
-      "parking": "2-car garage",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs renovation"
-        }
-      ],
-      "notes": "4 Bed / 2 Bath CBS single-family pool home in Coral Springs on an oversized 12,500 SF lot. 2,706 SF, split floor plan, 2-car garage, private pool, no HOA. Value-add renovation.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796684881/2757-nw-116th-ter-coral-springs.jpg",
-          "alt": "2757 NW 116th Ter, Coral Springs, FL 33065"
-        }
-      ],
-      "price": 623400
-    },
-    {
-      "slug": "11761-sw-173rd-st-miami-fl-33177",
-      "address": "11761 SW 173rd St",
-      "city": "Miami",
-      "zip": "33177",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1162,
-      "lot": 7500,
-      "year": 1961,
-      "pool": false,
-      "parking": "3-car garage",
-      "extras": [],
-      "notes": "3 Bed / 1 Bath CBS single-family home in South Miami Heights on a 7,500 SF lot. 3-car garage, large backyard with room for a pool or expansion, no HOA. 2/1 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796684879/11761-sw-173rd-st-miami.jpg",
-          "alt": "11761 SW 173rd St, Miami, FL 33177"
-        }
-      ],
-      "price": 466500
-    },
-    {
-      "slug": "419-3rd-ave-lake-worth-beach-fl-33460",
-      "address": "419 3rd Ave",
-      "city": "Lake Worth Beach",
-      "zip": "33460",
-      "county": "Palm Beach",
-      "type": "",
-      "beds": 7,
-      "baths": 6,
-      "sqft": 1377,
-      "lot": 6534,
-      "year": 1938,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Renovation / value-add"
-        }
-      ],
-      "notes": "Triplex in Lake Worth Beach: a 3 Bed / 2 Bath single-family residence plus a separate two-story building with two 2 Bed / 2 Bath apartments (one per floor). Separate entrances. Concrete block and frame construction, built 1938, 6,534 SF lot. Renovation play with rent upside.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796684880/419-3rd-ave-lake-worth-beach.jpg",
-          "alt": "419 3rd Ave, Lake Worth Beach, FL 33460"
-        }
-      ],
-      "price": 581900
     }
   ]
 }
