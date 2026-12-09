@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T23:22:55.048Z",
+  "updatedAt": "2026-12-09T17:50:40.519Z",
   "deals": [
     {
       "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
@@ -279,100 +279,6 @@
         }
       ],
       "price": 267800
-    },
-    {
-      "slug": "2990-nw-55th-st-miami-fl-33142",
-      "address": "2990 NW 55th St",
-      "city": "Miami",
-      "zip": "33142",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1432,
-      "lot": 4644,
-      "year": 1960,
-      "pool": false,
-      "parking": "Covered carport",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "By Jan 1, 2027"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic refresh (paint, bath update, fixtures). Room to add a master suite (buyer to verify permitting)."
-        }
-      ],
-      "notes": "3 Bed / 1 Bath CBS single-family home in Miami. Roof 2023, impact windows and doors 2022, updated kitchen with shaker cabinets and stainless appliances, tile and terrazzo floors. Covered carport and rear storage room with space to add a master suite (buyer to verify permitting). Delivered vacant at closing. Terms: cash or hard money, EMD $10,000, no inspection period, sold as-is, proof of funds required. 1,081 SF per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796672164/2990-nw-55th-st-miami.jpg",
-          "alt": "2990 NW 55th St, Miami, FL 33142"
-        }
-      ],
-      "price": 391300
-    },
-    {
-      "slug": "575-nw-134th-st-north-miami-fl-33168",
-      "address": "575 NW 134th St",
-      "city": "North Miami",
-      "zip": "33168",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1205,
-      "lot": 7874,
-      "year": 1953,
-      "pool": false,
-      "parking": "Garage converted to efficiency (unpermitted)",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Full rehab · Roof needs replacement · Dated interior · Est. rehab $75K"
-        }
-      ],
-      "notes": "3 Bed / 2 Bath single-family home in North Miami, built in 1953, on a 7,874 SF lot. Full rehab required: roof needs replacement and dated interior. Garage converted into an unpermitted efficiency with bathroom (functions as 4 Bed / 3 Bath). Cash or hard money.",
-      "photos": "https://drive.google.com/drive/folders/1gI1HPOlLp1D_wKYLqaaHkwO2d7tduqap?usp=drive_link",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796668927/575-nw-134th-st-north-miami.jpg",
-          "alt": "575 NW 134th St, North Miami, FL 33168"
-        }
-      ],
-      "price": 350100
-    },
-    {
-      "slug": "2443-bimini-ln-fort-lauderdale-fl-33312",
-      "address": "2443 Bimini Ln",
-      "city": "Fort Lauderdale",
-      "zip": "33312",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1545,
-      "lot": 7696,
-      "year": 1955,
-      "pool": true,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs full rehab"
-        }
-      ],
-      "notes": "2 Bed / 2 Bath CBS waterfront pool home in the Lauderdale Isles community of Fort Lauderdale, with water access. Needs full rehab.",
-      "photos": "https://photos.app.goo.gl/yGh5Wu82TqkJD1AE6",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796663349/2443-bimini-ln-fort-lauderdale.jpg",
-          "alt": "2443 Bimini Ln, Fort Lauderdale, FL 33312"
-        }
-      ],
-      "price": 755300
     }
   ]
 }
