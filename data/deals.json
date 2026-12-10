@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T02:07:42.784Z",
+  "updatedAt": "2026-12-10T12:52:50.943Z",
   "deals": [
     {
       "slug": "4331-sw-32nd-ct-west-park-fl-33023",
@@ -343,48 +343,6 @@
         }
       ],
       "price": 417200
-    },
-    {
-      "slug": "3330-nw-98th-st-miami-fl-33147",
-      "address": "3330 NW 98th St",
-      "city": "Miami",
-      "zip": "33147",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1626,
-      "lot": 8400,
-      "year": 1953,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Jan 4, 2027"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Seller 30-day post-occupancy with $10K escrow holdback"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Full rehab"
-        },
-        {
-          "label": "FOLIO",
-          "value": "30-3104-005-3720"
-        }
-      ],
-      "notes": "4 Bed / 2 Bath single-family home in unincorporated Miami-Dade (West Little River). Concrete block construction, 8,400 SF lot, no HOA. Needs a full rehab. Seller has a 30-day post-occupancy with a $10K escrow holdback. EMD $10K.",
-      "photos": "https://drive.google.com/drive/folders/1NrMIb6YNOmpb4XqN2uCvicdaTZJybo01?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796764713/3330-nw-98th-st-miami.jpg",
-          "alt": "3330 NW 98th St, Miami, FL 33147"
-        }
-      ],
-      "price": 422200
     }
   ]
 }
