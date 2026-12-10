@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-10T12:52:50.943Z",
+  "updatedAt": "2026-12-10T16:55:32.499Z",
   "deals": [
+    {
+      "slug": "980-ne-157th-ter-north-miami-beach-fl-33162",
+      "address": "980 NE 157th Ter",
+      "city": "North Miami Beach",
+      "zip": "33162",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1.5,
+      "sqft": 980,
+      "lot": 6600,
+      "year": 1952,
+      "pool": false,
+      "parking": "1-car garage",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab"
+        }
+      ],
+      "notes": "3 Bed / 1.5 Bath single-family home in North Miami Beach with a Florida room, screened patio and 1-car garage. Concrete block construction, 6,600 SF lot. The half bath is in the utility room, so the rehab can add a second full bath. Needs a full rehab. Owner occupied: seller is requesting up to a 4-month post-occupancy and needs a buyer who can close quickly. 2/1 per county.",
+      "photos": "https://drive.google.com/drive/folders/1r4ThPs5b9f7nM3Swco7K13yrnYsXuDeu",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796905574/980-ne-157th-ter-north-miami-beach.jpg",
+          "alt": "980 NE 157th Ter, North Miami Beach, FL 33162"
+        }
+      ],
+      "price": 319200
+    },
     {
       "slug": "4331-sw-32nd-ct-west-park-fl-33023",
       "address": "4331 SW 32nd Ct",
