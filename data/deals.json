@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-09T23:28:57.117Z",
+  "updatedAt": "2026-12-10T02:07:42.784Z",
   "deals": [
+    {
+      "slug": "4331-sw-32nd-ct-west-park-fl-33023",
+      "address": "4331 SW 32nd Ct",
+      "city": "West Park",
+      "zip": "33023",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1324,
+      "lot": 8852,
+      "year": 1961,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RS-4"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Fixer. Room to add a bedroom and bathroom."
+        }
+      ],
+      "notes": "Corner-lot fixer in West Park (Lake Forest). One-story CBS 3/1 on an 8,852 SF corner lot with big mature shade trees. Easy to add a bedroom and bathroom. RS-4 zoning, no HOA. Cash only, as-is.",
+      "photos": "https://drive.google.com/drive/folders/12ftb3S2-glkLrmp9FSkxUHpcyWQWadIq?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796857397/4331-sw-32nd-ct-west-park.jpg",
+          "alt": "4331 SW 32nd Ct, West Park, FL 33023"
+        }
+      ],
+      "price": 334800
+    },
     {
       "slug": "55xx-sw-7th-st-margate-fl-33068",
       "address": "55XX SW 7th St",
@@ -195,6 +229,65 @@
         }
       ],
       "price": 411000
+    },
+    {
+      "slug": "606-columbus-pkwy-hollywood-fl-33021",
+      "address": "606 Columbus Pkwy",
+      "city": "Hollywood",
+      "zip": "33021",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1584,
+      "lot": 6600,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RM-9"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated repairs $60,000"
+        }
+      ],
+      "notes": "Two 2/1 homes (792 SF each) on a 6,600 SF RM-9 lot, plus a 308 SF detached garage with studio potential. Estimated repairs of $60,000.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796834324/606-columbus-pkwy-hollywood.jpg",
+          "alt": "606 Columbus Pkwy, Hollywood, FL 33021"
+        }
+      ],
+      "price": 463400
+    },
+    {
+      "slug": "1932-adams-st-hollywood-fl-33020",
+      "address": "1932 Adams St",
+      "city": "Hollywood",
+      "zip": "33020",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1.5,
+      "sqft": 1385,
+      "lot": 5200,
+      "year": 1938,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Vacant East Hollywood house in Parkside, between US-1 and Dixie Hwy. Bank-owned, sold as-is. Block construction, central A/C.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796833703/1932-adams-st-hollywood.jpg",
+          "alt": "1932 Adams St, Hollywood, FL 33020"
+        }
+      ],
+      "price": 396600
     },
     {
       "slug": "2933-ne-1st-ave-wilton-manors-fl-33334",
