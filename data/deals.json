@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T16:55:32.499Z",
+  "updatedAt": "2026-12-10T22:37:01.096Z",
   "deals": [
     {
       "slug": "980-ne-157th-ter-north-miami-beach-fl-33162",
@@ -343,36 +343,6 @@
         }
       ],
       "price": 689900
-    },
-    {
-      "slug": "18020-nw-7th-ave-miami-gardens-fl-33169",
-      "address": "18020 NW 7th Ave",
-      "city": "Miami Gardens",
-      "zip": "33169",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1549,
-      "lot": 7725,
-      "year": 1959,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "FOLIO",
-          "value": "34-2111-003-0040"
-        }
-      ],
-      "notes": "3 Bed / 2 Bath single-family home in Miami Gardens with 1,549 SF of living area (1,915 SF total) on a 7,725 SF lot. Built in 1959. Value-add potential as a rental or fix and flip. Cash or hard money only.",
-      "photos": "https://www.dropbox.com/scl/fo/9rknfezwzkirtozsjl6v2/ALcGZxmPx7nkXaWLrRDseHM?rlkey=scnznp1q09k3snphnmoh2rqnw&st=wn96ez0d&e=1&dl=0",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796766842/18020-nw-7th-ave-miami-gardens.jpg",
-          "alt": "18020 NW 7th Ave, Miami Gardens, FL 33169"
-        }
-      ],
-      "price": 417200
     }
   ]
 }
