@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-10T22:37:01.096Z",
+  "updatedAt": "2026-12-11T00:25:42.997Z",
   "deals": [
+    {
+      "slug": "2736-sw-135th-ave-miramar-fl-33027",
+      "address": "2736 SW 135th Ave",
+      "city": "Miramar",
+      "zip": "33027",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2617,
+      "lot": 5020,
+      "year": 2000,
+      "pool": false,
+      "parking": "2-car garage",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 9, 2027"
+        }
+      ],
+      "notes": "4 Bed / 3 Bath two-story CBS home with a clay tile roof and 2-car garage in the gated Monarch Lakes community in Miramar, off Miramar Parkway near I-75 and Florida's Turnpike. 2,617 SF under air on a 5,020 SF lot, with a bedroom and full bath on the first floor. HOA $160/mo. AC 2007, water heater 2009. Works as a flip or as a live-in for an end buyer. Vacant at closing.",
+      "photos": "https://drive.google.com/drive/folders/1zaPB-rppnY-JjkvKyxIwYYCN-ftcJ0kD?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796935770/2736-sw-135th-ave-miramar.jpg",
+          "alt": "2736 SW 135th Ave, Miramar, FL 33027"
+        }
+      ],
+      "price": 556100
+    },
     {
       "slug": "980-ne-157th-ter-north-miami-beach-fl-33162",
       "address": "980 NE 157th Ter",
