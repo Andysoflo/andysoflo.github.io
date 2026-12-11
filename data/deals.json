@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T00:25:42.997Z",
+  "updatedAt": "2026-12-11T15:00:16.406Z",
   "deals": [
     {
       "slug": "2736-sw-135th-ave-miramar-fl-33027",
@@ -289,90 +289,6 @@
         }
       ],
       "price": 411000
-    },
-    {
-      "slug": "606-columbus-pkwy-hollywood-fl-33021",
-      "address": "606 Columbus Pkwy",
-      "city": "Hollywood",
-      "zip": "33021",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1584,
-      "lot": 6600,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "RM-9"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Estimated repairs $60,000"
-        }
-      ],
-      "notes": "Two 2/1 homes (792 SF each) on a 6,600 SF RM-9 lot, plus a 308 SF detached garage with studio potential. Estimated repairs of $60,000.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796834324/606-columbus-pkwy-hollywood.jpg",
-          "alt": "606 Columbus Pkwy, Hollywood, FL 33021"
-        }
-      ],
-      "price": 463400
-    },
-    {
-      "slug": "1932-adams-st-hollywood-fl-33020",
-      "address": "1932 Adams St",
-      "city": "Hollywood",
-      "zip": "33020",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1.5,
-      "sqft": 1385,
-      "lot": 5200,
-      "year": 1938,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Vacant East Hollywood house in Parkside, between US-1 and Dixie Hwy. Bank-owned, sold as-is. Block construction, central A/C.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796833703/1932-adams-st-hollywood.jpg",
-          "alt": "1932 Adams St, Hollywood, FL 33020"
-        }
-      ],
-      "price": 396600
-    },
-    {
-      "slug": "2933-ne-1st-ave-wilton-manors-fl-33334",
-      "address": "2933 NE 1st Ave",
-      "city": "Wilton Manors",
-      "zip": "33334",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1642,
-      "lot": 6498,
-      "year": 1956,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "Waterfront pool home in Wilton Manors with no HOA. Single-story 3/2 with a spacious kitchen, terrazzo floors and a bright living area that opens to a screened patio overlooking the pool and waterway.",
-      "photos": "https://photos.app.goo.gl/xUzLbx4xyEdzXFGR9",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796833234/2933-ne-1st-ave-wilton-manors.jpg",
-          "alt": "2933 NE 1st Ave, Wilton Manors, FL 33334"
-        }
-      ],
-      "price": 689900
     }
   ]
 }
