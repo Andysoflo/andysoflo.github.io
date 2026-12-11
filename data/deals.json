@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T16:52:43.988Z",
+  "updatedAt": "2026-12-11T20:40:45.107Z",
   "deals": [
     {
       "slug": "2070-nw-5th-ter-pompano-beach-fl-33060",
@@ -84,6 +84,36 @@
         }
       ],
       "price": 411900
+    },
+    {
+      "slug": "2809-ne-9th-ave-wilton-manors-fl-33334",
+      "address": "2809 NE 9th Ave",
+      "city": "Wilton Manors",
+      "zip": "33334",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1280,
+      "lot": 6381,
+      "year": 1962,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Moderate rehab · no central A/C (wall units)"
+        }
+      ],
+      "notes": "Roof and electrical panel replaced in 2023. Concrete block construction, no HOA. Wall-unit A/C (no central A/C). Fix & flip opportunity.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796999648/2809-ne-9th-ave-wilton-manors.jpg",
+          "alt": "2809 NE 9th Ave, Wilton Manors, FL 33334"
+        }
+      ],
+      "price": 556100
     },
     {
       "slug": "995-nw-67th-ave-margate-fl-33063",
