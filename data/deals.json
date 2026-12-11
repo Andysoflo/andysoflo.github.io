@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T20:40:45.107Z",
+  "updatedAt": "2026-12-11T22:27:57.425Z",
   "deals": [
     {
       "slug": "2070-nw-5th-ter-pompano-beach-fl-33060",
@@ -335,40 +335,6 @@
         }
       ],
       "price": 244200
-    },
-    {
-      "slug": "713-nw-9th-ct-hallandale-beach-fl-33009",
-      "address": "713 NW 9th Ct",
-      "city": "Hallandale Beach",
-      "zip": "33009",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 885,
-      "lot": 5560,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "RS-7"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Estimated repairs $45,000"
-        }
-      ],
-      "notes": "2/1 single family home in Hallandale Beach on a 5,560 SF RS-7 lot. Estimated repairs of $45,000.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796847183/713-nw-9th-ct-hallandale-beach.jpg",
-          "alt": "713 NW 9th Ct, Hallandale Beach, FL 33009"
-        }
-      ],
-      "price": 278000
     }
   ]
 }
