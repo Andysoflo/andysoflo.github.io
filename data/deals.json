@@ -1,6 +1,120 @@
 {
-  "updatedAt": "2026-12-11T15:00:16.406Z",
+  "updatedAt": "2026-12-11T16:52:43.988Z",
   "deals": [
+    {
+      "slug": "2070-nw-5th-ter-pompano-beach-fl-33060",
+      "address": "2070 NW 5th Ter",
+      "city": "Pompano Beach",
+      "zip": "33060",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 900,
+      "lot": 6688,
+      "year": 1961,
+      "pool": false,
+      "parking": "1-car carport",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 29, 2027"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab needed"
+        }
+      ],
+      "notes": "Concrete block home in Liberty Park Estates, no HOA. 900 SF under air and 1,306 SF under roof — the full rehab can open up the layout and add a second bath. Delivered vacant at close.",
+      "photos": "https://drive.google.com/drive/folders/1XLo0hp4z9gx06KsiXSg0l3y6fwY1d6Lj?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797002481/2070-nw-5th-ter-pompano-beach.jpg",
+          "alt": "2070 NW 5th Ter, Pompano Beach, FL 33060"
+        }
+      ],
+      "price": 252300
+    },
+    {
+      "slug": "xxxxx-nw-18th-pl-miami-gardens-fl-33054",
+      "address": "XXXXX NW 18th Pl",
+      "city": "Miami Gardens",
+      "zip": "33054",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 864,
+      "lot": 6000,
+      "year": 1953,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Concrete block construction. Roof installed in 2017 and A/C in 2020 per seller (no permits found). Public water, septic. FEMA Flood Zone X. Market rent approx. $2,700/mo.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797002257/xxxxx-nw-18th-pl-miami-gardens.jpg",
+          "alt": "XXXXX NW 18th Pl, Miami Gardens, FL 33054"
+        }
+      ],
+      "price": 324500
+    },
+    {
+      "slug": "1295-sw-4th-terr-pompano-beach-fl-33060",
+      "address": "1295 SW 4th Terr",
+      "city": "Pompano Beach",
+      "zip": "33060",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1037,
+      "lot": 7500,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Outdated but clean. Great fix & flip opportunity.",
+      "photos": "https://drive.google.com/file/d/1RKwxeruDC5XNtqwSnsHsUW5Jjc1-l-xb/view?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796999982/1295-sw-4th-ter-pompano-beach.jpg",
+          "alt": "1295 SW 4th Terr, Pompano Beach, FL 33060"
+        }
+      ],
+      "price": 411900
+    },
+    {
+      "slug": "995-nw-67th-ave-margate-fl-33063",
+      "address": "995 NW 67th Ave",
+      "city": "Margate",
+      "zip": "33063",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1587,
+      "lot": 6073,
+      "year": 1974,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Extensive renovation needed"
+        }
+      ],
+      "notes": "55+ community. Concrete block construction. HOA $82/mo. Extensive renovation needed — fix & flip opportunity.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796999649/995-nw-67th-ave-margate.jpg",
+          "alt": "995 NW 67th Ave, Margate, FL 33063"
+        }
+      ],
+      "price": 262600
+    },
     {
       "slug": "2736-sw-135th-ave-miramar-fl-33027",
       "address": "2736 SW 135th Ave",
@@ -225,70 +339,6 @@
         }
       ],
       "price": 278000
-    },
-    {
-      "slug": "951-nw-34th-way-lauderhill-fl-33311",
-      "address": "951 NW 34th Way",
-      "city": "Lauderhill",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 836,
-      "lot": 5998,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs full updating. Can be converted to a 3/2."
-        }
-      ],
-      "notes": "3/1 concrete block home in Lauderhill with room to convert to a 3/2. Needs full updating. Tenant occupied: drive-by only, please do not disturb the tenants.",
-      "photos": "https://photos.google.com/share/AF1QipNNJBZr9G71ai2iBv6-bCEYxK4reAJ1JOPYn1OZ0C3frh_jtlXT4NVemA-qajZ0sg?key=SGxWMklXSFhSeTltNVZZR1R3Z2lGZHB5X3FOM25B",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796844439/951-nw-34th-way-lauderhill.jpg",
-          "alt": "951 NW 34th Way, Lauderhill, FL 33311"
-        }
-      ],
-      "price": 267800
-    },
-    {
-      "slug": "4xx-n-62nd-ave-hollywood-fl-33024",
-      "address": "4xx N 62nd Ave",
-      "city": "Hollywood",
-      "zip": "33024",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 964,
-      "lot": 6451,
-      "year": null,
-      "pool": false,
-      "parking": "Plenty of parking",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$1,385"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "1/1 rented at $1,385/mo, month-to-month. 2/1 vacant."
-        }
-      ],
-      "notes": "Duplex with 2 detached units, remodeled in 2022 and rent ready. 2/1 vacant, 1/1 rented month-to-month. 2 electric meters, 2 septic tanks.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796844143/4xx-n-62nd-ave-hollywood.jpg",
-          "alt": "4xx N 62nd Ave, Hollywood, FL 33024"
-        }
-      ],
-      "price": 411000
     }
   ]
 }
