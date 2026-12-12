@@ -1,6 +1,48 @@
 {
-  "updatedAt": "2026-12-11T22:27:57.425Z",
+  "updatedAt": "2026-12-12T00:19:44.038Z",
   "deals": [
+    {
+      "slug": "2430-ne-10th-ter-pompano-beach-fl-33064",
+      "address": "2430 NE 10th Ter",
+      "city": "Pompano Beach",
+      "zip": "33064",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1317,
+      "lot": 6000,
+      "year": 1967,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "December 28, 2026"
+        },
+        {
+          "label": "ZONING",
+          "value": "RS-3"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Interior updates; permit prior unpermitted work to close the open code case"
+        },
+        {
+          "label": "VIOLATIONS",
+          "value": "Open City of Pompano Beach code case (unpermitted work and rental-condition items); runs with the property"
+        }
+      ],
+      "notes": "Vacant, no HOA, city water and sewer. Architectural shingle roof replaced in 2019 (per owner, no permit found); central A/C (2016 condenser); tankless water heater (approx. 2019). Open City of Pompano Beach code case for prior unpermitted work (garage conversion, rear addition, extra bathrooms, enclosed porch) — it runs with the property and the buyer assumes it. Sold as-is. Flood zone X500.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797025249/2430-ne-10th-ter-pompano-beach.jpg",
+          "alt": "2430 NE 10th Ter, Pompano Beach, FL 33064"
+        }
+      ],
+      "price": 288300
+    },
     {
       "slug": "2070-nw-5th-ter-pompano-beach-fl-33060",
       "address": "2070 NW 5th Ter",
