@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-12T00:19:44.038Z",
+  "updatedAt": "2026-12-12T16:28:41.848Z",
   "deals": [
+    {
+      "slug": "5504-nw-22nd-st-lauderhill-fl-33313",
+      "address": "5504 NW 22nd St",
+      "city": "Lauderhill",
+      "zip": "33313",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1348,
+      "lot": 3305,
+      "year": 1991,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic updates"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797087049/5504-nw-22nd-st-lauderhill.jpg",
+          "alt": "5504 NW 22nd St, Lauderhill, FL 33313"
+        }
+      ],
+      "price": 365400
+    },
+    {
+      "slug": "19764-nw-54th-ave-miami-gardens-fl-33055",
+      "address": "19764 NW 54th Ave",
+      "city": "Miami Gardens",
+      "zip": "33055",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1658,
+      "lot": 4002,
+      "year": 1985,
+      "pool": false,
+      "parking": "Parking for up to 5 vehicles",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic updates"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797087050/19764-nw-54th-ave-miami-gardens.jpg",
+          "alt": "19764 NW 54th Ave, Miami Gardens, FL 33055"
+        }
+      ],
+      "price": 471400
+    },
     {
       "slug": "2430-ne-10th-ter-pompano-beach-fl-33064",
       "address": "2430 NE 10th Ter",
@@ -310,73 +370,6 @@
         }
       ],
       "price": 338900
-    },
-    {
-      "slug": "21710-sw-111th-ave-miami-fl-33170",
-      "address": "21710 SW 111th Ave",
-      "city": "Miami",
-      "zip": "33170",
-      "county": "Miami-Dade",
-      "type": "Development Project",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "lot": 21392,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "0.49-acre lot (21,392 SF) with approved plans for a custom 4 bed / 4 bath home. Septic tank. County records still show a 4/2, 2,046 SF single family home built in 1954.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796850906/21710-sw-111th-ave-miami.jpg",
-          "alt": "21710 SW 111th Ave, Miami, FL 33170"
-        }
-      ],
-      "price": 298700
-    },
-    {
-      "slug": "2223-coolidge-st-hollywood-fl-33020",
-      "address": "2223 Coolidge St",
-      "city": "Hollywood",
-      "zip": "33020",
-      "county": "Broward",
-      "type": "Development Project",
-      "beds": null,
-      "baths": null,
-      "sqft": 880,
-      "lot": 6719,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$600"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Currently collecting approx. $600/month"
-        },
-        {
-          "label": "ZONING",
-          "value": "DH-1 (Dixie Highway Low Intensity Multi-Family District)"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Existing 880 SF wood-frame house is a teardown"
-        }
-      ],
-      "notes": "Teardown: existing 880 SF wood-frame house on a 6,719 SF lot zoned DH-1 (Dixie Highway Low Intensity Multi-Family District). Potential for a duplex or 4 units via administrative variance; similar 4-unit projects nearby under the same zoning. Currently collecting approx. $600/month while plans are submitted and approved.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://i.imgur.com/HWV0eFP.jpeg",
-          "alt": "2223 Coolidge St, Hollywood, FL 33020"
-        }
-      ],
-      "price": 244200
     }
   ]
 }
