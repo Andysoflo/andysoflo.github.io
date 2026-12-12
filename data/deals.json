@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T20:36:33.879Z",
+  "updatedAt": "2026-12-12T22:30:32.013Z",
   "deals": [
     {
       "slug": "825-madrid-st-coral-gables-fl-33134",
@@ -340,6 +340,36 @@
         }
       ],
       "price": 334800
+    },
+    {
+      "slug": "55xx-sw-7th-st-margate-fl-33068",
+      "address": "55XX SW 7th St",
+      "city": "Margate",
+      "zip": "33068",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1176,
+      "lot": 6506,
+      "year": null,
+      "pool": true,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated rehab $50K-$80K"
+        }
+      ],
+      "notes": "Margate fix and flip opportunity. 4/2 CBS pool home, originally a 3/2 with the enclosed carport converted into a 4th bedroom. Estimated rehab $50K-$80K. Access by appointment only.",
+      "photos": "https://www.dropbox.com/scl/fo/1vdxvxu813xwq4ooxlkct/AIZO5BXAp6-GF_iQ9fYfmgc?rlkey=c2v17tfof7d8xk4nbw0p4x920&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796851034/55xx-sw-7th-st-margate.jpg",
+          "alt": "55XX SW 7th St, Margate, FL 33068"
+        }
+      ],
+      "price": 338900
     }
   ]
 }
