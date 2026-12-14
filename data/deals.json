@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T19:44:48.152Z",
+  "updatedAt": "2026-12-14T21:26:26.474Z",
   "deals": [
     {
       "slug": "1301-ne-180th-st-north-miami-beach-fl-33162",
@@ -124,36 +124,6 @@
         }
       ],
       "price": 776700
-    },
-    {
-      "slug": "5504-nw-22nd-st-lauderhill-fl-33313",
-      "address": "5504 NW 22nd St",
-      "city": "Lauderhill",
-      "zip": "33313",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": 1348,
-      "lot": 3305,
-      "year": 1991,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic updates"
-        }
-      ],
-      "notes": "",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797087049/5504-nw-22nd-st-lauderhill.jpg",
-          "alt": "5504 NW 22nd St, Lauderhill, FL 33313"
-        }
-      ],
-      "price": 365400
     }
   ]
 }
