@@ -1,6 +1,100 @@
 {
-  "updatedAt": "2026-12-14T14:15:43.156Z",
+  "updatedAt": "2026-12-14T16:07:26.143Z",
   "deals": [
+    {
+      "slug": "1301-ne-180th-st-north-miami-beach-fl-33162",
+      "address": "1301 NE 180th St",
+      "city": "North Miami Beach",
+      "zip": "33162",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2000,
+      "lot": 7535,
+      "year": 1955,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Value-add renovation"
+        }
+      ],
+      "notes": "Corner lot · Value-add renovation · 4/2 · 2,042 SF per county",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256715/1301-ne-180th-st-north-miami-beach.jpg",
+          "alt": "1301 NE 180th St, North Miami Beach, FL 33162"
+        }
+      ],
+      "price": 468700
+    },
+    {
+      "slug": "4421-nw-34th-ct-lauderdale-lakes-fl-33319",
+      "address": "4421 NW 34th Ct",
+      "city": "Lauderdale Lakes",
+      "zip": "33319",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1368,
+      "lot": 6500,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Buyer pays both buyer & seller closing costs"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Move-in ready · Good roof, A/C, plumbing & electrical"
+        }
+      ],
+      "notes": "Canal view · Mature trees · Enclosed tiled covered veranda · Fully fenced · Conventional loan eligible",
+      "photos": "https://drive.google.com/drive/folders/1h62l_gdYklVTRxLRT1mpQXamtTxNwIe6?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256595/4421-nw-34th-ct-lauderdale-lakes.jpg",
+          "alt": "4421 NW 34th Ct, Lauderdale Lakes, FL 33319"
+        }
+      ],
+      "price": 365700
+    },
+    {
+      "slug": "3072-nw-57th-st-miami-fl-33142",
+      "address": "3072 NW 57th St",
+      "city": "Miami",
+      "zip": "33142",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1180,
+      "lot": 5160,
+      "year": 1960,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "TENANT STATUS",
+          "value": "Vacant at closing"
+        }
+      ],
+      "notes": "Brownsville neighborhood · CBS construction · Roof 2018 · Vacant at closing",
+      "photos": "https://photos.app.goo.gl/1Mfncwyq4XMYf96Q7",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256030/3072-nw-57th-st-miami.jpg",
+          "alt": "3072 NW 57th St, Miami, FL 33142"
+        }
+      ],
+      "price": 360500
+    },
     {
       "slug": "825-madrid-st-coral-gables-fl-33134",
       "address": "825 Madrid St",
