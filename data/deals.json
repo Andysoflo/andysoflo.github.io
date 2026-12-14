@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T17:52:26.288Z",
+  "updatedAt": "2026-12-14T19:44:48.152Z",
   "deals": [
     {
       "slug": "1301-ne-180th-st-north-miami-beach-fl-33162",
@@ -154,36 +154,6 @@
         }
       ],
       "price": 365400
-    },
-    {
-      "slug": "19764-nw-54th-ave-miami-gardens-fl-33055",
-      "address": "19764 NW 54th Ave",
-      "city": "Miami Gardens",
-      "zip": "33055",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1658,
-      "lot": 4002,
-      "year": 1985,
-      "pool": false,
-      "parking": "Parking for up to 5 vehicles",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic updates"
-        }
-      ],
-      "notes": "",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797087050/19764-nw-54th-ave-miami-gardens.jpg",
-          "alt": "19764 NW 54th Ave, Miami Gardens, FL 33055"
-        }
-      ],
-      "price": 471400
     }
   ]
 }
