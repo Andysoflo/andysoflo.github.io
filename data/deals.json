@@ -1,6 +1,217 @@
 {
-  "updatedAt": "2026-12-14T21:26:26.474Z",
+  "updatedAt": "2026-12-14T23:38:59.447Z",
   "deals": [
+    {
+      "slug": "7341-polk-st-hollywood-fl-33024",
+      "address": "7341 Polk St",
+      "city": "Hollywood",
+      "zip": "33024",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1302,
+      "lot": 6302,
+      "year": 1957,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Interior rehab"
+        }
+      ],
+      "notes": "CBS construction, built 1957. Roof 3 years old, A/C 2 years old, water heater 2 years old. Spacious fenced backyard. No HOA. Needs interior rehab. Vacant at closing.",
+      "photos": "https://drive.google.com/drive/folders/1iAlMC-6_kpou9hsf-SbfGcL-5FHSoUjG?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797281385/7341-polk-st-hollywood.png",
+          "alt": "7341 Polk St, Hollywood, FL 33024"
+        }
+      ],
+      "price": 396600
+    },
+    {
+      "slug": "84-nw-47th-st-miami-fl-33127",
+      "address": "84 NW 47th St",
+      "city": "Miami",
+      "zip": "33127",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 1832,
+      "lot": 5000,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,500"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Rear ADU: month-to-month tenant at $1,500/mo. Main house: vacant at close."
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Central A/C removed (wall units; ducts may still be in place). No impact windows or doors."
+        },
+        {
+          "label": "VIOLATIONS",
+          "value": "No liens or violations."
+        }
+      ],
+      "notes": "Main house 3/2 plus detached legal 1/1 ADU, blocks from Miami Design District, Wynwood and Buena Vista (near Midtown, Little Haiti and El Portal). 2018 roof; electrical and plumbing redone. Wall A/C units: central A/C was removed by the owner, ducts may still be in place. No impact windows or doors. No HOA. No liens or violations. Multiple exits: covered land / redevelopment, new development, luxury flip with guest house, STR or long-term hold. Escrow $10,000. Access by appointment only. Sold as-is; buyer to perform all due diligence regarding permitted use, rental potential, square footage and improvements. 4/2 per county.",
+      "photos": "https://drive.google.com/drive/folders/1iFcUMFwNra1BmHvc15wl77UftSNAei2E?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797270799/84-nw-47th-st-miami.jpg",
+          "alt": "84 NW 47th St, Miami, FL 33127"
+        }
+      ],
+      "price": 867700
+    },
+    {
+      "slug": "north-lauderdale-fl-33068",
+      "address": "North Lauderdale, FL 33068",
+      "city": "",
+      "zip": "",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1178,
+      "lot": null,
+      "year": 1970,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "No HOA. Central A/C and heating. Estimated rent $2,900–$3,500 per month. Cash or hard money only. Buyer pays all closing costs. Sold as-is.",
+      "photos": "https://drive.google.com/drive/folders/187fAjqZg-n6RVBNAwgX0qYf6a330tNLI?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797268344/north-lauderdale-33068-sam.jpg",
+          "alt": "North Lauderdale, FL 33068"
+        }
+      ],
+      "price": 308900
+    },
+    {
+      "slug": "61xx-sw-xx-ct-miramar-fl-33023",
+      "address": "61xx SW xx Ct",
+      "city": "Miramar",
+      "zip": "33023",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1016,
+      "lot": 5005,
+      "year": 1954,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Estimated rent $2,800–$3,000 per month.",
+      "photos": "https://drive.google.com/drive/folders/1OeG4PcQechbb4rROX2-EC9DF2uD7UxpT",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795450478/61xx-sw-xx-ct-miramar.jpg",
+          "alt": "61xx SW xx Ct, Miramar, FL 33023"
+        }
+      ],
+      "price": 339800
+    },
+    {
+      "slug": "2435-ceceile-ave-west-palm-beach-fl-33417",
+      "address": "2435 Ceceile Ave",
+      "city": "West Palm Beach",
+      "zip": "33417",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1192,
+      "lot": 11247,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Fix & flip"
+        }
+      ],
+      "notes": "Fix & flip · Roof 2019 · No HOA · 1,384 SF total building area · Spacious backyard with value-add potential",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797267532/2435-ceceile-ave-west-palm-beach.jpg",
+          "alt": "2435 Ceceile Ave, West Palm Beach, FL 33417"
+        }
+      ],
+      "price": 352800
+    },
+    {
+      "slug": "7813-kimberly-blvd-north-lauderdale-fl-33068",
+      "address": "7813 Kimberly Blvd",
+      "city": "North Lauderdale",
+      "zip": "33068",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1155,
+      "lot": 5900,
+      "year": null,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "CBS construction · Roof 2017 (permitted) · Pool · Free & clear title",
+      "photos": "https://drive.google.com/drive/folders/1d1HZPrRzV8i6nX62x5K2pP5eOKqZIp2Q?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797264816/7813-kimberly-blvd-north-lauderdale.jpg",
+          "alt": "7813 Kimberly Blvd, North Lauderdale, FL 33068"
+        }
+      ],
+      "price": 342500
+    },
+    {
+      "slug": "606-columbus-pkwy-hollywood-fl-33021",
+      "address": "606 Columbus Pkwy",
+      "city": "Hollywood",
+      "zip": "33021",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1584,
+      "lot": 6600,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "RM-9"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Estimated repairs $60,000"
+        }
+      ],
+      "notes": "Two 2/1 homes (792 SF each) on a 6,600 SF RM-9 lot, plus a 308 SF detached garage with studio potential. Estimated repairs of $60,000.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796834324/606-columbus-pkwy-hollywood.jpg",
+          "alt": "606 Columbus Pkwy, Hollywood, FL 33021"
+        }
+      ],
+      "price": 432500
+    },
     {
       "slug": "1301-ne-180th-st-north-miami-beach-fl-33162",
       "address": "1301 NE 180th St",
@@ -64,6 +275,36 @@
         }
       ],
       "price": 365700
+    },
+    {
+      "slug": "4608-harrison-st-hollywood-fl-33021",
+      "address": "4608 Harrison St",
+      "city": "Hollywood",
+      "zip": "33021",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1980,
+      "lot": 10135,
+      "year": 1964,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Soft flip"
+        }
+      ],
+      "notes": "Near Hard Rock Casino · Roof 2023 · Impact windows & doors · Soft flip",
+      "photos": "https://photos.app.goo.gl/FochnFnyG2cqTg4r7",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256176/4608-harrison-st-hollywood.jpg",
+          "alt": "4608 Harrison St, Hollywood, FL 33021"
+        }
+      ],
+      "price": 664300
     },
     {
       "slug": "3072-nw-57th-st-miami-fl-33142",
