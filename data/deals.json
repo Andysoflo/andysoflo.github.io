@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T23:38:59.447Z",
+  "updatedAt": "2026-12-15T15:04:37.494Z",
   "deals": [
     {
       "slug": "7341-polk-st-hollywood-fl-33024",
@@ -335,36 +335,6 @@
         }
       ],
       "price": 360500
-    },
-    {
-      "slug": "825-madrid-st-coral-gables-fl-33134",
-      "address": "825 Madrid St",
-      "city": "Coral Gables",
-      "zip": "33134",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1510,
-      "lot": 5350,
-      "year": null,
-      "pool": false,
-      "parking": "Detached garage",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab"
-        }
-      ],
-      "notes": "1,510 SF per the city, including the detached garage. Keep the garage or convert it into a studio.",
-      "photos": "https://drive.google.com/drive/folders/12WmfZivS8QTsCQOHkh5E62svStJgpDoF?usp=sharing",
-      "images": [
-        {
-          "src": "https://i.imgur.com/KRwBElV.jpeg",
-          "alt": "825 Madrid St, Coral Gables, FL 33134"
-        }
-      ],
-      "price": 776700
     }
   ]
 }
