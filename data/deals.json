@@ -1,6 +1,77 @@
 {
-  "updatedAt": "2026-12-15T16:55:29.038Z",
+  "updatedAt": "2026-12-15T18:36:38.242Z",
   "deals": [
+    {
+      "slug": "5633-taylor-st-a-b-hollywood-fl-33021",
+      "address": "5633 Taylor St #A-B",
+      "city": "Hollywood",
+      "zip": "33021",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1236,
+      "lot": 7401,
+      "year": 1960,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,200"
+        },
+        {
+          "label": "CLOSING",
+          "value": "January 11, 2027"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "One unit vacant; one unit leased at $1,200/month through September 2027"
+        },
+        {
+          "label": "ZONING",
+          "value": "RM-9"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Minor cosmetic updates. Estimated repairs $40,000."
+        }
+      ],
+      "notes": "Single-story CBS duplex with two 1/1 units. Separate electrical meters, one water meter. One unit is vacant and the other is leased at $1,200/month through September 2027. Suitable for buy and hold or fix and flip. Escrow deposit: $10,000.",
+      "photos": "https://drive.google.com/drive/folders/18RLaCUw24Z5vTglfLLx2X_obfJJZ-Nbp?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797352466/5633-taylor-st-hollywood.jpg",
+          "alt": "5633 Taylor St #A-B, Hollywood, FL 33021"
+        }
+      ],
+      "price": 401600
+    },
+    {
+      "slug": "1170-nw-66th-ter-margate-fl-33063",
+      "address": "1170 NW 66th Ter",
+      "city": "Margate",
+      "zip": "33063",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 958,
+      "lot": 3994,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Single family home in a 55+ community in Margate. Investment opportunity. Escrow deposit: $10,000. Showings by appointment with 24-hour notice.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348739/1170-nw-66th-ter-margate.jpg",
+          "alt": "1170 NW 66th Ter, Margate, FL 33063"
+        }
+      ],
+      "price": 258600
+    },
     {
       "slug": "nw-31st-st-miami-fl-33127",
       "address": "NW 31st St",
