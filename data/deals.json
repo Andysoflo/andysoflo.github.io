@@ -1,6 +1,91 @@
 {
-  "updatedAt": "2026-12-15T15:04:37.494Z",
+  "updatedAt": "2026-12-15T16:55:29.038Z",
   "deals": [
+    {
+      "slug": "nw-31st-st-miami-fl-33127",
+      "address": "NW 31st St",
+      "city": "Miami",
+      "zip": "33127",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 1285,
+      "lot": 5500,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Concrete block home on a 5,500 SF lot with a spacious yard. Room to add bedrooms and bathrooms. Rear efficiency-style space with bathroom (possible in-law studio). No HOA. Great renovation and value-add potential.",
+      "photos": "https://photos.app.goo.gl/cJceMUhQ5mHNbmhU8",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348493/nw-31st-st-miami-33127.jpg",
+          "alt": "NW 31st St, Miami, FL 33127"
+        }
+      ],
+      "price": 386300
+    },
+    {
+      "slug": "28630-sw-147th-ave-homestead-fl-33033",
+      "address": "28630 SW 147th Ave",
+      "city": "Homestead",
+      "zip": "33033",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1568,
+      "lot": 7535,
+      "year": 1970,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Plumbing, electrical and HVAC work needed (no central A/C). Full interior updates: kitchen, flooring, bathrooms and systems. Estimated repairs $80,000."
+        }
+      ],
+      "notes": "Value-add single family home with a split floor plan, minutes from the Turnpike. New roof in 2023. No central A/C. No HOA. Not in a flood zone. Estimated rent $2,884/month.",
+      "photos": "https://drive.google.com/drive/folders/1FBV74egrmV-c4_c3T7gOFV3QsKlO-co5",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348244/28630-sw-147th-ave-homestead.jpg",
+          "alt": "28630 SW 147th Ave, Homestead, FL 33033"
+        }
+      ],
+      "price": 370800
+    },
+    {
+      "slug": "3708-nw-12th-ave-miami-fl-33127",
+      "address": "3708 NW 12th Ave",
+      "city": "Miami",
+      "zip": "33127",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1710,
+      "lot": 2952,
+      "year": 1929,
+      "pool": false,
+      "parking": "Carport",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs rehab"
+        }
+      ],
+      "notes": "Single family fixer, steps to Metrorail. Concrete block construction with carport parking on a 36 x 82 lot. Property needs rehab. 3/1 per county.",
+      "photos": "https://drive.google.com/drive/folders/13QliUNSSIfuEcZRyPtLHnSgUCGaB1r-k?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797345955/3708-nw-12th-ave-miami.jpg",
+          "alt": "3708 NW 12th Ave, Miami, FL 33127"
+        }
+      ],
+      "price": 298700
+    },
     {
       "slug": "7341-polk-st-hollywood-fl-33024",
       "address": "7341 Polk St",
@@ -211,130 +296,6 @@
         }
       ],
       "price": 432500
-    },
-    {
-      "slug": "1301-ne-180th-st-north-miami-beach-fl-33162",
-      "address": "1301 NE 180th St",
-      "city": "North Miami Beach",
-      "zip": "33162",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 2000,
-      "lot": 7535,
-      "year": 1955,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Value-add renovation"
-        }
-      ],
-      "notes": "Corner lot · Value-add renovation · 4/2 · 2,042 SF per county",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256715/1301-ne-180th-st-north-miami-beach.jpg",
-          "alt": "1301 NE 180th St, North Miami Beach, FL 33162"
-        }
-      ],
-      "price": 468700
-    },
-    {
-      "slug": "4421-nw-34th-ct-lauderdale-lakes-fl-33319",
-      "address": "4421 NW 34th Ct",
-      "city": "Lauderdale Lakes",
-      "zip": "33319",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1368,
-      "lot": 6500,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Buyer pays both buyer & seller closing costs"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Move-in ready · Good roof, A/C, plumbing & electrical"
-        }
-      ],
-      "notes": "Canal view · Mature trees · Enclosed tiled covered veranda · Fully fenced · Conventional loan eligible",
-      "photos": "https://drive.google.com/drive/folders/1h62l_gdYklVTRxLRT1mpQXamtTxNwIe6?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256595/4421-nw-34th-ct-lauderdale-lakes.jpg",
-          "alt": "4421 NW 34th Ct, Lauderdale Lakes, FL 33319"
-        }
-      ],
-      "price": 365700
-    },
-    {
-      "slug": "4608-harrison-st-hollywood-fl-33021",
-      "address": "4608 Harrison St",
-      "city": "Hollywood",
-      "zip": "33021",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1980,
-      "lot": 10135,
-      "year": 1964,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Soft flip"
-        }
-      ],
-      "notes": "Near Hard Rock Casino · Roof 2023 · Impact windows & doors · Soft flip",
-      "photos": "https://photos.app.goo.gl/FochnFnyG2cqTg4r7",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256176/4608-harrison-st-hollywood.jpg",
-          "alt": "4608 Harrison St, Hollywood, FL 33021"
-        }
-      ],
-      "price": 664300
-    },
-    {
-      "slug": "3072-nw-57th-st-miami-fl-33142",
-      "address": "3072 NW 57th St",
-      "city": "Miami",
-      "zip": "33142",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1180,
-      "lot": 5160,
-      "year": 1960,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "TENANT STATUS",
-          "value": "Vacant at closing"
-        }
-      ],
-      "notes": "Brownsville neighborhood · CBS construction · Roof 2018 · Vacant at closing",
-      "photos": "https://photos.app.goo.gl/1Mfncwyq4XMYf96Q7",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797256030/3072-nw-57th-st-miami.jpg",
-          "alt": "3072 NW 57th St, Miami, FL 33142"
-        }
-      ],
-      "price": 360500
     }
   ]
 }
