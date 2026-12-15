@@ -1,6 +1,61 @@
 {
-  "updatedAt": "2026-12-15T18:36:38.242Z",
+  "updatedAt": "2026-12-15T20:37:43.572Z",
   "deals": [
+    {
+      "slug": "950-arizona-ave-fort-lauderdale-fl-33312",
+      "address": "950 Arizona Ave",
+      "city": "Fort Lauderdale",
+      "zip": "33312",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1818,
+      "lot": 8751,
+      "year": 1956,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Single family investment opportunity with potential to convert into a 4 bed / 2 bath home. Total area: 1,841 SF. Roof replaced in 2019 and A/C replaced in 2023. Cash or hard money only. No financing contingency and no inspection period.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797364847/950-arizona-ave-fort-lauderdale.jpg",
+          "alt": "950 Arizona Ave, Fort Lauderdale, FL 33312"
+        }
+      ],
+      "price": 411000
+    },
+    {
+      "slug": "2760-nw-212th-ter-miami-gardens-fl-33056",
+      "address": "2760 NW 212th Ter",
+      "city": "Miami Gardens",
+      "zip": "33056",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1104,
+      "lot": 8250,
+      "year": null,
+      "pool": false,
+      "parking": "Driveway",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Ready to close"
+        }
+      ],
+      "notes": "Large corner lot with a spacious yard and room for a pool. Near Hard Rock Stadium and Calder Casino. Potential for fix and flip or short-term rental. Vacant and easy to show. 3/2 per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797364383/2760-nw-212th-ter-miami-gardens.jpg",
+          "alt": "2760 NW 212th Ter, Miami Gardens, FL 33056"
+        }
+      ],
+      "price": 431600
+    },
     {
       "slug": "5633-taylor-st-a-b-hollywood-fl-33021",
       "address": "5633 Taylor St #A-B",
@@ -308,65 +363,6 @@
         }
       ],
       "price": 352800
-    },
-    {
-      "slug": "7813-kimberly-blvd-north-lauderdale-fl-33068",
-      "address": "7813 Kimberly Blvd",
-      "city": "North Lauderdale",
-      "zip": "33068",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1155,
-      "lot": 5900,
-      "year": null,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "CBS construction · Roof 2017 (permitted) · Pool · Free & clear title",
-      "photos": "https://drive.google.com/drive/folders/1d1HZPrRzV8i6nX62x5K2pP5eOKqZIp2Q?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797264816/7813-kimberly-blvd-north-lauderdale.jpg",
-          "alt": "7813 Kimberly Blvd, North Lauderdale, FL 33068"
-        }
-      ],
-      "price": 342500
-    },
-    {
-      "slug": "606-columbus-pkwy-hollywood-fl-33021",
-      "address": "606 Columbus Pkwy",
-      "city": "Hollywood",
-      "zip": "33021",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1584,
-      "lot": 6600,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "RM-9"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Estimated repairs $60,000"
-        }
-      ],
-      "notes": "Two 2/1 homes (792 SF each) on a 6,600 SF RM-9 lot, plus a 308 SF detached garage with studio potential. Estimated repairs of $60,000.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1796834324/606-columbus-pkwy-hollywood.jpg",
-          "alt": "606 Columbus Pkwy, Hollywood, FL 33021"
-        }
-      ],
-      "price": 432500
     }
   ]
 }
