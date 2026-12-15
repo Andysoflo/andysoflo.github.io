@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-15T20:37:43.572Z",
+  "updatedAt": "2026-12-15T22:37:51.623Z",
   "deals": [
+    {
+      "slug": "710-7th-ln-palm-beach-gardens-fl-33418",
+      "address": "710 7th Ln",
+      "city": "Palm Beach Gardens",
+      "zip": "33418",
+      "county": "Palm Beach",
+      "type": "Townhouse",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1596,
+      "lot": 1464,
+      "year": 1978,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 12, 2027"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic rehab"
+        }
+      ],
+      "notes": "Two-story townhouse in Garden Lakes with a private patio and balcony. Cosmetic rehab needed. Roof 2017, water heater 2018, A/C 2024. Washer and dryer in unit. Potential to convert the downstairs den into a third bedroom. HOA $221/mo. 6-month rental restriction. Vacant at closing. Escrow deposit $10,000.",
+      "photos": "https://drive.google.com/drive/folders/1m6d0kJFkNZf0Ukw0RRnJ1Bbqi8uqtM-Z?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797370015/710-7th-ln-palm-beach-gardens.jpg",
+          "alt": "710 7th Ln, Palm Beach Gardens, FL 33418"
+        }
+      ],
+      "price": 308900
+    },
+    {
+      "slug": "3007-n-oakland-forest-dr-oakland-park-fl-33309",
+      "address": "3007 N Oakland Forest Dr",
+      "city": "Oakland Park",
+      "zip": "33309",
+      "county": "Broward",
+      "type": "Condo",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1160,
+      "lot": null,
+      "year": 1990,
+      "pool": false,
+      "parking": "Assigned parking + guest parking",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "On or before January 18, 2027"
+        }
+      ],
+      "notes": "CBS condo with new roof, 2025 A/C, newer stainless steel appliances, ceramic tile floors and plantation shutters. Community pool. HOA includes cable and internet. Owner occupied; the property will be occupied at closing. Cash offers. $5,000 minimum non-refundable deposit. Buyer pays all closing costs.",
+      "photos": "https://www.dropbox.com/scl/fo/7ucwdhvoc1uzcdjqbkl3b/AC2E-SueWCbtKb9Cxn-849E?rlkey=vnkglcdnfubvxu07mfxn9bbf2&st=2g3vsdll&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797369283/3007-n-oakland-forest-dr-oakland-park.jpg",
+          "alt": "3007 N Oakland Forest Dr, Oakland Park, FL 33309"
+        }
+      ],
+      "price": 173100
+    },
     {
       "slug": "950-arizona-ave-fort-lauderdale-fl-33312",
       "address": "950 Arizona Ave",
@@ -308,61 +372,6 @@
         }
       ],
       "price": 308900
-    },
-    {
-      "slug": "61xx-sw-xx-ct-miramar-fl-33023",
-      "address": "61xx SW xx Ct",
-      "city": "Miramar",
-      "zip": "33023",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1016,
-      "lot": 5005,
-      "year": 1954,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Estimated rent $2,800–$3,000 per month.",
-      "photos": "https://drive.google.com/drive/folders/1OeG4PcQechbb4rROX2-EC9DF2uD7UxpT",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795450478/61xx-sw-xx-ct-miramar.jpg",
-          "alt": "61xx SW xx Ct, Miramar, FL 33023"
-        }
-      ],
-      "price": 339800
-    },
-    {
-      "slug": "2435-ceceile-ave-west-palm-beach-fl-33417",
-      "address": "2435 Ceceile Ave",
-      "city": "West Palm Beach",
-      "zip": "33417",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1192,
-      "lot": 11247,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Fix & flip"
-        }
-      ],
-      "notes": "Fix & flip · Roof 2019 · No HOA · 1,384 SF total building area · Spacious backyard with value-add potential",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797267532/2435-ceceile-ave-west-palm-beach.jpg",
-          "alt": "2435 Ceceile Ave, West Palm Beach, FL 33417"
-        }
-      ],
-      "price": 352800
     }
   ]
 }
