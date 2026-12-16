@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-16T19:52:43.984Z",
+  "updatedAt": "2026-12-16T20:56:55.498Z",
   "deals": [
+    {
+      "slug": "2623-harding-st-hollywood-fl-33020",
+      "address": "2623 Harding St",
+      "city": "Hollywood",
+      "zip": "33020",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1740,
+      "lot": 6596,
+      "year": 1984,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Block and stucco single-story home in East Hollywood. Impact windows throughout and high-efficiency A/C. 4th bedroom has a private entrance. Large backyard. No HOA.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449650/2623-harding-st-hollywood.jpg",
+          "alt": "2623 Harding St, Hollywood, FL 33020"
+        }
+      ],
+      "price": 473500
+    },
+    {
+      "slug": "17270-89th-pl-loxahatchee-fl-33470",
+      "address": "17270 89th Pl",
+      "city": "Loxahatchee",
+      "zip": "33470",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1991,
+      "lot": 583701.34,
+      "year": 1998,
+      "pool": true,
+      "parking": "2-car garage",
+      "extras": [],
+      "notes": "CBS single-story pool home on 1.34 acres in The Acreage. Screened pool. Roof and A/C replaced in 2022, water heater in 2020. 2-car garage. No HOA.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449657/17270-89th-pl-loxahatchee.jpg",
+          "alt": "17270 89th Pl, Loxahatchee, FL 33470"
+        }
+      ],
+      "price": 607400
+    },
     {
       "slug": "1424-nw-2nd-ave-fort-lauderdale-fl-33311",
       "address": "1424 NW 2nd Ave",
