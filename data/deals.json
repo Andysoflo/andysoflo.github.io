@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:51:05.965Z",
+  "updatedAt": "2026-12-16T19:52:43.984Z",
   "deals": [
     {
       "slug": "1424-nw-2nd-ave-fort-lauderdale-fl-33311",
@@ -286,82 +286,6 @@
         }
       ],
       "price": 411000
-    },
-    {
-      "slug": "2760-nw-212th-ter-miami-gardens-fl-33056",
-      "address": "2760 NW 212th Ter",
-      "city": "Miami Gardens",
-      "zip": "33056",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1104,
-      "lot": 8250,
-      "year": null,
-      "pool": false,
-      "parking": "Driveway",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Ready to close"
-        }
-      ],
-      "notes": "Large corner lot with a spacious yard and room for a pool. Near Hard Rock Stadium and Calder Casino. Potential for fix and flip or short-term rental. Vacant and easy to show. 3/2 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797364383/2760-nw-212th-ter-miami-gardens.jpg",
-          "alt": "2760 NW 212th Ter, Miami Gardens, FL 33056"
-        }
-      ],
-      "price": 431600
-    },
-    {
-      "slug": "5633-taylor-st-a-b-hollywood-fl-33021",
-      "address": "5633 Taylor St #A-B",
-      "city": "Hollywood",
-      "zip": "33021",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 2,
-      "baths": 2,
-      "sqft": 1236,
-      "lot": 7401,
-      "year": 1960,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$1,200"
-        },
-        {
-          "label": "CLOSING",
-          "value": "January 11, 2027"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "One unit vacant; one unit leased at $1,200/month through September 2027"
-        },
-        {
-          "label": "ZONING",
-          "value": "RM-9"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Minor cosmetic updates. Estimated repairs $40,000."
-        }
-      ],
-      "notes": "Single-story CBS duplex with two 1/1 units. Separate electrical meters, one water meter. One unit is vacant and the other is leased at $1,200/month through September 2027. Suitable for buy and hold or fix and flip. Escrow deposit: $10,000.",
-      "photos": "https://drive.google.com/drive/folders/18RLaCUw24Z5vTglfLLx2X_obfJJZ-Nbp?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797352466/5633-taylor-st-hollywood.jpg",
-          "alt": "5633 Taylor St #A-B, Hollywood, FL 33021"
-        }
-      ],
-      "price": 391300
     }
   ]
 }
