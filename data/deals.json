@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T00:28:21.977Z",
+  "updatedAt": "2026-12-16T15:05:17.781Z",
   "deals": [
     {
       "slug": "4355-sw-129th-way-miramar-fl-33027",
@@ -283,108 +283,6 @@
         }
       ],
       "price": 370800
-    },
-    {
-      "slug": "3708-nw-12th-ave-miami-fl-33127",
-      "address": "3708 NW 12th Ave",
-      "city": "Miami",
-      "zip": "33127",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1710,
-      "lot": 2952,
-      "year": 1929,
-      "pool": false,
-      "parking": "Carport",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs rehab"
-        }
-      ],
-      "notes": "Single family fixer, steps to Metrorail. Concrete block construction with carport parking on a 36 x 82 lot. Property needs rehab. 3/1 per county.",
-      "photos": "https://drive.google.com/drive/folders/13QliUNSSIfuEcZRyPtLHnSgUCGaB1r-k?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797345955/3708-nw-12th-ave-miami.jpg",
-          "alt": "3708 NW 12th Ave, Miami, FL 33127"
-        }
-      ],
-      "price": 298700
-    },
-    {
-      "slug": "7341-polk-st-hollywood-fl-33024",
-      "address": "7341 Polk St",
-      "city": "Hollywood",
-      "zip": "33024",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1302,
-      "lot": 6302,
-      "year": 1957,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Interior rehab"
-        }
-      ],
-      "notes": "CBS construction, built 1957. Roof 3 years old, A/C 2 years old, water heater 2 years old. Spacious fenced backyard. No HOA. Needs interior rehab. Vacant at closing.",
-      "photos": "https://drive.google.com/drive/folders/1iAlMC-6_kpou9hsf-SbfGcL-5FHSoUjG?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797281385/7341-polk-st-hollywood.png",
-          "alt": "7341 Polk St, Hollywood, FL 33024"
-        }
-      ],
-      "price": 396600
-    },
-    {
-      "slug": "84-nw-47th-st-miami-fl-33127",
-      "address": "84 NW 47th St",
-      "city": "Miami",
-      "zip": "33127",
-      "county": "Miami-Dade",
-      "type": "Multi-Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 1832,
-      "lot": 5000,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$1,500"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Rear ADU: month-to-month tenant at $1,500/mo. Main house: vacant at close."
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Central A/C removed (wall units; ducts may still be in place). No impact windows or doors."
-        },
-        {
-          "label": "VIOLATIONS",
-          "value": "No liens or violations."
-        }
-      ],
-      "notes": "Main house 3/2 plus detached legal 1/1 ADU, blocks from Miami Design District, Wynwood and Buena Vista (near Midtown, Little Haiti and El Portal). 2018 roof; electrical and plumbing redone. Wall A/C units: central A/C was removed by the owner, ducts may still be in place. No impact windows or doors. No HOA. No liens or violations. Multiple exits: covered land / redevelopment, new development, luxury flip with guest house, STR or long-term hold. Escrow $10,000. Access by appointment only. Sold as-is; buyer to perform all due diligence regarding permitted use, rental potential, square footage and improvements. 4/2 per county.",
-      "photos": "https://drive.google.com/drive/folders/1iFcUMFwNra1BmHvc15wl77UftSNAei2E?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797270799/84-nw-47th-st-miami.jpg",
-          "alt": "84 NW 47th St, Miami, FL 33127"
-        }
-      ],
-      "price": 867700
     }
   ]
 }
