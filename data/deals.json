@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:56:32.534Z",
+  "updatedAt": "2026-12-16T16:59:21.739Z",
   "deals": [
     {
       "slug": "4355-sw-129th-way-miramar-fl-33027",
@@ -203,31 +203,6 @@
         }
       ],
       "price": 391300
-    },
-    {
-      "slug": "1170-nw-66th-ter-margate-fl-33063",
-      "address": "1170 NW 66th Ter",
-      "city": "Margate",
-      "zip": "33063",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 958,
-      "lot": 3994,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Single family home in a 55+ community in Margate. Investment opportunity. Escrow deposit: $10,000. Showings by appointment with 24-hour notice.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348739/1170-nw-66th-ter-margate.jpg",
-          "alt": "1170 NW 66th Ter, Margate, FL 33063"
-        }
-      ],
-      "price": 258600
     }
   ]
 }
