@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-15T22:37:51.623Z",
+  "updatedAt": "2026-12-16T00:28:21.977Z",
   "deals": [
+    {
+      "slug": "4355-sw-129th-way-miramar-fl-33027",
+      "address": "4355 SW 129th Way",
+      "city": "Miramar",
+      "zip": "33027",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2637,
+      "lot": 4900,
+      "year": 2004,
+      "pool": false,
+      "parking": "Garage",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 6, 2027"
+        },
+        {
+          "label": "ZONING",
+          "value": "RM1"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Tile roof repair or replacement, A/C not working properly (approx. 2015), plumbing leaks, possible termite evidence, carpet and paint"
+        }
+      ],
+      "notes": "CBS single-family home in the gated Silver Falls community, with 24/7 security, clubhouse, pool, fitness center and sports courts. Den could be converted into a 5th bedroom. Water heater is about 8 years old. Repairs needed: cracked and broken roof tiles with a hole at the ridge, A/C from about 2015 not working properly, leaks at the kitchen sink, two bathroom sinks and a hose bib, possible termite evidence, stained carpet and paint. HOA $185/mo. Leasing allowed. Cash or hard money. $10,000 non-refundable deposit. Buyer pays all closing costs. Sold as-is.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797377028/4355-sw-129th-way-miramar.jpg",
+          "alt": "4355 SW 129th Way, Miramar, FL 33027"
+        }
+      ],
+      "price": 592200
+    },
     {
       "slug": "710-7th-ln-palm-beach-gardens-fl-33418",
       "address": "710 7th Ln",
@@ -347,31 +385,6 @@
         }
       ],
       "price": 867700
-    },
-    {
-      "slug": "north-lauderdale-fl-33068",
-      "address": "North Lauderdale, FL 33068",
-      "city": "",
-      "zip": "",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1178,
-      "lot": null,
-      "year": 1970,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "No HOA. Central A/C and heating. Estimated rent $2,900–$3,500 per month. Cash or hard money only. Buyer pays all closing costs. Sold as-is.",
-      "photos": "https://drive.google.com/drive/folders/187fAjqZg-n6RVBNAwgX0qYf6a330tNLI?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797268344/north-lauderdale-33068-sam.jpg",
-          "alt": "North Lauderdale, FL 33068"
-        }
-      ],
-      "price": 308900
     }
   ]
 }
