@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:05:17.781Z",
+  "updatedAt": "2026-12-16T15:56:32.534Z",
   "deals": [
     {
       "slug": "4355-sw-129th-way-miramar-fl-33027",
@@ -202,7 +202,7 @@
           "alt": "5633 Taylor St #A-B, Hollywood, FL 33021"
         }
       ],
-      "price": 401600
+      "price": 391300
     },
     {
       "slug": "1170-nw-66th-ter-margate-fl-33063",
@@ -228,61 +228,6 @@
         }
       ],
       "price": 258600
-    },
-    {
-      "slug": "nw-31st-st-miami-fl-33127",
-      "address": "NW 31st St",
-      "city": "Miami",
-      "zip": "33127",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 1285,
-      "lot": 5500,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Concrete block home on a 5,500 SF lot with a spacious yard. Room to add bedrooms and bathrooms. Rear efficiency-style space with bathroom (possible in-law studio). No HOA. Great renovation and value-add potential.",
-      "photos": "https://photos.app.goo.gl/cJceMUhQ5mHNbmhU8",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348493/nw-31st-st-miami-33127.jpg",
-          "alt": "NW 31st St, Miami, FL 33127"
-        }
-      ],
-      "price": 386300
-    },
-    {
-      "slug": "28630-sw-147th-ave-homestead-fl-33033",
-      "address": "28630 SW 147th Ave",
-      "city": "Homestead",
-      "zip": "33033",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1568,
-      "lot": 7535,
-      "year": 1970,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Plumbing, electrical and HVAC work needed (no central A/C). Full interior updates: kitchen, flooring, bathrooms and systems. Estimated repairs $80,000."
-        }
-      ],
-      "notes": "Value-add single family home with a split floor plan, minutes from the Turnpike. New roof in 2023. No central A/C. No HOA. Not in a flood zone. Estimated rent $2,884/month.",
-      "photos": "https://drive.google.com/drive/folders/1FBV74egrmV-c4_c3T7gOFV3QsKlO-co5",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797348244/28630-sw-147th-ave-homestead.jpg",
-          "alt": "28630 SW 147th Ave, Homestead, FL 33033"
-        }
-      ],
-      "price": 370800
     }
   ]
 }
