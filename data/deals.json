@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T20:56:55.498Z",
+  "updatedAt": "2026-12-17T01:22:32.303Z",
   "deals": [
     {
       "slug": "2623-harding-st-hollywood-fl-33020",
@@ -281,61 +281,6 @@
         }
       ],
       "price": 308900
-    },
-    {
-      "slug": "3007-n-oakland-forest-dr-oakland-park-fl-33309",
-      "address": "3007 N Oakland Forest Dr",
-      "city": "Oakland Park",
-      "zip": "33309",
-      "county": "Broward",
-      "type": "Condo",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1160,
-      "lot": null,
-      "year": 1990,
-      "pool": false,
-      "parking": "Assigned parking + guest parking",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "On or before January 18, 2027"
-        }
-      ],
-      "notes": "CBS condo with new roof, 2025 A/C, newer stainless steel appliances, ceramic tile floors and plantation shutters. Community pool. HOA includes cable and internet. Owner occupied; the property will be occupied at closing. Cash offers. $5,000 minimum non-refundable deposit. Buyer pays all closing costs.",
-      "photos": "https://www.dropbox.com/scl/fo/7ucwdhvoc1uzcdjqbkl3b/AC2E-SueWCbtKb9Cxn-849E?rlkey=vnkglcdnfubvxu07mfxn9bbf2&st=2g3vsdll&dl=0",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797369283/3007-n-oakland-forest-dr-oakland-park.jpg",
-          "alt": "3007 N Oakland Forest Dr, Oakland Park, FL 33309"
-        }
-      ],
-      "price": 173100
-    },
-    {
-      "slug": "950-arizona-ave-fort-lauderdale-fl-33312",
-      "address": "950 Arizona Ave",
-      "city": "Fort Lauderdale",
-      "zip": "33312",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1818,
-      "lot": 8751,
-      "year": 1956,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Single family investment opportunity with potential to convert into a 4 bed / 2 bath home. Total area: 1,841 SF. Roof replaced in 2019 and A/C replaced in 2023. Cash or hard money only. No financing contingency and no inspection period.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797364847/950-arizona-ave-fort-lauderdale.jpg",
-          "alt": "950 Arizona Ave, Fort Lauderdale, FL 33312"
-        }
-      ],
-      "price": 411000
     }
   ]
 }
