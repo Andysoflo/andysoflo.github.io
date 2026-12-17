@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:52:06.314Z",
+  "updatedAt": "2026-12-17T20:56:10.157Z",
   "deals": [
     {
       "slug": "xx11-nw-4th-st-pompano-beach-fl-33069",
@@ -328,31 +328,6 @@
         }
       ],
       "price": 350200
-    },
-    {
-      "slug": "13645-kiltie-ct-delray-beach-fl-33446",
-      "address": "13645 Kiltie Ct",
-      "city": "Delray Beach",
-      "zip": "33446",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 2012,
-      "lot": 5773,
-      "year": 1998,
-      "pool": false,
-      "parking": "2-car garage",
-      "extras": [],
-      "notes": "Single-story CBS home in the gated Polo Trace community in Delray Beach, with a 2-car garage and a screened patio. 2,012 SF of living area on a 5,773 SF lot. Vacant at closing. Escrow deposit: $10,000. Contingent on no open permits or code violations.",
-      "photos": "https://drive.google.com/drive/folders/1EyOXblpCRC_0VorJLOlG_Sjr00S3PHNI",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797434457/13645-kiltie-ct-delray-beach.jpg",
-          "alt": "13645 Kiltie Ct, Delray Beach, FL 33446"
-        }
-      ],
-      "price": 654000
     }
   ]
 }
