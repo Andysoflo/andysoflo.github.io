@@ -1,6 +1,100 @@
 {
-  "updatedAt": "2026-12-17T16:59:12.430Z",
+  "updatedAt": "2026-12-17T17:52:06.314Z",
   "deals": [
+    {
+      "slug": "xx11-nw-4th-st-pompano-beach-fl-33069",
+      "address": "xx11 NW 4th St",
+      "city": "Pompano Beach",
+      "zip": "33069",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 5,
+      "baths": 2,
+      "sqft": 1346,
+      "lot": 5151,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Assumed to need full updating"
+        }
+      ],
+      "notes": "Two concrete block structures on one lot: the front structure is a 4/1 house and the back structure is a studio. 3/1 per county. Assumed to need full updating to maximize value. Buyer assumes a 15-day post-occupancy with a $5,000 escrow holdback. Drive-by only: please do not stop or disturb the occupants.",
+      "photos": "https://photos.google.com/share/AF1QipOW0BRlVe28AXUFLwZXFhVWxK1lyLf170Vm1ZyZGhJKn6Q1AL1eEVDZV3DiTmStYw?key=d3BGSjEtZmFSLWVLQUpERFNyRGxEazlBYkNCbUZB",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797466244/2111-nw-4th-st-pompano-beach.jpg",
+          "alt": "xx11 NW 4th St, Pompano Beach, FL 33069"
+        }
+      ],
+      "price": 316300
+    },
+    {
+      "slug": "xx31-nw-21st-st-fort-lauderdale-fl-33311",
+      "address": "xx31 NW 21st St",
+      "city": "Fort Lauderdale",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1910,
+      "lot": 6500,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs a full rehab"
+        }
+      ],
+      "notes": "Large 4/2 concrete block house in Fort Lauderdale. Needs a full rehab to resell for top dollar. Drive-by only: please do not stop or disturb the occupants.",
+      "photos": "https://photos.google.com/share/AF1QipOMd9y4ltuXtyfFy4CbgtTxtCiQBlur08KpUBK8qITL2dflGK4SrgpEqaerb7tMig?key=Q0xIMklQbkVfRDJYa1pNTUoxYVlZN3RSR3dabUp3",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797521646/3031-nw-21st-st-fort-lauderdale.jpg",
+          "alt": "xx31 NW 21st St, Fort Lauderdale, FL 33311"
+        }
+      ],
+      "price": 339800
+    },
+    {
+      "slug": "2070-nw-5th-ter-pompano-beach-fl-33060",
+      "address": "2070 NW 5th Ter",
+      "city": "Pompano Beach",
+      "zip": "33060",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 900,
+      "lot": 6688,
+      "year": 1961,
+      "pool": false,
+      "parking": "1-car carport",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 29, 2027"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab needed"
+        }
+      ],
+      "notes": "Concrete block home in Liberty Park Estates, no HOA. 900 SF under air and 1,306 SF under roof — the full rehab can open up the layout and add a second bath. Delivered vacant at close. Must be purchased sight unseen.",
+      "photos": "https://drive.google.com/drive/folders/1XLo0hp4z9gx06KsiXSg0l3y6fwY1d6Lj?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797002481/2070-nw-5th-ter-pompano-beach.jpg",
+          "alt": "2070 NW 5th Ter, Pompano Beach, FL 33060"
+        }
+      ],
+      "price": 246200
+    },
     {
       "slug": "3440-sw-39th-ave-west-park-fl-33023",
       "address": "3440 SW 39th Ave",
