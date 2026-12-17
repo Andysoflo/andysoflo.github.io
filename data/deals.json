@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-17T20:56:10.157Z",
+  "updatedAt": "2026-12-17T22:50:05.708Z",
   "deals": [
+    {
+      "slug": "4900-sw-178th-ave-southwest-ranches-fl-33331",
+      "address": "4900 SW 178th Ave",
+      "city": "Southwest Ranches",
+      "zip": "33331",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2091,
+      "lot": 2005114.6031,
+      "year": null,
+      "pool": true,
+      "parking": "1-car garage",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 15, 2027"
+        }
+      ],
+      "notes": "Single-story CBS home on 4.6031 acres with canal views. In-ground pool (40x15), well and septic. Subdivision: Fla Fruit Lands Co Sub No. 1. Vacant at closing. Escrow $10,000. Purchase is contingent on clear title and a clear lien search; buyer can cancel if there are any open permits or code violations. Buyer pays any past-due and outstanding property taxes at closing.",
+      "photos": "https://drive.google.com/drive/folders/1ypIA2j9PoXnJkcS66pgtRXvpDFl_XLlj",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797538009/4900-sw-178th-ave-southwest-ranches.jpg",
+          "alt": "4900 SW 178th Ave, Southwest Ranches, FL 33331"
+        }
+      ],
+      "price": 2043000
+    },
     {
       "slug": "xx11-nw-4th-st-pompano-beach-fl-33069",
       "address": "xx11 NW 4th St",
@@ -93,7 +123,7 @@
           "alt": "2070 NW 5th Ter, Pompano Beach, FL 33060"
         }
       ],
-      "price": 246200
+      "price": 247100
     },
     {
       "slug": "3440-sw-39th-ave-west-park-fl-33023",
