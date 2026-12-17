@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:56:38.089Z",
+  "updatedAt": "2026-12-17T16:59:12.430Z",
   "deals": [
     {
       "slug": "3440-sw-39th-ave-west-park-fl-33023",
@@ -150,36 +150,6 @@
         }
       ],
       "price": 236800
-    },
-    {
-      "slug": "2111-nw-4th-st-pompano-beach-fl-33069",
-      "address": "2111 NW 4th St",
-      "city": "Pompano Beach",
-      "zip": "33069",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 5,
-      "baths": 2,
-      "sqft": 1346,
-      "lot": 5151,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Assumed to need full updating"
-        }
-      ],
-      "notes": "Two concrete block structures on one lot: the front structure is a 4/1 house and the back structure is a studio. 3/1 per county. Assumed to need full updating to maximize value. Drive-by only: please do not stop or disturb the occupants.",
-      "photos": "https://photos.google.com/share/AF1QipOW0BRlVe28AXUFLwZXFhVWxK1lyLf170Vm1ZyZGhJKn6Q1AL1eEVDZV3DiTmStYw?key=d3BGSjEtZmFSLWVLQUpERFNyRGxEazlBYkNCbUZB",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797466244/2111-nw-4th-st-pompano-beach.jpg",
-          "alt": "2111 NW 4th St, Pompano Beach, FL 33069"
-        }
-      ],
-      "price": 309000
     },
     {
       "slug": "2623-harding-st-hollywood-fl-33020",
