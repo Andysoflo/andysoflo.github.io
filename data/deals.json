@@ -1,6 +1,186 @@
 {
-  "updatedAt": "2026-12-17T01:22:32.303Z",
+  "updatedAt": "2026-12-17T02:59:39.746Z",
   "deals": [
+    {
+      "slug": "3440-sw-39th-ave-west-park-fl-33023",
+      "address": "3440 SW 39th Ave",
+      "city": "West Park",
+      "zip": "33023",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1823,
+      "lot": 7425,
+      "year": 1958,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic upgrades"
+        }
+      ],
+      "notes": "CBS single-family home in West Park, built in 1958. 4/2 with 1,823 SF of living area (3/1 per county). Needs cosmetic upgrades.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471290/3440-sw-39th-ave-west-park.jpg",
+          "alt": "3440 SW 39th Ave, West Park, FL 33023"
+        }
+      ],
+      "price": 461200
+    },
+    {
+      "slug": "2991-nw-43rd-ter-miami-fl-33142",
+      "address": "2991 NW 43rd Ter",
+      "city": "Miami",
+      "zip": "33142",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1283,
+      "lot": 5220,
+      "year": 1960,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Interior and cosmetic upgrades"
+        }
+      ],
+      "notes": "CBS single-family home in Miami, built in 1960. 3/1 with 1,283 SF of living area. Ready for interior and cosmetic upgrades.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471356/2991-nw-43rd-ter-miami.jpg",
+          "alt": "2991 NW 43rd Ter, Miami, FL 33142"
+        }
+      ],
+      "price": 411700
+    },
+    {
+      "slug": "9951-sw-82nd-st-miami-fl-33173",
+      "address": "9951 SW 82nd St",
+      "city": "Miami",
+      "zip": "33173",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1400,
+      "lot": 9129,
+      "year": 1961,
+      "pool": true,
+      "parking": "Carport · Drive-through driveway",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs modernization and cosmetic upgrades"
+        }
+      ],
+      "notes": "CBS single-story pool home on a fenced 9,129 SF corner lot in Sunset Park / Heftler Homes. Originally designed as a 4/2; the current layout can be reverted to the original. Impact front picture window and accordion shutters. Covered 14 x 24 terrace, storage shed, carport and drive-through driveway with space for a boat or RV. No HOA. Needs modernization and cosmetic upgrades.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471036/9951-sw-82nd-st-miami.jpg",
+          "alt": "9951 SW 82nd St, Miami, FL 33173"
+        }
+      ],
+      "price": 674400
+    },
+    {
+      "slug": "12410-ne-11th-ct-north-miami-fl-33161",
+      "address": "12410 NE 11th Ct",
+      "city": "North Miami",
+      "zip": "33161",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1481,
+      "lot": 6500,
+      "year": 1949,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Ready for renovation"
+        }
+      ],
+      "notes": "CBS single-family home in North Miami, built in 1949. 3/2.5 with 1,481 SF of living area. Ready for renovation.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471033/12410-ne-11th-ct-north-miami.jpg",
+          "alt": "12410 NE 11th Ct, North Miami, FL 33161"
+        }
+      ],
+      "price": 514900
+    },
+    {
+      "slug": "1049-highview-rd-lake-worth-beach-fl-33462",
+      "address": "1049 Highview Rd",
+      "city": "Lake Worth Beach",
+      "zip": "33462",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 1,
+      "sqft": 780,
+      "lot": 3999,
+      "year": 1960,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light-to-moderate rehab"
+        }
+      ],
+      "notes": "CBS and stucco single-family home built in 1960. Efficient 2/1 layout with 780 SF. Light-to-moderate rehab.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449658/1049-highview-rd-lake-worth-beach.jpg",
+          "alt": "1049 Highview Rd, Lake Worth Beach, FL 33462"
+        }
+      ],
+      "price": 236800
+    },
+    {
+      "slug": "2111-nw-4th-st-pompano-beach-fl-33069",
+      "address": "2111 NW 4th St",
+      "city": "Pompano Beach",
+      "zip": "33069",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": 5,
+      "baths": 2,
+      "sqft": 1346,
+      "lot": 5151,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Assumed to need full updating"
+        }
+      ],
+      "notes": "Two concrete block structures on one lot: the front structure is a 4/1 house and the back structure is a studio. 3/1 per county. Assumed to need full updating to maximize value. Drive-by only: please do not stop or disturb the occupants.",
+      "photos": "https://photos.google.com/share/AF1QipOW0BRlVe28AXUFLwZXFhVWxK1lyLf170Vm1ZyZGhJKn6Q1AL1eEVDZV3DiTmStYw?key=d3BGSjEtZmFSLWVLQUpERFNyRGxEazlBYkNCbUZB",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797466244/2111-nw-4th-st-pompano-beach.jpg",
+          "alt": "2111 NW 4th St, Pompano Beach, FL 33069"
+        }
+      ],
+      "price": 309000
+    },
     {
       "slug": "2623-harding-st-hollywood-fl-33020",
       "address": "2623 Harding St",
@@ -159,128 +339,6 @@
         }
       ],
       "price": 382700
-    },
-    {
-      "slug": "10041-nw-6th-ave-miami-fl-33150",
-      "address": "10041 NW 6th Ave",
-      "city": "Miami",
-      "zip": "33150",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 1182,
-      "lot": 6879,
-      "year": 1940,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Single-family home set up as a 3/2 plus an efficiency. 2/1 per county. Concrete block construction. 1,182 SF under air, 1,396 SF total. 63 x 109 lot. Sold as-is. Proof of funds required.",
-      "photos": "https://drive.google.com/drive/folders/1TATV-0VnZh4Zd0LAaXouDNN1F3gqhbXl?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797429516/10041-nw-6th-ave-miami.jpg",
-          "alt": "10041 NW 6th Ave, Miami, FL 33150"
-        }
-      ],
-      "price": 396600
-    },
-    {
-      "slug": "2227-wiley-ct-hollywood-fl-33020",
-      "address": "2227 Wiley Ct",
-      "city": "Hollywood",
-      "zip": "33020",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 1865,
-      "lot": 8531,
-      "year": 1953,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Updated 4/3 concrete block home on a fully fenced corner lot. Includes an in-law suite with a separate entrance and its own A/C. 1,865 SF under air, 2,011 SF total. Updated kitchen, baths, electric, and A/C. Sold as-is. Proof of funds required.",
-      "photos": "https://drive.google.com/drive/folders/1nDWw9-UqRBNWXnIBOC3kwvZ4H24o2Ddm?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797429323/2227-wiley-ct-hollywood.jpg",
-          "alt": "2227 Wiley Ct, Hollywood, FL 33020"
-        }
-      ],
-      "price": 499600
-    },
-    {
-      "slug": "4355-sw-129th-way-miramar-fl-33027",
-      "address": "4355 SW 129th Way",
-      "city": "Miramar",
-      "zip": "33027",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 2637,
-      "lot": 4900,
-      "year": 2004,
-      "pool": false,
-      "parking": "Garage",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "January 6, 2027"
-        },
-        {
-          "label": "ZONING",
-          "value": "RM1"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Tile roof repair or replacement, A/C not working properly (approx. 2015), plumbing leaks, possible termite evidence, carpet and paint"
-        }
-      ],
-      "notes": "CBS single-family home in the gated Silver Falls community, with 24/7 security, clubhouse, pool, fitness center and sports courts. Den could be converted into a 5th bedroom. Water heater is about 8 years old. Repairs needed: cracked and broken roof tiles with a hole at the ridge, A/C from about 2015 not working properly, leaks at the kitchen sink, two bathroom sinks and a hose bib, possible termite evidence, stained carpet and paint. HOA $185/mo. Leasing allowed. Cash or hard money. $10,000 non-refundable deposit. Buyer pays all closing costs. Sold as-is.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797377028/4355-sw-129th-way-miramar.jpg",
-          "alt": "4355 SW 129th Way, Miramar, FL 33027"
-        }
-      ],
-      "price": 592200
-    },
-    {
-      "slug": "710-7th-ln-palm-beach-gardens-fl-33418",
-      "address": "710 7th Ln",
-      "city": "Palm Beach Gardens",
-      "zip": "33418",
-      "county": "Palm Beach",
-      "type": "Townhouse",
-      "beds": 2,
-      "baths": 2.5,
-      "sqft": 1596,
-      "lot": 1464,
-      "year": 1978,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "January 12, 2027"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic rehab"
-        }
-      ],
-      "notes": "Two-story townhouse in Garden Lakes with a private patio and balcony. Cosmetic rehab needed. Roof 2017, water heater 2018, A/C 2024. Washer and dryer in unit. Potential to convert the downstairs den into a third bedroom. HOA $221/mo. 6-month rental restriction. Vacant at closing. Escrow deposit $10,000.",
-      "photos": "https://drive.google.com/drive/folders/1m6d0kJFkNZf0Ukw0RRnJ1Bbqi8uqtM-Z?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797370015/710-7th-ln-palm-beach-gardens.jpg",
-          "alt": "710 7th Ln, Palm Beach Gardens, FL 33418"
-        }
-      ],
-      "price": 308900
     }
   ]
 }
