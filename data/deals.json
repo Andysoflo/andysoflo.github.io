@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T02:59:39.746Z",
+  "updatedAt": "2026-12-17T15:56:38.089Z",
   "deals": [
     {
       "slug": "3440-sw-39th-ave-west-park-fl-33023",
@@ -289,56 +289,6 @@
         }
       ],
       "price": 654000
-    },
-    {
-      "slug": "5351-nw-41st-way-coconut-creek-fl-33073",
-      "address": "5351 NW 41st Way",
-      "city": "Coconut Creek",
-      "zip": "33073",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 3,
-      "sqft": 2308,
-      "lot": 4526,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "4 Bed / 3 Bath single-family home in Coconut Creek. 2,308 SF on a 4,526 SF lot.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797433762/5351-nw-41st-way-coconut-creek.jpg",
-          "alt": "5351 NW 41st Way, Coconut Creek, FL 33073"
-        }
-      ],
-      "price": 556100
-    },
-    {
-      "slug": "1014-n-62nd-ave-hollywood-fl-33024",
-      "address": "1014 N 62nd Ave",
-      "city": "Hollywood",
-      "zip": "33024",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1600,
-      "lot": 5880,
-      "year": 1984,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Single-family home with fix and flip potential. Impact windows are 5 years old, the roof is 20 years old, and the A/C is 10 years old. Plumbing and electrical are original and operational.",
-      "photos": "https://drive.google.com/drive/folders/1DEJAnsQDF3_10sx_P04KEdZ6hi11cMHK?usp=sharing",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797429944/1014-n-62nd-ave-hollywood.jpg",
-          "alt": "1014 N 62nd Ave, Hollywood, FL 33024"
-        }
-      ],
-      "price": 382700
     }
   ]
 }
