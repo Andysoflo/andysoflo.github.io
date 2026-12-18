@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T22:50:05.708Z",
+  "updatedAt": "2026-12-18T17:49:27.298Z",
   "deals": [
     {
       "slug": "4900-sw-178th-ave-southwest-ranches-fl-33331",
@@ -324,40 +324,6 @@
         }
       ],
       "price": 607400
-    },
-    {
-      "slug": "1424-nw-2nd-ave-fort-lauderdale-fl-33311",
-      "address": "1424 NW 2nd Ave",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1358,
-      "lot": 6749,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$2,295"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Month-to-month tenant at $2,295/mo. Buyer to assume the tenant. Tenant can be given 30 days' notice to vacate."
-        }
-      ],
-      "notes": "3/2 concrete block home in the Progresso neighborhood of Fort Lauderdale. Buyer to assume month-to-month tenant paying $2,295/mo. Tenant can be given 30 days' notice to vacate. Drive-by only: please do not stop or disturb the tenants.",
-      "photos": "https://photos.google.com/share/AF1QipMPlxxTwN4qs8fSxK2l8vM7W-fgJT9Eju62IuEZCJ373rk8KjsEJK-a9quYnpv-ww?key=RkZtV0pLaVlUM3ZXVjZNalBPZlhPbEVEZTdZRFRB",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797440034/1424-nw-2nd-ave-fort-lauderdale.jpg",
-          "alt": "1424 NW 2nd Ave, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 350200
     }
   ]
 }
