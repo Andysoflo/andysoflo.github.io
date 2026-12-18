@@ -1,6 +1,40 @@
 {
-  "updatedAt": "2026-12-18T17:49:27.298Z",
+  "updatedAt": "2026-12-18T19:07:03.204Z",
   "deals": [
+    {
+      "slug": "781-nw-15th-st-pompano-beach-fl-33060",
+      "address": "781 NW 15th St",
+      "city": "Pompano Beach",
+      "zip": "33060",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1189,
+      "lot": 6311,
+      "year": 1972,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "January 29, 2027"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab, including roof replacement"
+        }
+      ],
+      "notes": "3 Bed / 1 Bath single-family home in Pine Tree Park, no HOA. Needs a full rehab, including roof replacement, with the potential to add a second bathroom. AC 2015, water heater 2017, roof permit 2006. Vacant at closing. Buyer to assume contents left behind. Escrow deposit: $10,000.",
+      "photos": "https://drive.google.com/drive/folders/1IDDOP1mXPE1aX9N-2u07B-K1MqPQLMkw",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797615693/781-nw-15th-st-pompano-beach.jpg",
+          "alt": "781 NW 15th St, Pompano Beach, FL 33060"
+        }
+      ],
+      "price": 257400
+    },
     {
       "slug": "4900-sw-178th-ave-southwest-ranches-fl-33331",
       "address": "4900 SW 178th Ave",
