@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-19T02:58:03.162Z",
+  "updatedAt": "2026-12-21T15:07:59.362Z",
   "deals": [
+    {
+      "slug": "182-w-37th-st-riviera-beach-fl-33404",
+      "address": "182 W 37th St",
+      "city": "Riviera Beach",
+      "zip": "33404",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1016,
+      "lot": 6970,
+      "year": 1946,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Handyman special"
+        }
+      ],
+      "notes": "Concrete block home with stucco exterior. Handyman special. Cash only.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795448239/182-w-37th-st-riviera-beach.jpg",
+          "alt": "182 W 37th St, Riviera Beach, FL 33404"
+        }
+      ],
+      "price": 226500
+    },
     {
       "slug": "781-nw-15th-st-pompano-beach-fl-33060",
       "address": "781 NW 15th St",
@@ -248,116 +278,6 @@
         }
       ],
       "price": 674400
-    },
-    {
-      "slug": "12410-ne-11th-ct-north-miami-fl-33161",
-      "address": "12410 NE 11th Ct",
-      "city": "North Miami",
-      "zip": "33161",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": 1481,
-      "lot": 6500,
-      "year": 1949,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Ready for renovation"
-        }
-      ],
-      "notes": "CBS single-family home in North Miami, built in 1949. 3/2.5 with 1,481 SF of living area. Ready for renovation.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471033/12410-ne-11th-ct-north-miami.jpg",
-          "alt": "12410 NE 11th Ct, North Miami, FL 33161"
-        }
-      ],
-      "price": 514900
-    },
-    {
-      "slug": "1049-highview-rd-lake-worth-beach-fl-33462",
-      "address": "1049 Highview Rd",
-      "city": "Lake Worth Beach",
-      "zip": "33462",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 2,
-      "baths": 1,
-      "sqft": 780,
-      "lot": 3999,
-      "year": 1960,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Light-to-moderate rehab"
-        }
-      ],
-      "notes": "CBS and stucco single-family home built in 1960. Efficient 2/1 layout with 780 SF. Light-to-moderate rehab.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449658/1049-highview-rd-lake-worth-beach.jpg",
-          "alt": "1049 Highview Rd, Lake Worth Beach, FL 33462"
-        }
-      ],
-      "price": 236800
-    },
-    {
-      "slug": "2623-harding-st-hollywood-fl-33020",
-      "address": "2623 Harding St",
-      "city": "Hollywood",
-      "zip": "33020",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1740,
-      "lot": 6596,
-      "year": 1984,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Block and stucco single-story home in East Hollywood. Impact windows throughout and high-efficiency A/C. 4th bedroom has a private entrance. Large backyard. No HOA.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449650/2623-harding-st-hollywood.jpg",
-          "alt": "2623 Harding St, Hollywood, FL 33020"
-        }
-      ],
-      "price": 473500
-    },
-    {
-      "slug": "17270-89th-pl-loxahatchee-fl-33470",
-      "address": "17270 89th Pl",
-      "city": "Loxahatchee",
-      "zip": "33470",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1991,
-      "lot": 583701.34,
-      "year": 1998,
-      "pool": true,
-      "parking": "2-car garage",
-      "extras": [],
-      "notes": "CBS single-story pool home on 1.34 acres in The Acreage. Screened pool. Roof and A/C replaced in 2022, water heater in 2020. 2-car garage. No HOA.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797449657/17270-89th-pl-loxahatchee.jpg",
-          "alt": "17270 89th Pl, Loxahatchee, FL 33470"
-        }
-      ],
-      "price": 607400
     }
   ]
 }
