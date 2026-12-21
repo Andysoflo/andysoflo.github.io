@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-21T16:03:22.089Z",
+  "updatedAt": "2026-12-21T17:03:03.399Z",
   "deals": [
+    {
+      "slug": "7646-nw-14th-pl-miami-fl-33147",
+      "address": "7646 NW 14th Pl",
+      "city": "Miami",
+      "zip": "33147",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1424,
+      "lot": 5296,
+      "year": 1938,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Moderate rehab"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795442722/7646-nw-14th-pl-miami.jpg",
+          "alt": "7646 NW 14th Pl, Miami, FL 33147"
+        }
+      ],
+      "price": 411900
+    },
     {
       "slug": "xx6-nw-19th-st-fort-lauderdale-fl-33311",
       "address": "xx6 NW 19th St",
@@ -341,36 +371,6 @@
         }
       ],
       "price": 446800
-    },
-    {
-      "slug": "2991-nw-43rd-ter-miami-fl-33142",
-      "address": "2991 NW 43rd Ter",
-      "city": "Miami",
-      "zip": "33142",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1283,
-      "lot": 5220,
-      "year": 1960,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Interior and cosmetic upgrades"
-        }
-      ],
-      "notes": "CBS single-family home in Miami, built in 1960. 3/1 with 1,283 SF of living area. Ready for interior and cosmetic upgrades.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471356/2991-nw-43rd-ter-miami.jpg",
-          "alt": "2991 NW 43rd Ter, Miami, FL 33142"
-        }
-      ],
-      "price": 406800
     }
   ]
 }
