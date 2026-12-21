@@ -1,6 +1,129 @@
 {
-  "updatedAt": "2026-12-21T15:07:59.362Z",
+  "updatedAt": "2026-12-21T16:03:22.089Z",
   "deals": [
+    {
+      "slug": "xx6-nw-19th-st-fort-lauderdale-fl-33311",
+      "address": "xx6 NW 19th St",
+      "city": "Fort Lauderdale",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1252,
+      "lot": 13058,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$2,075"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Month-to-month"
+        },
+        {
+          "label": "ZONING",
+          "value": "RD-15"
+        }
+      ],
+      "notes": "Concrete block home in Lauderdale Villas on a 13,058 SF lot zoned RD-15. Currently rented month to month for $2,075. Drive-by only: do not stop or disturb tenants. Photos available upon request.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797865967/xx6-nw-19th-st-fort-lauderdale.jpg",
+          "alt": "xx6 NW 19th St, Fort Lauderdale, FL 33311"
+        }
+      ],
+      "price": 350200
+    },
+    {
+      "slug": "4151-sw-112th-ct-miami-fl-33165",
+      "address": "4151 SW 112th Ct",
+      "city": "Miami",
+      "zip": "33165",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 5,
+      "baths": 2,
+      "sqft": 1980,
+      "lot": 7500,
+      "year": 1955,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Single-story CBS home with 5 bedrooms, 2 bathrooms and an additional den on a 7,500 SF lot. Roof 2015, A/C 2019, hurricane shutters.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862250/4151-sw-112th-ct-miami.jpg",
+          "alt": "4151 SW 112th Ct, Miami, FL 33165"
+        }
+      ],
+      "price": 632900
+    },
+    {
+      "slug": "3125-nw-163rd-st-miami-gardens-fl-33054",
+      "address": "3125 NW 163rd St",
+      "city": "Miami Gardens",
+      "zip": "33054",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1000,
+      "lot": 7875,
+      "year": 1957,
+      "pool": false,
+      "parking": "RV/boat parking space",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Cosmetic updates"
+        }
+      ],
+      "notes": "Concrete block home across from St. Thomas University on a 7,875 SF fenced lot with space for RV and boat parking. Cosmetic updates needed.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862252/3125-nw-163rd-st-miami-gardens.jpg",
+          "alt": "3125 NW 163rd St, Miami Gardens, FL 33054"
+        }
+      ],
+      "price": 406700
+    },
+    {
+      "slug": "1860-nw-32nd-ave-lauderhill-fl-33311",
+      "address": "1860 NW 32nd Ave",
+      "city": "Lauderhill",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1417,
+      "lot": 6098,
+      "year": 1968,
+      "pool": false,
+      "parking": "Carport + oversized driveway (RV/boat)",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light to moderate renovation"
+        }
+      ],
+      "notes": "CBS single-family home in Westwood Park with a separate den, walk-in closet in the primary suite, patio and shed. Covered carport and oversized driveway with room for an RV or boat. Light to moderate renovation needed.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862251/1860-nw-32nd-ave-lauderhill.jpg",
+          "alt": "1860 NW 32nd Ave, Lauderhill, FL 33311"
+        }
+      ],
+      "price": 353900
+    },
     {
       "slug": "182-w-37th-st-riviera-beach-fl-33404",
       "address": "182 W 37th St",
@@ -217,7 +340,7 @@
           "alt": "3440 SW 39th Ave, West Park, FL 33023"
         }
       ],
-      "price": 461200
+      "price": 446800
     },
     {
       "slug": "2991-nw-43rd-ter-miami-fl-33142",
@@ -247,37 +370,7 @@
           "alt": "2991 NW 43rd Ter, Miami, FL 33142"
         }
       ],
-      "price": 411700
-    },
-    {
-      "slug": "9951-sw-82nd-st-miami-fl-33173",
-      "address": "9951 SW 82nd St",
-      "city": "Miami",
-      "zip": "33173",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1400,
-      "lot": 9129,
-      "year": 1961,
-      "pool": true,
-      "parking": "Carport · Drive-through driveway",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs modernization and cosmetic upgrades"
-        }
-      ],
-      "notes": "CBS single-story pool home on a fenced 9,129 SF corner lot in Sunset Park / Heftler Homes. Originally designed as a 4/2; the current layout can be reverted to the original. Impact front picture window and accordion shutters. Covered 14 x 24 terrace, storage shed, carport and drive-through driveway with space for a boat or RV. No HOA. Needs modernization and cosmetic upgrades.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797471036/9951-sw-82nd-st-miami.jpg",
-          "alt": "9951 SW 82nd St, Miami, FL 33173"
-        }
-      ],
-      "price": 674400
+      "price": 406800
     }
   ]
 }
