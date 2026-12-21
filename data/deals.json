@@ -1,6 +1,44 @@
 {
-  "updatedAt": "2026-12-21T21:56:02.146Z",
+  "updatedAt": "2026-12-21T22:55:04.898Z",
   "deals": [
+    {
+      "slug": "670-ne-87th-st-miami-fl-33138",
+      "address": "670 NE 87th St",
+      "city": "Miami",
+      "zip": "33138",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1584,
+      "lot": 7000,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$2,100"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "One unit leased at $2,100/month until February 2027"
+        },
+        {
+          "label": "ZONING",
+          "value": "T5-R / 4600 - Multi-Family - 5 Story"
+        }
+      ],
+      "notes": "Duplex configured as two side-by-side 2 Bed / 1 Bath units. One unit is leased at $2,100/month until February 2027. Stucco construction, no HOA, public sewer. T5-R zoning on a 7,000 SF lot.",
+      "photos": "https://drive.google.com/drive/folders/1k2BLTyWUdpvQC6349o2eLpImVKGSxF4g?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797887563/670-ne-87th-st-miami.jpg",
+          "alt": "670 NE 87th St, Miami, FL 33138"
+        }
+      ],
+      "price": 617900
+    },
     {
       "slug": "8805-w-35th-ave-hialeah-fl-33018",
       "address": "8805 W 35th Ave",
