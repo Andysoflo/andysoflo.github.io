@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T17:56:43.375Z",
+  "updatedAt": "2026-12-21T19:57:10.548Z",
   "deals": [
     {
       "slug": "7646-nw-14th-pl-miami-fl-33147",
@@ -277,36 +277,6 @@
         }
       ],
       "price": 316300
-    },
-    {
-      "slug": "xx31-nw-21st-st-fort-lauderdale-fl-33311",
-      "address": "xx31 NW 21st St",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1910,
-      "lot": 6500,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs a full rehab"
-        }
-      ],
-      "notes": "Large 4/2 concrete block house in Fort Lauderdale. Needs a full rehab to resell for top dollar. Drive-by only: please do not stop or disturb the occupants.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797521646/3031-nw-21st-st-fort-lauderdale.jpg",
-          "alt": "xx31 NW 21st St, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 339800
     }
   ]
 }
