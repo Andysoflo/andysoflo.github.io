@@ -1,6 +1,124 @@
 {
-  "updatedAt": "2026-12-21T19:57:10.548Z",
+  "updatedAt": "2026-12-21T20:58:12.621Z",
   "deals": [
+    {
+      "slug": "8805-w-35th-ave-hialeah-fl-33018",
+      "address": "8805 W 35th Ave",
+      "city": "Hialeah",
+      "zip": "33018",
+      "county": "Miami-Dade",
+      "type": "Townhouse",
+      "beds": 2,
+      "baths": 2.5,
+      "sqft": 1422,
+      "lot": 1758,
+      "year": 2014,
+      "pool": false,
+      "parking": "Assigned parking",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light rehab (cosmetic)"
+        }
+      ],
+      "notes": "2014 CBS townhouse in Bellagio Villas, part of the Aragon community in Hialeah. Light cosmetic rehab. Tile roof about 11 years old, A/C and water heater about 9 years old, impact windows and doors throughout. Assigned parking. HOA $235/mo. Rentals allowed (minimum 6-month leases); LLCs and trusts can buy. Close to I-75, the Florida Turnpike and the Palmetto Expressway.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797885431/8805-w-35th-ave-hialeah.jpg",
+          "alt": "8805 W 35th Ave, Hialeah, FL 33018"
+        }
+      ],
+      "price": 365600
+    },
+    {
+      "slug": "7470-nw-21st-ct-sunrise-fl-33313",
+      "address": "7470 NW 21st Ct",
+      "city": "Sunrise",
+      "zip": "33313",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 2188,
+      "lot": 7841,
+      "year": null,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "3 Bed / 2 Bath single-family pool home with 2,188 SF of living area on a 7,841 SF lot. Impact windows, 2024 A/C and newer pool pump. 2/2 per county.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797880705/7470-nw-21st-ct-sunrise.jpg",
+          "alt": "7470 NW 21st Ct, Sunrise, FL 33313"
+        }
+      ],
+      "price": 422300
+    },
+    {
+      "slug": "1077-ne-204th-ter-miami-fl-33179",
+      "address": "1077 NE 204th Ter",
+      "city": "Miami",
+      "zip": "33179",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1719,
+      "lot": 4900,
+      "year": null,
+      "pool": true,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Vacant at close"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs interior update. No impact windows or doors."
+        },
+        {
+          "label": "VIOLATIONS",
+          "value": "No liens or violations"
+        }
+      ],
+      "notes": "Single-family pool home in the guard-gated Sky Lake Villas community (Ives Estates), unincorporated Miami-Dade. Roof is 1 year old, all new interior doors, one bathroom renovated a year ago, pool pump 1 year old, A/C approx. 10 years old. HOA $328/mo. 2/2 per county. Access by appointment only. Sold as-is.",
+      "photos": "https://drive.google.com/drive/folders/1HIAAJvd7ZhkU1_fqn_JHFJEhIDe2FbYa",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797874245/1077-ne-204th-ter-miami.jpg",
+          "alt": "1077 NE 204th Ter, Miami, FL 33179"
+        }
+      ],
+      "price": 503700
+    },
+    {
+      "slug": "1801-nw-59th-way-sunrise-fl-33313",
+      "address": "1801 NW 59th Way",
+      "city": "Sunrise",
+      "zip": "33313",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1611,
+      "lot": 9551,
+      "year": 1970,
+      "pool": true,
+      "parking": "Large driveway",
+      "extras": [],
+      "notes": "Investor special in an established Sunrise neighborhood. 3 Bed / 2 Bath single-family home with a private pool on a spacious lot, with a large driveway and plenty of outdoor potential. Suitable for a flip or a rental portfolio.",
+      "photos": "https://drive.google.com/drive/folders/1Fo1IHVCBBTqjVn0fS-tciCrqMdvVrF7S?usp=share_link",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797873715/1801-nw-59th-way-sunrise.jpg",
+          "alt": "1801 NW 59th Way, Sunrise, FL 33313"
+        }
+      ],
+      "price": 298700
+    },
     {
       "slug": "7646-nw-14th-pl-miami-fl-33147",
       "address": "7646 NW 14th Pl",
@@ -247,36 +365,6 @@
         }
       ],
       "price": 2043000
-    },
-    {
-      "slug": "xx11-nw-4th-st-pompano-beach-fl-33069",
-      "address": "xx11 NW 4th St",
-      "city": "Pompano Beach",
-      "zip": "33069",
-      "county": "Broward",
-      "type": "Multi-Family",
-      "beds": 5,
-      "baths": 2,
-      "sqft": 1346,
-      "lot": 5151,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Assumed to need full updating"
-        }
-      ],
-      "notes": "Two concrete block structures on one lot: the front structure is a 4/1 house and the back structure is a studio. 3/1 per county. Assumed to need full updating to maximize value. Buyer assumes a 15-day post-occupancy with a $5,000 escrow holdback. Drive-by only: please do not stop or disturb the occupants.",
-      "photos": "https://photos.google.com/share/AF1QipOW0BRlVe28AXUFLwZXFhVWxK1lyLf170Vm1ZyZGhJKn6Q1AL1eEVDZV3DiTmStYw?key=d3BGSjEtZmFSLWVLQUpERFNyRGxEazlBYkNCbUZB",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797466244/2111-nw-4th-st-pompano-beach.jpg",
-          "alt": "xx11 NW 4th St, Pompano Beach, FL 33069"
-        }
-      ],
-      "price": 316300
     }
   ]
 }
