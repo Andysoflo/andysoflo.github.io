@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-22T13:22:14.723Z",
+  "updatedAt": "2026-12-22T15:05:24.946Z",
   "deals": [
+    {
+      "slug": "1004-sw-7th-ter-hallandale-beach-fl-33009",
+      "address": "1004 SW 7th Ter",
+      "city": "Hallandale Beach",
+      "zip": "33009",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1311,
+      "lot": 5785,
+      "year": 1955,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Full rehab, including roof replacement and structural repairs"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797944153/1004-sw-7th-ter-hallandale-beach.jpg",
+          "alt": "1004 SW 7th Ter, Hallandale Beach, FL 33009"
+        }
+      ],
+      "price": 216300
+    },
     {
       "slug": "670-ne-87th-st-miami-fl-33138",
       "address": "670 NE 87th St",
