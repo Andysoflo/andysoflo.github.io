@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-22T21:54:18.464Z",
+  "updatedAt": "2026-12-22T22:52:43.691Z",
   "deals": [
+    {
+      "slug": "14978-sw-143rd-pl-miami-fl-33186",
+      "address": "14978 SW 143rd Pl",
+      "city": "Miami",
+      "zip": "33186",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1799,
+      "lot": 4400,
+      "year": 1981,
+      "pool": false,
+      "parking": "2-car garage",
+      "extras": [],
+      "notes": "Two-story single-family home on a Country Walk cul-de-sac with a 2-car garage.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976973/14978-sw-143rd-pl-miami.jpg",
+          "alt": "14978 SW 143rd Pl, Miami, FL 33186"
+        }
+      ],
+      "price": 520800
+    },
     {
       "slug": "1164-nw-82nd-ave-coral-springs-fl-33071",
       "address": "1164 NW 82nd Ave",
@@ -128,217 +153,6 @@
         }
       ],
       "price": 365600
-    },
-    {
-      "slug": "7470-nw-21st-ct-sunrise-fl-33313",
-      "address": "7470 NW 21st Ct",
-      "city": "Sunrise",
-      "zip": "33313",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 2188,
-      "lot": 7841,
-      "year": null,
-      "pool": true,
-      "parking": "",
-      "extras": [],
-      "notes": "3 Bed / 2 Bath single-family pool home with 2,188 SF of living area on a 7,841 SF lot. Impact windows, 2024 A/C and newer pool pump. 2/2 per county.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797880705/7470-nw-21st-ct-sunrise.jpg",
-          "alt": "7470 NW 21st Ct, Sunrise, FL 33313"
-        }
-      ],
-      "price": 422300
-    },
-    {
-      "slug": "1077-ne-204th-ter-miami-fl-33179",
-      "address": "1077 NE 204th Ter",
-      "city": "Miami",
-      "zip": "33179",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1719,
-      "lot": 4900,
-      "year": null,
-      "pool": true,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Vacant at close"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Needs interior update. No impact windows or doors."
-        },
-        {
-          "label": "VIOLATIONS",
-          "value": "No liens or violations"
-        }
-      ],
-      "notes": "Single-family pool home in the guard-gated Sky Lake Villas community (Ives Estates), unincorporated Miami-Dade. Roof is 1 year old, all new interior doors, one bathroom renovated a year ago, pool pump 1 year old, A/C approx. 10 years old. HOA $328/mo. 2/2 per county. Access by appointment only. Sold as-is.",
-      "photos": "https://drive.google.com/drive/folders/1HIAAJvd7ZhkU1_fqn_JHFJEhIDe2FbYa",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797874245/1077-ne-204th-ter-miami.jpg",
-          "alt": "1077 NE 204th Ter, Miami, FL 33179"
-        }
-      ],
-      "price": 503700
-    },
-    {
-      "slug": "1801-nw-59th-way-sunrise-fl-33313",
-      "address": "1801 NW 59th Way",
-      "city": "Sunrise",
-      "zip": "33313",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1611,
-      "lot": 9551,
-      "year": 1970,
-      "pool": true,
-      "parking": "Large driveway",
-      "extras": [],
-      "notes": "Investor special in an established Sunrise neighborhood. 3 Bed / 2 Bath single-family home with a private pool on a spacious lot, with a large driveway and plenty of outdoor potential. Suitable for a flip or a rental portfolio.",
-      "photos": "https://drive.google.com/drive/folders/1Fo1IHVCBBTqjVn0fS-tciCrqMdvVrF7S?usp=share_link",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797873715/1801-nw-59th-way-sunrise.jpg",
-          "alt": "1801 NW 59th Way, Sunrise, FL 33313"
-        }
-      ],
-      "price": 298700
-    },
-    {
-      "slug": "7646-nw-14th-pl-miami-fl-33147",
-      "address": "7646 NW 14th Pl",
-      "city": "Miami",
-      "zip": "33147",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1424,
-      "lot": 5296,
-      "year": 1938,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Moderate rehab"
-        }
-      ],
-      "notes": "",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795442722/7646-nw-14th-pl-miami.jpg",
-          "alt": "7646 NW 14th Pl, Miami, FL 33147"
-        }
-      ],
-      "price": 411900
-    },
-    {
-      "slug": "xx6-nw-19th-st-fort-lauderdale-fl-33311",
-      "address": "xx6 NW 19th St",
-      "city": "Fort Lauderdale",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 2,
-      "sqft": 1252,
-      "lot": 13058,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "RENTAL INCOME",
-          "value": "$2,075"
-        },
-        {
-          "label": "TENANT STATUS",
-          "value": "Month-to-month"
-        },
-        {
-          "label": "ZONING",
-          "value": "RD-15"
-        }
-      ],
-      "notes": "Concrete block home in Lauderdale Villas on a 13,058 SF lot zoned RD-15. Currently rented month to month for $2,075. Drive-by only: do not stop or disturb tenants. Photos available upon request.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797865967/xx6-nw-19th-st-fort-lauderdale.jpg",
-          "alt": "xx6 NW 19th St, Fort Lauderdale, FL 33311"
-        }
-      ],
-      "price": 350200
-    },
-    {
-      "slug": "4151-sw-112th-ct-miami-fl-33165",
-      "address": "4151 SW 112th Ct",
-      "city": "Miami",
-      "zip": "33165",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 5,
-      "baths": 2,
-      "sqft": 1980,
-      "lot": 7500,
-      "year": 1955,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "Single-story CBS home with 5 bedrooms, 2 bathrooms and an additional den on a 7,500 SF lot. Roof 2015, A/C 2019, hurricane shutters.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862250/4151-sw-112th-ct-miami.jpg",
-          "alt": "4151 SW 112th Ct, Miami, FL 33165"
-        }
-      ],
-      "price": 632900
-    },
-    {
-      "slug": "3125-nw-163rd-st-miami-gardens-fl-33054",
-      "address": "3125 NW 163rd St",
-      "city": "Miami Gardens",
-      "zip": "33054",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1000,
-      "lot": 7875,
-      "year": 1957,
-      "pool": false,
-      "parking": "RV/boat parking space",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Cosmetic updates"
-        }
-      ],
-      "notes": "Concrete block home across from St. Thomas University on a 7,875 SF fenced lot with space for RV and boat parking. Cosmetic updates needed.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862252/3125-nw-163rd-st-miami-gardens.jpg",
-          "alt": "3125 NW 163rd St, Miami Gardens, FL 33054"
-        }
-      ],
-      "price": 406700
     }
   ]
 }
