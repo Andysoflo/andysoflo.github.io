@@ -1,6 +1,36 @@
 {
-  "updatedAt": "2026-12-22T17:57:55.942Z",
+  "updatedAt": "2026-12-22T19:13:51.466Z",
   "deals": [
+    {
+      "slug": "1164-nw-82nd-ave-coral-springs-fl-33071",
+      "address": "1164 NW 82nd Ave",
+      "city": "Coral Springs",
+      "zip": "33071",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 2334,
+      "lot": 10157,
+      "year": null,
+      "pool": true,
+      "parking": "Garage",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Outdated"
+        }
+      ],
+      "notes": "Single-family pool home with garage. Outdated but clean. Great fix & flip opportunity.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797959143/1164-nw-82nd-ave-coral-springs.png",
+          "alt": "1164 NW 82nd Ave, Coral Springs, FL 33071"
+        }
+      ],
+      "price": 566400
+    },
     {
       "slug": "1004-sw-7th-ter-hallandale-beach-fl-33009",
       "address": "1004 SW 7th Ter",
