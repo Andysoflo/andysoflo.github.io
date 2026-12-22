@@ -1,6 +1,81 @@
 {
-  "updatedAt": "2026-12-22T22:52:43.691Z",
+  "updatedAt": "2026-12-22T23:51:36.362Z",
   "deals": [
+    {
+      "slug": "2600-nw-124th-ave-coral-springs-fl-33065",
+      "address": "2600 NW 124th Ave",
+      "city": "Coral Springs",
+      "zip": "33065",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2216,
+      "lot": 9583,
+      "year": 1990,
+      "pool": false,
+      "parking": "2-car garage",
+      "extras": [],
+      "notes": "Single-story canal-front home. Roof about 9 years old, impact windows about 6 years old, A/C about 2 months old (reported). Fenced yard and paved driveway.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797977263/2600-nw-124th-ave-coral-springs.jpg",
+          "alt": "2600 NW 124th Ave, Coral Springs, FL 33065"
+        }
+      ],
+      "price": 561400
+    },
+    {
+      "slug": "1011-nw-14th-st-fort-lauderdale-fl-33311",
+      "address": "1011 NW 14th St",
+      "city": "Fort Lauderdale",
+      "zip": "33311",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 1315,
+      "lot": 7841,
+      "year": 1956,
+      "pool": false,
+      "parking": "Carport",
+      "extras": [],
+      "notes": "Single-family home with a carport on a generous lot. Roof reported replaced in 2025. Reported FEMA Flood Zone X.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797977142/1011-nw-14th-st-fort-lauderdale.jpg",
+          "alt": "1011 NW 14th St, Fort Lauderdale, FL 33311"
+        }
+      ],
+      "price": 342000
+    },
+    {
+      "slug": "290-ne-115th-st-miami-fl-33161",
+      "address": "290 NE 115th St",
+      "city": "Miami",
+      "zip": "33161",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 1387,
+      "lot": 8550,
+      "year": 1952,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "3/2 main home plus a converted 1/1 studio (conversion status to be verified by buyer). Roof reported under 6 years old. No garage.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797977067/290-ne-115th-st-miami.jpg",
+          "alt": "290 NE 115th St, Miami, FL 33161"
+        }
+      ],
+      "price": 707300
+    },
     {
       "slug": "14978-sw-143rd-pl-miami-fl-33186",
       "address": "14978 SW 143rd Pl",
@@ -25,6 +100,124 @@
         }
       ],
       "price": 520800
+    },
+    {
+      "slug": "3150-sw-7th-st-miami-fl-33135",
+      "address": "3150 SW 7th St",
+      "city": "Miami",
+      "zip": "33135",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 2,
+      "baths": 2,
+      "sqft": 1694,
+      "lot": 6750,
+      "year": 1948,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Block single-family home near Calle 8 with a 6,750 SF lot and off-street parking.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976902/3150-sw-7th-st-miami.jpg",
+          "alt": "3150 SW 7th St, Miami, FL 33135"
+        }
+      ],
+      "price": 653900
+    },
+    {
+      "slug": "3145-hollywood-blvd-hollywood-fl-33021",
+      "address": "3145 Hollywood Blvd",
+      "city": "Hollywood",
+      "zip": "33021",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1804,
+      "lot": 9004,
+      "year": 1956,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "CBS single-family home on Hollywood Blvd with a 9,004 SF lot.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976861/3145-hollywood-blvd-hollywood.jpg",
+          "alt": "3145 Hollywood Blvd, Hollywood, FL 33021"
+        }
+      ],
+      "price": 514900
+    },
+    {
+      "slug": "1255-nw-60th-st-miami-fl-33142",
+      "address": "1255 NW 60th St",
+      "city": "Miami",
+      "zip": "33142",
+      "county": "Miami-Dade",
+      "type": "Land",
+      "beds": null,
+      "baths": null,
+      "sqft": null,
+      "lot": 5300,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "ZONING",
+          "value": "T4-L"
+        }
+      ],
+      "notes": "Vacant lot with development opportunity. Clear and marketable title reported. No liens reported.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976350/1255-nw-60th-st-miami.jpg",
+          "alt": "1255 NW 60th St, Miami, FL 33142"
+        }
+      ],
+      "price": 205900
+    },
+    {
+      "slug": "1268-nw-5th-st-miami-fl-33125",
+      "address": "1268 NW 5th St",
+      "city": "Miami",
+      "zip": "33125",
+      "county": "Miami-Dade",
+      "type": "Development Project",
+      "beds": 5,
+      "baths": 2.5,
+      "sqft": 1684,
+      "lot": 5000,
+      "year": 1925,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Vacant at closing"
+        },
+        {
+          "label": "ZONING",
+          "value": "T5-L"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Total repair or teardown. Roof, AC, electrical and original plumbing need replacement. Power off."
+        }
+      ],
+      "notes": "Rare development lot in Little Havana, two blocks from loanDepot Park. T5-L (Miami 21), about 7 units, up to 5 stories (buyer to verify). Existing 1925 home recorded as 2 units. Vacant at closing, clear title.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797975297/1268-nw-5th-st-miami.jpg",
+          "alt": "1268 NW 5th St, Miami, FL 33125"
+        }
+      ],
+      "price": 545800
     },
     {
       "slug": "1164-nw-82nd-ave-coral-springs-fl-33071",
