@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:05:24.946Z",
+  "updatedAt": "2026-12-22T17:57:55.942Z",
   "deals": [
     {
       "slug": "1004-sw-7th-ter-hallandale-beach-fl-33009",
@@ -339,36 +339,6 @@
         }
       ],
       "price": 353900
-    },
-    {
-      "slug": "182-w-37th-st-riviera-beach-fl-33404",
-      "address": "182 W 37th St",
-      "city": "Riviera Beach",
-      "zip": "33404",
-      "county": "Palm Beach",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 1016,
-      "lot": 6970,
-      "year": 1946,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Handyman special"
-        }
-      ],
-      "notes": "Concrete block home with stucco exterior. Handyman special. Cash only.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1795448239/182-w-37th-st-riviera-beach.jpg",
-          "alt": "182 W 37th St, Riviera Beach, FL 33404"
-        }
-      ],
-      "price": 226500
     }
   ]
 }
