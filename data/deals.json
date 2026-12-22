@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T19:13:51.466Z",
+  "updatedAt": "2026-12-22T21:54:18.464Z",
   "deals": [
     {
       "slug": "1164-nw-82nd-ave-coral-springs-fl-33071",
@@ -339,36 +339,6 @@
         }
       ],
       "price": 406700
-    },
-    {
-      "slug": "1860-nw-32nd-ave-lauderhill-fl-33311",
-      "address": "1860 NW 32nd Ave",
-      "city": "Lauderhill",
-      "zip": "33311",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1417,
-      "lot": 6098,
-      "year": 1968,
-      "pool": false,
-      "parking": "Carport + oversized driveway (RV/boat)",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Light to moderate renovation"
-        }
-      ],
-      "notes": "CBS single-family home in Westwood Park with a separate den, walk-in closet in the primary suite, patio and shed. Covered carport and oversized driveway with room for an RV or boat. Light to moderate renovation needed.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797862251/1860-nw-32nd-ave-lauderhill.jpg",
-          "alt": "1860 NW 32nd Ave, Lauderhill, FL 33311"
-        }
-      ],
-      "price": 353900
     }
   ]
 }
