@@ -1,6 +1,125 @@
 {
-  "updatedAt": "2026-12-23T15:08:08.873Z",
+  "updatedAt": "2026-12-23T16:04:08.286Z",
   "deals": [
+    {
+      "slug": "35-ne-131st-st-north-miami-fl-33161",
+      "address": "35 NE 131st St",
+      "city": "North Miami",
+      "zip": "33161",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 5,
+      "baths": 3,
+      "sqft": 2007,
+      "lot": 11314,
+      "year": 1957,
+      "pool": true,
+      "parking": "",
+      "extras": [],
+      "notes": "Screened pool. 85 x 133 lot. 2 tax folios, sold together.",
+      "photos": "https://drive.google.com/drive/folders/1eS_fDAmoez6z95iY_KTY0y6f3HSFemTe?usp=sharing",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798035972/35-ne-131st-st-north-miami.jpg",
+          "alt": "35 NE 131st St, North Miami, FL 33161"
+        }
+      ],
+      "price": 659200
+    },
+    {
+      "slug": "19764-nw-54th-ave-miami-gardens-fl-33055",
+      "address": "19764 NW 54th Ave",
+      "city": "Miami Gardens",
+      "zip": "33055",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1686,
+      "lot": 4002,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light renovation"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798034845/19764-nw-54th-ave-miami-gardens.jpg",
+          "alt": "19764 NW 54th Ave, Miami Gardens, FL 33055"
+        }
+      ],
+      "price": 448100
+    },
+    {
+      "slug": "1482-ne-174th-st-north-miami-beach-fl-33162",
+      "address": "1482 NE 174th St",
+      "city": "North Miami Beach",
+      "zip": "33162",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 1363,
+      "lot": 5850,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "RENTAL INCOME",
+          "value": "$1,000"
+        },
+        {
+          "label": "TENANT STATUS",
+          "value": "Main 3/2 delivered vacant. Detached 1/1 back unit rented month-to-month, buyer assumes lease."
+        }
+      ],
+      "notes": "Two separate buildings: main house 3/2 and detached 1/1 back unit. CBS construction.",
+      "photos": "https://www.dropbox.com/scl/fo/se0fa9qg0g0nkxlz8jxoo/AI_9-8lAjKVZSuSHSUWxr_8?rlkey=h3dpppfbqolhm0lcdyvils8r8&st=wbzso7g9&dl=0",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798034735/1482-ne-174th-st-north-miami-beach.jpg",
+          "alt": "1482 NE 174th St, North Miami Beach, FL 33162"
+        }
+      ],
+      "price": 439900
+    },
+    {
+      "slug": "490-nw-3rd-ter-deerfield-beach-fl-33441",
+      "address": "490 NW 3rd Ter",
+      "city": "Deerfield Beach",
+      "zip": "33441",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 8,
+      "baths": 3,
+      "sqft": 2284,
+      "lot": 7657,
+      "year": 1972,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "Jan 20, 2027"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798032119/490-nw-3rd-ter-deerfield-beach.png",
+          "alt": "490 NW 3rd Ter, Deerfield Beach, FL 33441"
+        }
+      ],
+      "price": 347200
+    },
     {
       "slug": "2600-nw-124th-ave-coral-springs-fl-33065",
       "address": "2600 NW 124th Ave",
