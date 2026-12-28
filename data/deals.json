@@ -1,6 +1,95 @@
 {
-  "updatedAt": "2026-12-28T01:19:09.407Z",
+  "updatedAt": "2026-12-28T09:55:56.175Z",
   "deals": [
+    {
+      "slug": "1020-ne-143rd-st-north-miami-fl-33161",
+      "address": "1020 NE 143rd St",
+      "city": "North Miami",
+      "zip": "33161",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 1,
+      "sqft": 800,
+      "lot": 8100,
+      "year": 1956,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "60-day post-occupancy ($5,000 escrow)",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798420065/1020-ne-143rd-st-north-miami.jpg",
+          "alt": "1020 NE 143rd St, North Miami, FL 33161"
+        }
+      ],
+      "price": 334800
+    },
+    {
+      "slug": "1611-sw-11th-ter-miami-fl-33135",
+      "address": "1611 SW 11th Ter",
+      "city": "Miami",
+      "zip": "33135",
+      "county": "Miami-Dade",
+      "type": "Multi-Family",
+      "beds": 6,
+      "baths": 2,
+      "sqft": 2712,
+      "lot": 6583,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Renovation opportunity"
+        }
+      ],
+      "notes": "Main house 4 Bed / 1 Bath · Second unit 2 Bed / 1 Bath · Two separate meters · Classic Old Spanish architecture · No HOA",
+      "photos": "https://drive.google.com/drive/folders/1KUNpXgKPxhNviRF2s-WMju2iP76yXjXA",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798417522/1611-sw-11th-ter-miami.jpg",
+          "alt": "1611 SW 11th Ter, Miami, FL 33135"
+        }
+      ],
+      "price": 867700
+    },
+    {
+      "slug": "105-4th-st-lake-park-fl-33403",
+      "address": "105 4th St",
+      "city": "Lake Park",
+      "zip": "33403",
+      "county": "Palm Beach",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1683,
+      "lot": 9948,
+      "year": 1958,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "CLOSING",
+          "value": "No inspection period · Buyer pays seller's standard title and closing costs · Seller's title company"
+        },
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light to moderate rehab"
+        }
+      ],
+      "notes": "CBS construction · Roof replaced & solar panels (2019) · Potential 4th bedroom conversion",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798417321/105-4th-st-lake-park.jpg",
+          "alt": "105 4th St, Lake Park, FL 33403"
+        }
+      ],
+      "price": 401600
+    },
     {
       "slug": "35-ne-131st-st-north-miami-fl-33161",
       "address": "35 NE 131st St",
