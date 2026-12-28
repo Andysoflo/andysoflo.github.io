@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T16:04:08.286Z",
+  "updatedAt": "2026-12-28T01:19:09.407Z",
   "deals": [
     {
       "slug": "35-ne-131st-st-north-miami-fl-33161",
@@ -244,99 +244,6 @@
         }
       ],
       "price": 653900
-    },
-    {
-      "slug": "3145-hollywood-blvd-hollywood-fl-33021",
-      "address": "3145 Hollywood Blvd",
-      "city": "Hollywood",
-      "zip": "33021",
-      "county": "Broward",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 3,
-      "sqft": 1804,
-      "lot": 9004,
-      "year": 1956,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "CBS single-family home on Hollywood Blvd with a 9,004 SF lot.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976861/3145-hollywood-blvd-hollywood.jpg",
-          "alt": "3145 Hollywood Blvd, Hollywood, FL 33021"
-        }
-      ],
-      "price": 514900
-    },
-    {
-      "slug": "1255-nw-60th-st-miami-fl-33142",
-      "address": "1255 NW 60th St",
-      "city": "Miami",
-      "zip": "33142",
-      "county": "Miami-Dade",
-      "type": "Land",
-      "beds": null,
-      "baths": null,
-      "sqft": null,
-      "lot": 5300,
-      "year": null,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "ZONING",
-          "value": "T4-L"
-        }
-      ],
-      "notes": "Vacant lot with development opportunity. Clear and marketable title reported. No liens reported.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797976350/1255-nw-60th-st-miami.jpg",
-          "alt": "1255 NW 60th St, Miami, FL 33142"
-        }
-      ],
-      "price": 205900
-    },
-    {
-      "slug": "1268-nw-5th-st-miami-fl-33125",
-      "address": "1268 NW 5th St",
-      "city": "Miami",
-      "zip": "33125",
-      "county": "Miami-Dade",
-      "type": "Development Project",
-      "beds": 5,
-      "baths": 2.5,
-      "sqft": 1684,
-      "lot": 5000,
-      "year": 1925,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "CLOSING",
-          "value": "Vacant at closing"
-        },
-        {
-          "label": "ZONING",
-          "value": "T5-L"
-        },
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Total repair or teardown. Roof, AC, electrical and original plumbing need replacement. Power off."
-        }
-      ],
-      "notes": "Rare development lot in Little Havana, two blocks from loanDepot Park. T5-L (Miami 21), about 7 units, up to 5 stories (buyer to verify). Existing 1925 home recorded as 2 units. Vacant at closing, clear title.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1797975297/1268-nw-5th-st-miami.jpg",
-          "alt": "1268 NW 5th St, Miami, FL 33125"
-        }
-      ],
-      "price": 545800
     }
   ]
 }
