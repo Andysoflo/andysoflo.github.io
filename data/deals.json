@@ -1,6 +1,301 @@
 {
-  "updatedAt": "2026-12-28T20:53:07.010Z",
+  "updatedAt": "2026-12-29T03:45:36.189Z",
   "deals": [
+    {
+      "slug": "8933-sw-215th-ln-cutler-bay-fl-33189",
+      "address": "8933 SW 215th Ln",
+      "city": "Cutler Bay",
+      "zip": "33189",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 3,
+      "sqft": 2061,
+      "lot": 4590,
+      "year": 2011,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798490691/8933-sw-215th-ln-cutler-bay.jpg",
+          "alt": "8933 SW 215th Ln, Cutler Bay, FL 33189"
+        }
+      ],
+      "price": 534300
+    },
+    {
+      "slug": "12531-sw-252nd-ter-homestead-fl-33032",
+      "address": "12531 SW 252nd Ter",
+      "city": "Homestead",
+      "zip": "33032",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 5,
+      "baths": 3,
+      "sqft": 2214,
+      "lot": 8625,
+      "year": 1979,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798490697/12531-sw-252nd-ter-homestead.jpg",
+          "alt": "12531 SW 252nd Ter, Homestead, FL 33032"
+        }
+      ],
+      "price": 528200
+    },
+    {
+      "slug": "2218-sw-10th-st-miami-fl-33135",
+      "address": "2218 SW 10th St",
+      "city": "Miami",
+      "zip": "33135",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1364,
+      "lot": 4850,
+      "year": null,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798484396/2218-sw-10th-st-miami.jpg",
+          "alt": "2218 SW 10th St, Miami, FL 33135"
+        }
+      ],
+      "price": 574300
+    },
+    {
+      "slug": "4160-nw-60th-st-fort-lauderdale-fl-33319",
+      "address": "4160 NW 60th St",
+      "city": "Fort Lauderdale",
+      "zip": "33319",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1182,
+      "lot": 6285,
+      "year": 1964,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Newer A/C. Impact windows.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/w_1600,q_auto/v1798472481/4160-nw-60th-st-fort-lauderdale.jpg",
+          "alt": "4160 NW 60th St, Fort Lauderdale, FL 33319"
+        }
+      ],
+      "price": 334700
+    },
+    {
+      "slug": "1450-sw-33rd-st-fort-lauderdale-fl-33315",
+      "address": "1450 SW 33rd St",
+      "city": "Fort Lauderdale",
+      "zip": "33315",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": null,
+      "baths": null,
+      "sqft": 2738,
+      "lot": 14497,
+      "year": 1976,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Heavy rehab"
+        }
+      ],
+      "notes": "Duplex with cottage.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798472482/1450-sw-33rd-st-fort-lauderdale.jpg",
+          "alt": "1450 SW 33rd St, Fort Lauderdale, FL 33315"
+        }
+      ],
+      "price": 545800
+    },
+    {
+      "slug": "451-sw-30th-ave-fort-lauderdale-fl-33312",
+      "address": "451 SW 30th Ave",
+      "city": "Fort Lauderdale",
+      "zip": "33312",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1347,
+      "lot": 7000,
+      "year": 1958,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Needs updating"
+        }
+      ],
+      "notes": "",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798472480/451-sw-30th-ave-fort-lauderdale.jpg",
+          "alt": "451 SW 30th Ave, Fort Lauderdale, FL 33312"
+        }
+      ],
+      "price": 339800
+    },
+    {
+      "slug": "724-nw-6th-st-hallandale-beach-fl-33009",
+      "address": "724 NW 6th St",
+      "city": "Hallandale Beach",
+      "zip": "33009",
+      "county": "Broward",
+      "type": "Multi-Family",
+      "beds": null,
+      "baths": null,
+      "sqft": 1066,
+      "lot": 4400,
+      "year": 1956,
+      "pool": false,
+      "parking": "Parking for 4",
+      "extras": [],
+      "notes": "",
+      "photos": "https://drive.google.com/drive/folders/1JLYx7WUpKQqnxGPJT3ves2KZT5iGtXTi",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798471553/724-nw-6th-st-hallandale-beach.jpg",
+          "alt": "724 NW 6th St, Hallandale Beach, FL 33009"
+        }
+      ],
+      "price": 349200
+    },
+    {
+      "slug": "1100-nw-104th-st-miami-fl-33150",
+      "address": "1100 NW 104th St",
+      "city": "Miami",
+      "zip": "33150",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 976,
+      "lot": 4927,
+      "year": 1945,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Light cosmetic rehab"
+        }
+      ],
+      "notes": "",
+      "photos": "https://drive.google.com/drive/folders/1ty8BKVdZdFOJcvNCQIX4Yd_2IgaiIhzt",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468963/1100-nw-104th-st-miami.jpg",
+          "alt": "1100 NW 104th St, Miami, FL 33150"
+        }
+      ],
+      "price": 355400
+    },
+    {
+      "slug": "3625-nw-97th-st-miami-fl-33147",
+      "address": "3625 NW 97th St",
+      "city": "Miami",
+      "zip": "33147",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 3,
+      "sqft": 1402,
+      "lot": 7000,
+      "year": 1949,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "CBS construction. Impact windows. No rehab needed.",
+      "photos": "https://drive.google.com/drive/folders/1RGnPpuPesvehHYCVQuvjZXTb0NBaeKue",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468536/3625-nw-97th-st-miami.jpg",
+          "alt": "3625 NW 97th St, Miami, FL 33147"
+        }
+      ],
+      "price": 422300
+    },
+    {
+      "slug": "925-nw-52nd-st-miami-fl-33127",
+      "address": "925 NW 52nd St",
+      "city": "Miami",
+      "zip": "33127",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1333,
+      "lot": 9216,
+      "year": 1944,
+      "pool": false,
+      "parking": "",
+      "extras": [
+        {
+          "label": "REPAIRS NEEDED",
+          "value": "Rehab needed. Newer roof."
+        }
+      ],
+      "notes": "CBS construction. Oversized lot. Newer roof. Needs rehab.",
+      "photos": "https://drive.google.com/drive/folders/1nVtcJZrgRHHkrSnAkGXLFwGDBgqQeaJz",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468212/925-nw-52nd-st-miami.jpg",
+          "alt": "925 NW 52nd St, Miami, FL 33127"
+        }
+      ],
+      "price": 463400
+    },
+    {
+      "slug": "5531-sw-44th-ave-dania-beach-fl-33314",
+      "address": "5531 SW 44th Ave",
+      "city": "Dania Beach",
+      "zip": "33314",
+      "county": "Broward",
+      "type": "Townhouse",
+      "beds": 3,
+      "baths": 2.5,
+      "sqft": 1684,
+      "lot": 4746,
+      "year": 1979,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "CBS construction. Impact windows installed about 2 years ago. Brand-new PVC fence. Water heater replaced about 6 months ago. A/C about 9 years old. Roof about 11 years old. No HOA.",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468169/5531-sw-44th-ave-dania-beach.jpg",
+          "alt": "5531 SW 44th Ave, Dania Beach, FL 33314"
+        }
+      ],
+      "price": 381000
+    },
     {
       "slug": "1020-ne-143rd-st-north-miami-fl-33161",
       "address": "1020 NE 143rd St",
