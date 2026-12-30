@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T17:44:44.311Z",
+  "updatedAt": "2026-12-30T23:44:14.390Z",
   "deals": [
     {
       "slug": "17xx-nw-10xth-ave-pembroke-pines-fl-33026",
@@ -27,6 +27,31 @@
       "price": 540800
     },
     {
+      "slug": "520-ne-129th-st-north-miami-fl-33161",
+      "address": "520 NE 129th St",
+      "city": "North Miami",
+      "zip": "33161",
+      "county": "Miami-Dade",
+      "type": "Single Family",
+      "beds": 4,
+      "baths": 2,
+      "sqft": 1524,
+      "lot": 9375,
+      "year": 1937,
+      "pool": false,
+      "parking": "",
+      "extras": [],
+      "notes": "Frame home with 4 bedrooms and 2 bathrooms on a 9,375 SF lot, plus separate in-law quarters. Original oak floors, updated kitchen, fireplace and upstairs loft. Impact windows and doors, roof 2014, A/C 2015, updated plumbing and electrical (reported).",
+      "photos": "",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798648544/520-ne-129th-st-north-miami.jpg",
+          "alt": "520 NE 129th St, North Miami, FL 33161"
+        }
+      ],
+      "price": 607600
+    },
+    {
       "slug": "8933-sw-215th-ln-cutler-bay-fl-33189",
       "address": "8933 SW 215th Ln",
       "city": "Cutler Bay",
@@ -49,7 +74,7 @@
           "alt": "8933 SW 215th Ln, Cutler Bay, FL 33189"
         }
       ],
-      "price": 534300
+      "price": 529200
     },
     {
       "slug": "12531-sw-252nd-ter-homestead-fl-33032",
@@ -74,7 +99,7 @@
           "alt": "12531 SW 252nd Ter, Homestead, FL 33032"
         }
       ],
-      "price": 528200
+      "price": 523100
     },
     {
       "slug": "2218-sw-10th-st-miami-fl-33135",
