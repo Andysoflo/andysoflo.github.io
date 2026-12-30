@@ -1,6 +1,31 @@
 {
-  "updatedAt": "2026-12-30T01:55:26.760Z",
+  "updatedAt": "2026-12-30T17:44:44.311Z",
   "deals": [
+    {
+      "slug": "17xx-nw-10xth-ave-pembroke-pines-fl-33026",
+      "address": "17XX NW 10Xth Ave",
+      "city": "Pembroke Pines",
+      "zip": "33026",
+      "county": "Broward",
+      "type": "Single Family",
+      "beds": 3,
+      "baths": 2,
+      "sqft": 1893,
+      "lot": 13073,
+      "year": null,
+      "pool": true,
+      "parking": "2-car garage",
+      "extras": [],
+      "notes": "3 Bed / 2 Bath single-family pool home on a 13,073 SF corner lot, with 1,893 SF of living area (2,462 SF adjusted) and a 2-car garage. Roof 2014, electrical 2020, updated tankless water heater. Potential to add a bedroom.",
+      "photos": "https://drive.google.com/drive/folders/1KN7R2wrpb6FH_lVeups_ykFKQg2aik8b",
+      "images": [
+        {
+          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798649268/17xx-nw-10xth-ave-pembroke-pines.jpg",
+          "alt": "17XX NW 10Xth Ave, Pembroke Pines, FL 33026"
+        }
+      ],
+      "price": 540800
+    },
     {
       "slug": "8933-sw-215th-ln-cutler-bay-fl-33189",
       "address": "8933 SW 215th Ln",
@@ -270,56 +295,6 @@
         }
       ],
       "price": 463400
-    },
-    {
-      "slug": "5531-sw-44th-ave-dania-beach-fl-33314",
-      "address": "5531 SW 44th Ave",
-      "city": "Dania Beach",
-      "zip": "33314",
-      "county": "Broward",
-      "type": "Townhouse",
-      "beds": 3,
-      "baths": 2.5,
-      "sqft": 1684,
-      "lot": 4746,
-      "year": 1979,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "CBS construction. Impact windows installed about 2 years ago. Brand-new PVC fence. Water heater replaced about 6 months ago. A/C about 9 years old. Roof about 11 years old. No HOA.",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468169/5531-sw-44th-ave-dania-beach.jpg",
-          "alt": "5531 SW 44th Ave, Dania Beach, FL 33314"
-        }
-      ],
-      "price": 381000
-    },
-    {
-      "slug": "1020-ne-143rd-st-north-miami-fl-33161",
-      "address": "1020 NE 143rd St",
-      "city": "North Miami",
-      "zip": "33161",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 3,
-      "baths": 1,
-      "sqft": 800,
-      "lot": 8100,
-      "year": 1956,
-      "pool": false,
-      "parking": "",
-      "extras": [],
-      "notes": "60-day post-occupancy ($5,000 escrow)",
-      "photos": "",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798420065/1020-ne-143rd-st-north-miami.jpg",
-          "alt": "1020 NE 143rd St, North Miami, FL 33161"
-        }
-      ],
-      "price": 334800
     }
   ]
 }
