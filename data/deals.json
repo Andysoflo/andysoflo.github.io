@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T23:44:14.390Z",
+  "updatedAt": "2027-01-02T15:28:05.357Z",
   "deals": [
     {
       "slug": "17xx-nw-10xth-ave-pembroke-pines-fl-33026",
@@ -290,36 +290,6 @@
         }
       ],
       "price": 422300
-    },
-    {
-      "slug": "925-nw-52nd-st-miami-fl-33127",
-      "address": "925 NW 52nd St",
-      "city": "Miami",
-      "zip": "33127",
-      "county": "Miami-Dade",
-      "type": "Single Family",
-      "beds": 4,
-      "baths": 2,
-      "sqft": 1333,
-      "lot": 9216,
-      "year": 1944,
-      "pool": false,
-      "parking": "",
-      "extras": [
-        {
-          "label": "REPAIRS NEEDED",
-          "value": "Rehab needed. Newer roof."
-        }
-      ],
-      "notes": "CBS construction. Oversized lot. Newer roof. Needs rehab.",
-      "photos": "https://drive.google.com/drive/folders/1nVtcJZrgRHHkrSnAkGXLFwGDBgqQeaJz",
-      "images": [
-        {
-          "src": "https://res.cloudinary.com/fjivebxw/image/upload/v1798468212/925-nw-52nd-st-miami.jpg",
-          "alt": "925 NW 52nd St, Miami, FL 33127"
-        }
-      ],
-      "price": 463400
     }
   ]
 }
